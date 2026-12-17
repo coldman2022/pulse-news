@@ -1,7 +1,232 @@
 {
   "schema": 1,
-  "updated": 1797428726,
+  "updated": 1797497636,
   "articles": {
+    "788f14a1337f11ca0978": {
+      "source_title": "Pierwsza taka sytuacja od 125 lat. Przewodniczący Komitetu Noblowskiego żegna się ze stanowiskiem",
+      "source_summary": "Pierwsza taka sytuacja od 125 lat. Przewodniczący Komitetu Noblowskiego żegna się ze stanowiskiem",
+      "language": "pl",
+      "title": "Перший випадок, який стався 125 років тому.",
+      "summary": "Перший випадок, який стався 125 років тому.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "c5af5ce902457b2b33d1": {
+      "source_title": "Zanieczyszczenia z centrum danych SpaceX widoczne z orbity. Naukowcy alarmują",
+      "source_summary": "Zanieczyszczenia z centrum danych SpaceX widoczne z orbity. Naukowcy alarmują",
+      "language": "pl",
+      "title": "Забруднення з центру даних SpaceX, показаного на орбітах. Науковці застережують",
+      "summary": "Забруднення з центру даних SpaceX, показаного на орбітах. Науковці застережують",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "264f59f70124be6f1a95": {
+      "source_title": "Aparaty Polaroid zyskają polski rodowód. Firma uruchamia u nas fabrykę",
+      "source_summary": "Aparaty Polaroid zyskają polski rodowód. Firma uruchamia u nas fabrykę",
+      "language": "pl",
+      "title": "Поляроїдні камери отримують польський родовід.",
+      "summary": "Поляроїдні камери отримують польський родовід.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "a42129e078f0031b1e33": {
+      "source_title": "Świąteczne stresy Polaków. Badanie daje do myślenia",
+      "source_summary": "Świąteczne stresy Polaków. Badanie daje do myślenia",
+      "language": "pl",
+      "title": "Завдяки цьому вивчення стає розумовим і зрозумілим",
+      "summary": "Завдяки цьому вивчення стає розумовим і зрозумілим",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "d49dd3f18e1cf41f0dc7": {
+      "source_title": "Demolka we Wrocławiu, zniszczył przystanki, lampy i samochód. Są nagrania",
+      "source_summary": "Demolka we Wrocławiu, zniszczył przystanki, lampy i samochód. Są nagrania",
+      "language": "pl",
+      "title": "Демолка в Вроцлаві, знищила зупинку, лампи і машину.",
+      "summary": "Демолка в Вроцлаві, знищила зупинку, лампи і машину.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "6b27e3ca56c422550aa0": {
+      "source_title": "Awantura na pokładzie samolotu w Katowicach. Pięć kobiet nie poleciało na Teneryfę",
+      "source_summary": "Awantura na pokładzie samolotu w Katowicach. Pięć kobiet nie poleciało na Teneryfę",
+      "language": "pl",
+      "title": "П'ять жінок не полетіли на Тенеріфе.",
+      "summary": "П'ять жінок не полетіли на Тенеріфе.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "2a86e468f162b8962991": {
+      "source_title": "Zderzenie oznakowanych radiowozów w Warszawie. Ranni policjanci",
+      "source_summary": "Zderzenie oznakowanych radiowozów w Warszawie. Ranni policjanci",
+      "language": "pl",
+      "title": "Поранені поліцейські.",
+      "summary": "Поранені поліцейські.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "dd37eb668566fb40cba5": {
+      "source_title": "Utrudnienia i zmiany na A4. Jeden zjazd całkowicie zamknięty",
+      "source_summary": "Utrudnienia i zmiany na A4. Jeden zjazd całkowicie zamknięty",
+      "language": "pl",
+      "title": "Один конгрес повністю закрито.",
+      "summary": "Один конгрес повністю закрито.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "f33791eaed7641371a41": {
+      "source_title": "Sikorski: Ukraina powinna uważać, by nie irytować przyjaciół",
+      "source_summary": "Sikorski: Ukraina powinna uważać, by nie irytować przyjaciół",
+      "language": "pl",
+      "title": "Сікорська: Україна повинна бути обережною, щоб не дратувати своїх друзів.",
+      "summary": "Сікорська: Україна повинна бути обережною, щоб не дратувати своїх друзів.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "094a42a16953f99686ef": {
+      "source_title": "Sędzia Anna Korwin-Piotrowska w kontekście TK: Nie boję się więzienia, mam dużo książek do przeczytania",
+      "source_summary": "Sędzia Anna Korwin-Piotrowska w kontekście TK: Nie boję się więzienia, mam dużo książek do przeczytania",
+      "language": "pl",
+      "title": "Суддя Анна Корвін-Пітровська в контексті ТК: Я не боюся в'язниці, у мене багато книжок, щоб прочитати.",
+      "summary": "Суддя Анна Корвін-Пітровська в контексті ТК: Я не боюся в'язниці, у мене багато книжок, щоб прочитати.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "58915b1de3c829cd0803": {
+      "source_title": "Wydobyto wiele ciał. Rośnie liczba ofiar wybuchu w kopalni",
+      "source_summary": "Wydobyto wiele ciał. Rośnie liczba ofiar wybuchu w kopalni",
+      "language": "pl",
+      "title": "Кількість жертв виверження у шахтах зростає",
+      "summary": "Кількість жертв виверження у шахтах зростає",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "2d44bd73e2d48daf865b": {
+      "source_title": "Nowe przepisy unijne dotyczące bagażu podręcznego. Co czeka podróżnych w 2027 r.?",
+      "source_summary": "Nowe przepisy unijne dotyczące bagażu podręcznego. Co czeka podróżnych w 2027 r.?",
+      "language": "pl",
+      "title": "Нові закони щодо багажу, що чекає подорожніх у 2027 році?",
+      "summary": "Нові закони щодо багажу, що чекає подорожніх у 2027 році?",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "87f526cb08d2729f5489": {
+      "source_title": "Rada Miasta Krakowa zdecydowała w sprawie partnerstwa z Lwowem. W tle UPA i jej dowódca",
+      "source_summary": "Rada Miasta Krakowa zdecydowała w sprawie partnerstwa z Lwowem. W tle UPA i jej dowódca",
+      "language": "pl",
+      "title": "Рада Кракова вирішила зв'язатись з Львова.",
+      "summary": "Рада Кракова вирішила зв'язатись з Львова.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "895b3f60572099dcf7c8": {
+      "source_title": "Janek Wiśniewski padł. Gdynia oddaje hołd ofiarom 17 grudnia '70",
+      "source_summary": "Janek Wiśniewski padł. Gdynia oddaje hołd ofiarom 17 grudnia '70",
+      "language": "pl",
+      "title": "Коли вшановують жертв 17 грудня '70'",
+      "summary": "Коли вшановують жертв 17 грудня '70'",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "7c49b3440e27a6aa84d2": {
+      "source_title": "Trump zdecydował w sprawie akt afery Epsteina. O północy mijał czas",
+      "source_summary": "Trump zdecydował w sprawie akt afery Epsteina. O północy mijał czas",
+      "language": "pl",
+      "title": "Трум вирішив з приводу справи Епштайна.",
+      "summary": "Трум вирішив з приводу справи Епштайна.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "23263988870397cbff86": {
+      "source_title": "Polscy siatkarze zmierzą się z Rosjanami? „Nie wyobrażam sobie”",
+      "source_summary": "Polscy siatkarze zmierzą się z Rosjanami? „Nie wyobrażam sobie”",
+      "language": "pl",
+      "title": "Польські сітки на чолі з росіянами?",
+      "summary": "Польські сітки на чолі з росіянами?",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "e5590c51f3c022b7a07c": {
+      "source_title": "Strefa Czystego Transportu w Krakowie. Radni zdecydowali",
+      "source_summary": "Strefa Czystego Transportu w Krakowie. Radni zdecydowali",
+      "language": "pl",
+      "title": "Зона чистого транспорту в Кракові.",
+      "summary": "Зона чистого транспорту в Кракові.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "f443f7e87f0b527ffaaf": {
+      "source_title": "Kraków: Wracają bilety 20- i 40-minutowe. Ile za nie zapłacimy?",
+      "source_summary": "Kraków: Wracają bilety 20- i 40-minutowe. Ile za nie zapłacimy?",
+      "language": "pl",
+      "title": "Краків: 20- та 40-хвилинних квитків, скільки ми за них заплатимо?",
+      "summary": "Краків: 20- та 40-хвилинних квитків, скільки ми за них заплатимо?",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "c88b18f2e257a062b9bb": {
+      "source_title": "Burzliwa dyskusja i nocne głosowanie w Krakowie. Jest decyzja w sprawie budżetu miasta",
+      "source_summary": "Burzliwa dyskusja i nocne głosowanie w Krakowie. Jest decyzja w sprawie budżetu miasta",
+      "language": "pl",
+      "title": "У Кракові нічне голосування, і це рішення бюджету міста.",
+      "summary": "У Кракові нічне голосування, і це рішення бюджету міста.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "313e0d41ec521d731a1a": {
+      "source_title": "„Panorama jest obłędna”. Darmowe lodowisko z widokiem na Koloseum",
+      "source_summary": "„Panorama jest obłędna”. Darmowe lodowisko z widokiem na Koloseum",
+      "language": "pl",
+      "title": "Дармове морозиво з видом на Колізею.",
+      "summary": "Дармове морозиво з видом на Колізею.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "2ea64f41ca61440e3d4b": {
+      "source_title": "Węgry przedłużają stan wyjątkowy. Magyar: Nasz cel pozostaje niezmienny",
+      "source_summary": "Węgry przedłużają stan wyjątkowy. Magyar: Nasz cel pozostaje niezmienny",
+      "language": "pl",
+      "title": "Угорщина продовжила свій унікальний стан.",
+      "summary": "Угорщина продовжила свій унікальний стан.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "f90a958e11785b060900": {
+      "source_title": "PIP zapuka do drzwi. Zapowiedziano kilkadziesiąt tysięcy kontroli",
+      "source_summary": "PIP zapuka do drzwi. Zapowiedziano kilkadziesiąt tysięcy kontroli",
+      "language": "pl",
+      "title": "Передречено десятки тисяч контролю.",
+      "summary": "Передречено десятки тисяч контролю.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "74d31694528ecfe3b7ae": {
+      "source_title": "Wspólne oświadczenie Polski i USA. Ważna deklaracja w sprawie elektrowni atomowej",
+      "source_summary": "Wspólne oświadczenie Polski i USA. Ważna deklaracja w sprawie elektrowni atomowej",
+      "language": "pl",
+      "title": "Повне оголошення польської та США про атомну електростанцію.",
+      "summary": "Повне оголошення польської та США про атомну електростанцію.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "bf14ede23b656c258a79": {
+      "source_title": "„Imponujące postępy” Kijowa. Ukraina coraz bliżej Unii Europejskiej",
+      "source_summary": "„Imponujące postępy” Kijowa. Ukraina coraz bliżej Unii Europejskiej",
+      "language": "pl",
+      "title": "Україна наближається до Європейського Союзу.",
+      "summary": "Україна наближається до Європейського Союзу.",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
+    "fade1b6e1b05714a2be5": {
+      "source_title": "Historyczna wymiana jeńców między Rosją i Ukrainą. Trump dziękuje Putinowi i Zełenskiemu",
+      "source_summary": "Historyczna wymiana jeńców między Rosją i Ukrainą. Trump dziękuje Putinowi i Zełenskiemu",
+      "language": "pl",
+      "title": "Трум дякую Путіну і Зеленску",
+      "summary": "Трум дякую Путіну і Зеленску",
+      "engine": "opus_mt",
+      "translated_at": 1797497636
+    },
     "8cf7a84e34bd35442997": {
       "source_title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
       "source_summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’Sign up to the Breaking News US emailAt the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia.Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war, Trump replied:It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one.There are two",
@@ -15976,237 +16201,12 @@
       "summary": "OpenAI і Anthrothic випустили спільну заяву, що вони окремо виявили недоліки у криптографії, які лежать в основі безпеки інтернету. Ці вади випалюються у математиці наших поточних криптографічних систем. Компанійи кажуть, що вони негайно виявили ці слабкості уряду США і визнали, що вони є \" провідними компаніями SI ,\" про які йдеться...",
       "engine": "opus_mt",
       "translated_at": 1796554442
-    },
-    "eec5750f75540c801fb6": {
-      "source_title": "4 easy ways to reduce your daily screen time",
-      "source_summary": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.",
-      "language": "en",
-      "title": "4 Легкі способи зменшити час на перегляд екрану щодня",
-      "summary": "Ваші пристрої мають багато способів марнувати ваш час, але є параметри і практичні зміни, які ви можете використати, щоб контролювати цей процес.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "9381d1c1f28276c223aa": {
-      "source_title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-      "source_summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
-      "language": "en",
-      "title": "OpenAI і Anthropic підтверджують свої моделі, знайдені в інтернет-прошифруванні",
-      "summary": "На початку цього тижня служби безпеки США повідомили про небезпеку для сучасних криптографічних систем.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "293cea09dec69f91fae9": {
-      "source_title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-      "source_summary": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
-      "language": "en",
-      "title": "Активісти відкривають магазин Ray-Ban, щоб вимагати заборони з метакулярів.",
-      "summary": "Активістська група Всі ненавидять Елон забрав Аль-Джазіру у свою крамничку Ray-Ban, замовивши заборону на метакуляри.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "e50071fbdce0c7c024be": {
-      "source_title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-      "source_summary": "",
-      "language": "en",
-      "title": "▸ Військові США вперше за допомогою розстрілу виставляють стрілялка від Форт - Худа до смерті, з 1961 року.",
-      "summary": "",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "259a6c2eb4955e0871ad": {
-      "source_title": "Hezbollah chief vows more protests against Lebanese government - Reuters",
-      "source_summary": "Hezbollah chief vows more protests against Lebanese government Reuters",
-      "language": "en",
-      "title": "Гезболла, вождь, присягає ще більше протестів проти уряду Ліванців - Рейтер.",
-      "summary": "Хезболла, вождь, присягає ще більше протестів проти ліванського уряду Рейтер.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "002edc6b9958390bc1c0": {
-      "source_title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
-      "source_summary": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
-      "language": "en",
-      "title": "Луїджі Манґіоне каже, що він не герой, коли він відправляє 25-річний вирок.",
-      "summary": "Манджіоне, який смертельно застрелив директора Об'єднаного відділу охорони здоров'я Брайна Томпсона, говорить, що популярне захоплення \"непереборне і невиправдане.\"",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "4541f04c01026571a406": {
-      "source_title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-      "source_summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safePete Hegseth finally got what he wanted.After all the legal to-ing and fro-ing, after all the talk of constitutional rights and “unlawful command influence”, after the brouhaha over his aborted plan to livestream the firing squad execution around the world, the defense secretary has at last put an end to the life of Nidal Hasan. Continue reading...",
-      "language": "en",
-      "title": "Гегс означає брутальне відстрілення-сквадне видовище, що відображає холодний світ, що зображає Нейт Хасан.",
-      "summary": "У погоні за своєю релігійною вендетою за смертю за допомогою розстрілу, самоуявлений секретар війни підтвердив жах і зробив усіх американців менш безпечнимПетелем Гегсе, нарешті отримав те, що хотів. Після всього законного до де-д-д-д, після всіх розмов конституційних прав і ♫законний командний вплив, після того, як броуха над його припинений план прожити затоку розстрілу загін по всьому світу, міністр оборони нарешті поклав кінець життю Нада Хасан.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "c074a920f3ea7e65628a": {
-      "source_title": "3 smart home gadgets that can make winter a bit easier",
-      "source_summary": "Remote controls and energy efficiency help take the edge off the winter chill.",
-      "language": "en",
-      "title": "3 Примари, які роблять зиму трохи легшою.",
-      "summary": "Дистанційне управління та енергоефективність допомагають зменшити зимовий холод.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "3ae4c2720765b3ef5549": {
-      "source_title": "Food fighters & the French feast police",
-      "source_summary": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais, a french touring banquet company that goes up and down the country organising feasts for thousands of people. They sit at long tables sharing regional food, wear berets and sing old chansons. It is constantly sold out. For two consecutive weekends, it has become the target of left wing protesters, claiming it is a Trojan horse, a banquet that blankets attempts to spread far right ideology. Hundreds of riot officers have been deployed to the city of Vannes today, to police the feast. The company says it’s a vic",
-      "language": "en",
-      "title": "Винищувачі харчових продуктів і французька поліція.",
-      "summary": "\"Канадська їдальня,\" що робить Францію такою, що робить Францію, є ременем Канон Франціса, франко-траудною компанією, яка йде вгору і вниз по сільській організації для тисяч людей. Вони сидять за довгими столами, де мають регіональну їжу, носять брети і співають старі чарівні пісні. Його постійно продають. Для двох вихідних вона стала мішенню лівих протестуючих, заявляючи, що вона є Троянський кінь, бенкет, який намагається поширювати багато правих ідеологій. Сотні офіцерів розгулів було відведено до міста Ваннес сьогодні, до поліції.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "dcf848d015fc462f9138": {
-      "source_title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-      "source_summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-      "language": "en",
-      "title": "\"Я, звичайно ж, не герой.\" \"Луіджі Манґіоне лист вибачення перш ніж засудити",
-      "summary": "В суде по субботе Манджионе сказал, что восхищение к нему \"необоротно и безнадежно.\" Его адвокаты требуют заключения меньше 25 лет.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "2060fa1cfd5b7cd24246": {
-      "source_title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "source_summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secureAnthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet.The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
-      "language": "en",
-      "title": "Антропічний та відкритий OpenAI кажуть, що пришвидшують впровадження комп'ютерного захисту.",
-      "summary": "Рух відбувається після тестування, виявленого слабкостей, у кодуванні, яке зберігає дані з безпекиAntrocic та OpenAI, за їхніми словами, в суботу вони приспішують ⇩Of йде до своїх комерційних наявних і внутрішніх моделей AI, щоб запобігти їм від ⇩, використаних для захисту інтернету. Рух відбувається за компаніями у процесі тестування відкритих слабкостей, кодування, що захищає дані. Продовжуйте читати...",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "0dea633737b18f27c200": {
-      "source_title": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans",
-      "source_summary": "If you've ever wanted your Switch controller to look like the shapeshifting protagonist of Pokémon Pokopia, this PowerA gamepad is available now.",
-      "language": "en",
-      "title": "Контролер Nintendo Switch 2 - це пригощати фанатів Pokémon Pokopy",
-      "summary": "Якщо ви коли-небудь хотіли, щоб ваш контролер Switch виглядав, як перевертний протагоніст Pokémon Pokopy, ця ігрова панель PowerA тепер доступна.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "d30b091b6a6bcd9c11f2": {
-      "source_title": "Massive fire engulfs two warehouses in St Louis",
-      "source_summary": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis's Near North Riverfront neighbourhood.",
-      "language": "en",
-      "title": "Масивний вогонь поглинає два склади у Сент - Луїсі.",
-      "summary": "На залишеному складі п'ятитом'янки у районі річки Північного Луїса спалахнула велика пожежа.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "796a49dbbd7043446f0b": {
-      "source_title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "source_summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "language": "en",
-      "title": "Пілот врятувався після того, як американський винищувач впав у протоці Гормуз.",
-      "summary": "Дональд Трамп каже, що пілот \"в чудовому стані\" і \"ніхто точно не знає, що сталося з літаком.\"",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "060dc2ab6f92ea5fe3e2": {
-      "source_title": "Daily life around the world, in photos - AP News",
-      "source_summary": "Daily life around the world, in photos AP News",
-      "language": "en",
-      "title": "Щоденне життя по цілому світі, у фото - AP News",
-      "summary": "Щоденне життя по всьому світу, у фото AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "e081f5a21914b6d948a8": {
-      "source_title": "Ruth Madeley Pays Tribute to Judy Heumann at IndieWire Honors: ‘It’s Been the Privilege of a Lifetime’ to Play the Activist",
-      "source_summary": "IndieWire Honors: Our 2026 Breakthrough Award winner used her acceptance speech to reflect on the long road to her first leading role and honor those who came before her.",
-      "language": "en",
-      "title": "Рут Мадлі повертає Трибуту Джуді Г'юман на InddyWire Shorts: 'III's perfule of a Lifetime's play the Activeist",
-      "summary": "Наш переможець 2026 року, який здобув нагороду, використав свою промову, щоб поміркувати над першою головною роллю і честю тих, хто прийшов до неї.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "649fd7e317b0b01528be": {
-      "source_title": "'With Great Power...': The Origin Of Spider-Man's Most Famous Line Explained",
-      "source_summary": "Spider-Man's iconic 'With great power' line comes from Marvel's comic books, of course, but it wasn't originally spoken by Uncle Ben.",
-      "language": "en",
-      "title": "\"З великою силою...\": Походження найбільш відомої лінії людини-павука пояснено",
-      "summary": "Павук-людина ікони \"З великою потужністю\" рядок походить з коміксів Марвела, звичайно, але він не був оригінально вимовлений дядько Бен.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "ce6c2a1302e264f9488b": {
-      "source_title": "What you should look for when buying workout headphones",
-      "source_summary": "AirPods may not be the most secure choice for your daily run.",
-      "language": "en",
-      "title": "Те, що вам слід шукати, купуючи навушники.",
-      "summary": "Аеронавти можуть бути не найбільш безпечними для вашого щоденного бігу.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "31fffd98ccae85d3e3f1": {
-      "source_title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-      "source_summary": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancyHealth officials in Indiana have reported the state’s first measles-related death connected to an ongoing outbreak there.In a statement issued on Friday, the Indiana department of health said that a resident of DeKalb county had died from “congenital measles, a measles infection passed from mother to infant during pregnancy”. Continue reading...",
-      "language": "en",
-      "title": "Індіана повідомляє: \"Спершу смерть, пов'язану з кіром серед безперервного спалаху",
-      "summary": "У відділ здоров'я штату Індіана говориться, що передача від матері до дитини під час вагітності \"Хеалт\" повідомила про першу смерть, пов'язану з кіром, яка була пов'язана з переходом у п'ятницю, відділ здоров'я Індіана сказав, що житель округу Декалб помер від Конгеніального кору, зараження кіром перейшло від матері до дитини під час вагітності.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "aca18c82d4e596387d6a": {
-      "source_title": "Hezbollah says it is launching political movement to defend its existence",
-      "source_summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "language": "en",
-      "title": "Гезболла каже, що вона запускає політичний рух, щоб обороняти його існування",
-      "summary": "Вона приходить після днів протестів прихильників Гезболла, відзначаючи значне збільшення політичного напруження в Лівані.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "5b5935909a68680576d4": {
-      "source_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "source_summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "language": "en",
-      "title": "YouTube каже, що вона відрізає АІАС від сплати за підписку",
-      "summary": "YouTube припинив вилучати або повністю демонтувати музику, створену комп'ютером.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "e64b90b0ae838837db81": {
-      "source_title": "6 products and services Microsoft discontinued in 2026",
-      "source_summary": "Publisher, Windows 11 SE and the 2TB Xbox Series X all reached the end of the line this year.",
-      "language": "en",
-      "title": "6 продуктів і послуг Microsoft припинили роботу у 2026 році.",
-      "summary": "Видавець, Windows 11 SE і 2TB Xbox Series X - все це досягло кінця рядка цього року.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "8b6d9500a0e3f17015b5": {
-      "source_title": "Incumbent Barrow seeks third term as Gambia votes for president - Reuters",
-      "source_summary": "Incumbent Barrow seeks third term as Gambia votes for president Reuters",
-      "language": "en",
-      "title": "Болотяний Барроу шукає третій термін, коли Гамбія голосує за президента - Рейтера.",
-      "summary": "Болотяний Барроу шукає третій термін, як Гамбія голосує за президента Рейтера.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "5a4b3d164c035d7f7481": {
-      "source_title": "How ‘Behemoth!’ Shot on Historic Hollywood Scoring Stages and Doubled L.A. for Chicago and Boston",
-      "source_summary": "Some of cinema’s most enduring soundtracks were created on the Newman Scoring Stage at Fox and the Barbra Streisand stage at Sony — but filmgoers are more familiar with the sound of those spaces than their look. In “Behemoth!,” starring Pedro Pascal and directed by Tony Gilroy, audiences get a peek at the historic studio […]",
-      "language": "en",
-      "title": "Як же він робив це??????",
-      "summary": "Деякі з них, найбільш тривких звукових доріжок були створені на сцені Ньюман на Лисі і на сцені Барбра Стрізанд біля Соні, але фільми більш знайомі з звуками цих просторів ніж їх вигляд.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "60f6d69449e1c20c38db": {
-      "source_title": "How to set up X-Mouse Button Control on your Windows PC",
-      "source_summary": "Your mouse can do far more than point and click. Learn how a free Windows utility lets you customize your buttons and make everyday tasks faster.",
-      "language": "en",
-      "title": "Як налаштувати X- керування ПК на вашому комп' ютері",
-      "summary": "Ваша мишка може зробити набагато більше, ніж просто класти і клацнути кнопкою миші. Дізнайтеся про те, як утиліта для вільних вікон надає вам змогу налаштувати ваші кнопки і пришвидшити виконання щоденних завдань.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 173,
-    "remaining_candidates": 27
+    "new_translations": 25,
+    "remaining_candidates": 175
   }
 }
