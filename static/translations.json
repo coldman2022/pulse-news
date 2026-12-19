@@ -1,7 +1,124 @@
 {
   "schema": 1,
-  "updated": 1797583700,
+  "updated": 1797669414,
   "articles": {
+    "a5b98b0d8a598be81e95": {
+      "source_title": "Silny wiatr na południu Śląska. Zamknięte stoki i interwencje strażaków",
+      "source_summary": "Silny wiatr na południu Śląska. Zamknięte stoki i interwencje strażaków",
+      "language": "pl",
+      "title": "На півдні Сльополя закриті схили та втручання пожежників.",
+      "summary": "На півдні Сльополя закриті схили та втручання пожежників.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "e636c4b868c6e75b35c9": {
+      "source_title": "Nie żyje sędzia Maciej Strączyński. „Człowiek nietuzinkowy, charyzmatyczny”",
+      "source_summary": "Nie żyje sędzia Maciej Strączyński. „Człowiek nietuzinkowy, charyzmatyczny”",
+      "language": "pl",
+      "title": "Суддя Папі Страчинський мертвий.",
+      "summary": "Суддя Папі Страчинський мертвий.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "753718c25d63360daf96": {
+      "source_title": "Magia Bożego Narodzenia na scenie. Skąd wzięła się tradycja jasełek?",
+      "source_summary": "Magia Bożego Narodzenia na scenie. Skąd wzięła się tradycja jasełek?",
+      "language": "pl",
+      "title": "Звідки взялася традиція ясел?",
+      "summary": "Звідки взялася традиція ясел?",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "17e4e29c589924757180": {
+      "source_title": "Niewybuch u podnóża Monte Cassino. Szykuje się masowa ewakuacja",
+      "source_summary": "Niewybuch u podnóża Monte Cassino. Szykuje się masowa ewakuacja",
+      "language": "pl",
+      "title": "Невиробництво біля підніжжя Монте - Касіно.",
+      "summary": "Невиробництво біля підніжжя Монте - Касіно.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "a1b6c3bf689c7550ad0d": {
+      "source_title": "Czy można jeść mięso w Wigilię? Stanowisko Kościoła",
+      "source_summary": "Czy można jeść mięso w Wigilię? Stanowisko Kościoła",
+      "language": "pl",
+      "title": "Чи можна їсти м’ясо у Святвечір?",
+      "summary": "Чи можна їсти м’ясо у Святвечір?",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "f8e3e444d0b07f2dc30b": {
+      "source_title": "Dobro nie zna granic. Już po raz dziewiąty RMF FM i słuchacze pomagają dziecięcym hospicjom",
+      "source_summary": "Dobro nie zna granic. Już po raz dziewiąty RMF FM i słuchacze pomagają dziecięcym hospicjom",
+      "language": "pl",
+      "title": "Вона не знає кордонів, і вже дев'ятий РМФ ФМ та слухачі допомагають дітям вихспішувати.",
+      "summary": "Вона не знає кордонів, і вже дев'ятий РМФ ФМ та слухачі допомагають дітям вихспішувати.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "6fdd6690336e0d096e32": {
+      "source_title": "Zabił szefa giganta ubezpieczeniowego. Sąd ogłosił wyrok, rodzina żądała dożywocia",
+      "source_summary": "Zabił szefa giganta ubezpieczeniowego. Sąd ogłosił wyrok, rodzina żądała dożywocia",
+      "language": "pl",
+      "title": "Суд виніс вирок, сім'я вимагала довічне ув’язнення.",
+      "summary": "Суд виніс вирок, сім'я вимагала довічне ув’язнення.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "24bb02ceedf1b7d260bf": {
+      "source_title": "- Gov.pl",
+      "source_summary": "Gov.pl",
+      "language": "pl",
+      "title": "- Гов.п.",
+      "summary": "Гов.п.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "de3dd1e63c597922da9a": {
+      "source_title": "Trump stawia ultimatum Korei Południowej. Zapowiada spotkanie z Kim Dzong Unem",
+      "source_summary": "Trump stawia ultimatum Korei Południowej. Zapowiada spotkanie z Kim Dzong Unem",
+      "language": "pl",
+      "title": "Труп ставить ультиматум Південної Кореї.",
+      "summary": "Труп ставить ультиматум Південної Кореї.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "ba919f4b637de2415f8f": {
+      "source_title": "Nie żyje wybitna reżyserka Marta Meszaros. Miała 95 lat",
+      "source_summary": "Nie żyje wybitna reżyserka Marta Meszaros. Miała 95 lat",
+      "language": "pl",
+      "title": "Березень Мешарос, видатний режисер, якому 95 років.",
+      "summary": "Березень Мешарос, видатний режисер, якому 95 років.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "cefa3dcc5043d25100a0": {
+      "source_title": "Groźna bakteria w popularnych śledziach. GIS ostrzega",
+      "source_summary": "Groźna bakteria w popularnych śledziach. GIS ostrzega",
+      "language": "pl",
+      "title": "У популярних селекціонерів загрожує небезпека.",
+      "summary": "У популярних селекціонерів загрожує небезпека.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "800ed9761ede59038176": {
+      "source_title": "Ucieczka jak z filmu. Przecięli kraty i zeszli po prześcieradłach",
+      "source_summary": "Ucieczka jak z filmu. Przecięli kraty i zeszli po prześcieradłach",
+      "language": "pl",
+      "title": "Втеча, як з фільму, прорізали ґрати і спустилися по простирадлах.",
+      "summary": "Втеча, як з фільму, прорізали ґрати і спустилися по простирадлах.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
+    "1bff5797803c0cfb7e09": {
+      "source_title": "Rosyjskie Centrum 16 wzięło na cel Polskę. „NYT” ujawnia groźny zwrot w działaniach FSB",
+      "source_summary": "Rosyjskie Centrum 16 wzięło na cel Polskę. „NYT” ujawnia groźny zwrot w działaniach FSB",
+      "language": "pl",
+      "title": "Російський центр 16 був призначений для призначення Польщу.",
+      "summary": "Російський центр 16 був призначений для призначення Польщу.",
+      "engine": "opus_mt",
+      "translated_at": 1797669414
+    },
     "472cd1939ff7c5ae8000": {
       "source_title": "Pomoc dla poszkodowanych w „Czystym Powietrzu”. Przepisy weszły w życie",
       "source_summary": "Pomoc dla poszkodowanych w „Czystym Powietrzu”. Przepisy weszły w życie",
@@ -16084,129 +16201,12 @@
       "summary": "Марк Ламонт Гілл розмовляє з професором Хамідом Дабаші про іранську національну єдність під час війни в США.",
       "engine": "opus_mt",
       "translated_at": 1796554442
-    },
-    "44d4211db21aa420aeb6": {
-      "source_title": "US executes Fort Hood shooter by military firing squad",
-      "source_summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courtsNidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81 years.Hasan went to his death – hotly pursued by the US defense secretary, Pete Hegseth – inside the same military base where he carried out his attack. The condemned man, wearing a burgundy jumpsuit, was strapped tightly to a makeshift execution chair located in the open air inside Fort Hood, accord",
-      "language": "en",
-      "title": "США вистрілює стрілялка від Форт-Хад з військової команди розстрілу.",
-      "summary": "У 2009 році Ніддей Хасан, засуджений у вбивстві 13 людей, розстріляв їх, і замовив за те, щоб їх відіслав судна Хасан, стріляв у форті Худ, засуджений за вбивство 13 людей і поранення 32 інших, був страчений на граді куль першого загону в США через 81 рік військової розстрілу. Хасан пішов на свою смерть гаряче марення міністра захисту США, Піт Хегсет далі в тій же військовій базі, де він виконав свій напад. засуджений, одягнений у бургундський скафандр, був тісно прив'язаний до тимчасового сидіння страти у відкритому повітрі Форт-Ход, згідно з цим.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "45e518020dfabee4c4cf": {
-      "source_title": "Stop accidentally triggering Siri by changing these accessibility settings",
-      "source_summary": "Siri can be over-eager to help, but there are ways to make sure it only wakes up when you say the right phrase.",
-      "language": "en",
-      "title": "Зупинити випадковий запуск Siri шляхом зміни цих параметрів доступності",
-      "summary": "Сири может быть слишком осторожна, чтобы помочь, но есть способ убедиться, что она проснулась только, когда ты говоришь правильную фразу.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "d433b6b8ebfa95a17ee9": {
-      "source_title": "James McAvoy's Underrated Christmas Movie Is Streaming For Free",
-      "source_summary": "There's no better time to watch this under-appreciated animated Christmas movie starring James McAvoy than now, as it's currently streaming for free.",
-      "language": "en",
-      "title": "Безкоштовний різдвяний фільм Джеймса Мак - Аві",
-      "summary": "Немає кращого часу, щоб подивитися цей недооцінений фільм про Різдво, де Джеймс МакАвой, ніж зараз, як зараз він потече безкоштовно.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "96345447d4b1c3cf9941": {
-      "source_title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "source_summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "language": "en",
-      "title": "OpenAI і Anthropic say своє відкриття викликало попередження про шифрування у США",
-      "summary": "Дві фірми кажуть, що вони виявили слабкості в системах безпеки і розповіли про це Національному агентства безпеки.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "3579eb256111758c6cbb": {
-      "source_title": "Yo, one of the most pointless apps ever, is back",
-      "source_summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
-      "language": "en",
-      "title": "Йоу, один из самых бессмысленных программ, что когда-либо, вернулся",
-      "summary": "Через десять років після закриття вікна програми Йо повернувся. У 2014 році була одна з найпідступніших програм, які будь- коли були створені, Йоу, дебютована. Вона дозволила надіслати \" йо \" другові, - буквально слово \" йо ,\" - і тоді вони могли б відправити її назад. Це було все. Врешті- решт, вона додала деякі справжні можливості, але...",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "72c93d699923cd3a378f": {
-      "source_title": "US Embassy warns that violent gang planning attacks in Guatemala City - AP News",
-      "source_summary": "US Embassy warns that violent gang planning attacks in Guatemala City AP News",
-      "language": "en",
-      "title": "У посольстві США застерігається, що у Гватемалі, в новинах про місто - AP, нападають брутальні напади на банди.",
-      "summary": "За повідомленням посольства США, насильницькі напади банд у Гватемалі - Сіті AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "00a4d4b970ca78d8f4b5": {
-      "source_title": "Man United fans block team bus, delaying Coventry match",
-      "source_summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
-      "language": "en",
-      "title": "Командний автобус групи фанів Muman, затримка матчу Koventry",
-      "summary": "Фахівці Об'єднаної людини заблокували команду, щоб автобус не виходив з тренувального майданчика, затримуючи їх матч проти міста Ковентрі.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "2e96244ecf15393b5307": {
-      "source_title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "source_summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "language": "en",
-      "title": "Адвокати Луїджі Манґіоне просять 25-річного максимального ув'язнення.",
-      "summary": "У серпні 28 років Луїджі Манґіоне визнав себе винним у федеральному звинуваченні за вбивство 2024 року директора фірми Об'єднаного нагляду за здоров'ям Браєна Томпсона.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "b5483647795f168720d9": {
-      "source_title": "Jennifer Hudson wows Vatican at Christmas concert with songs popularized by Aretha Franklin - AP News",
-      "source_summary": "Jennifer Hudson wows Vatican at Christmas concert with songs popularized by Aretha Franklin AP News",
-      "language": "en",
-      "title": "Дженніфер Хадсон вабить Ватикан на різдвяних концертах з піснями, популярними Аретою Франклін - AP News",
-      "summary": "Дженніфер Хадсон вабить Ватикан під час різдвяних концертів з піснями, популярними Аретою Франкліном AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "e4eae648cc9604709d72": {
-      "source_title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-      "source_summary": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-      "language": "en",
-      "title": "Армія США вбиває Навіна Хассана, вистрілюючи команду в Форт - Гуді.",
-      "summary": "Армія США вбиває Навіна Хассана, вистрілюючи команду в Форт - Гуді.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "8bbf30dbdc772f49de04": {
-      "source_title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-      "source_summary": "Protesters marched in London against UK immigration reforms due to take effect in January.",
-      "language": "en",
-      "title": "Протектори проводять марш проти реформ імміграції у Великобританії.",
-      "summary": "Протести марширували в Лондоні проти реформи імміграції Великобританії, які мали набрати чинності в січні.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "46f61d842503b95b5745": {
-      "source_title": "Fortnite launches its ‘next era’ with a new way to play",
-      "source_summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
-      "language": "en",
-      "title": "Фортніт починає свою \" еру \" з нового способу гри.",
-      "summary": "Епічні ігри знову перезавантажують Фортнітів, а \" наступну еру ,\" яка називається Фортніт Нескінченник, - з' являються з великою зміною. Якщо ви знову виграєте матч битви, ви можете з' явитися у іншому живому матчі з вашим попереднім навантаженням. Після того, як ви з' явитесь у новому матчі, з' явиться [...]",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "d50e1e7d82bbbbffde37": {
-      "source_title": "Hezbollah supporters block roads in protest over disarmament",
-      "source_summary": "Hezbollah supporters block roads in protest over disarmament",
-      "language": "en",
-      "title": "Хезболла, прибічники руху, блокує рух проти розброєння.",
-      "summary": "Хезболла, прибічники руху, блокує рух проти розброєння.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 14,
-    "remaining_candidates": 186
+    "new_translations": 13,
+    "remaining_candidates": 187
   }
 }
