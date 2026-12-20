@@ -1,7 +1,106 @@
 {
   "schema": 1,
-  "updated": 1797669414,
+  "updated": 1797756302,
   "articles": {
+    "5d9e0458a628b5aa3497": {
+      "source_title": "Czy można spożywać alkohol podczas Wigilii? Stanowisko Kościoła",
+      "source_summary": "Czy można spożywać alkohol podczas Wigilii? Stanowisko Kościoła",
+      "language": "pl",
+      "title": "Чи можна вживати алкоголь під час святилища?",
+      "summary": "Чи можна вживати алкоголь під час святилища?",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "083299f32409c7e92c38": {
+      "source_title": "Melania Trump nie wytrzymała. „Wykorzystujesz mnie”",
+      "source_summary": "Melania Trump nie wytrzymała. „Wykorzystujesz mnie”",
+      "language": "pl",
+      "title": "Мелані Трум не витримала.",
+      "summary": "Мелані Трум не витримала.",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "6644556ad5af925cf120": {
+      "source_title": "„Ruszcie sami pupy na scenę”. J.D. Vance wygwizdany przez zwolenników własnej partii",
+      "source_summary": "„Ruszcie sami pupy na scenę”. J.D. Vance wygwizdany przez zwolenników własnej partii",
+      "language": "pl",
+      "title": "« Вирубайте самі пупи на сцені”.",
+      "summary": "« Вирубайте самі пупи на сцені”.",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "190ed8bd71c9af24f75e": {
+      "source_title": "Kuba ostrzega USA. „Piekło na ziemi dla każdego najeźdźcy”",
+      "source_summary": "Kuba ostrzega USA. „Piekło na ziemi dla każdego najeźdźcy”",
+      "language": "pl",
+      "title": "Куба попереджає США.",
+      "summary": "Куба попереджає США.",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "37d27aa0fffbfd699f56": {
+      "source_title": "Zbigniew Hołdys odczytał SMS-a do Jerzego Owsiaka. „To okropne”",
+      "source_summary": "Zbigniew Hołdys odczytał SMS-a do Jerzego Owsiaka. „To okropne”",
+      "language": "pl",
+      "title": "Збіг Holdis прочитав SMS Джорджу Осіяка. « Це жахливо»",
+      "summary": "Збіг Holdis прочитав SMS Джорджу Осіяка. « Це жахливо»",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "50bf60f64e77dcfaa257": {
+      "source_title": "Płoną flagi Unii Europejskiej. Francja znów protestuje, tysiące osób na ulicach",
+      "source_summary": "Płoną flagi Unii Europejskiej. Francja znów protestuje, tysiące osób na ulicach",
+      "language": "pl",
+      "title": "Франція знову протестує, тисячі людей на вулицях.",
+      "summary": "Франція знову протестує, тисячі людей на вулицях.",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "9e506c0c41f9b13203e8": {
+      "source_title": "Potężne eksplozje pod Belgradem. USA wskazują na rosyjski wywiad wojskowy",
+      "source_summary": "Potężne eksplozje pod Belgradem. USA wskazują na rosyjski wywiad wojskowy",
+      "language": "pl",
+      "title": "Величезні вибухи під Белградом.",
+      "summary": "Величезні вибухи під Белградом.",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "bde6c5ad3a51fcdb8ac5": {
+      "source_title": "Koniec alarmu na wschodzie Polski. RCB: Nie ma zagrożenia",
+      "source_summary": "Koniec alarmu na wschodzie Polski. RCB: Nie ma zagrożenia",
+      "language": "pl",
+      "title": "Кінець нагадування на сході Польщі. RCB: Немає загрози",
+      "summary": "Кінець нагадування на сході Польщі. RCB: Немає загрози",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "9a281ad1304e772d776c": {
+      "source_title": "Rosjanie uderzyli w wieżowiec w Zaporożu. Są zabici i ranni",
+      "source_summary": "Rosjanie uderzyli w wieżowiec w Zaporożu. Są zabici i ranni",
+      "language": "pl",
+      "title": "Росіяни напали на хмарочос у Запоріжжі.",
+      "summary": "Росіяни напали на хмарочос у Запоріжжі.",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "5498c5347695916c45ab": {
+      "source_title": "Ostra wymiana zdań między Kancelarią Prezydenta RP a rządem. „Tchórzliwe przerzucanie win”",
+      "source_summary": "Ostra wymiana zdań między Kancelarią Prezydenta RP a rządem. „Tchórzliwe przerzucanie win”",
+      "language": "pl",
+      "title": "Конкуренція між Канцелярією Президента РП та урядом.",
+      "summary": "Конкуренція між Канцелярією Президента РП та урядом.",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
+    "d3facb5fde0db76ed8ca": {
+      "source_title": "Rusza strajk włoski w marketach. Co to oznacza dla klientów i czego domagają się pracownicy?",
+      "source_summary": "Rusza strajk włoski w marketach. Co to oznacza dla klientów i czego domagają się pracownicy?",
+      "language": "pl",
+      "title": "Що це означає для клієнтів і чого вимагають працівники?",
+      "summary": "Що це означає для клієнтів і чого вимагають працівники?",
+      "engine": "opus_mt",
+      "translated_at": 1797756302
+    },
     "a5b98b0d8a598be81e95": {
       "source_title": "Silny wiatr na południu Śląska. Zamknięte stoki i interwencje strażaków",
       "source_summary": "Silny wiatr na południu Śląska. Zamknięte stoki i interwencje strażaków",
@@ -16102,111 +16201,12 @@
       "summary": "У 2003 р. Рон Говард керував західною зіркою Томмі Лі Джонса і Кейт Бланшет.",
       "engine": "opus_mt",
       "translated_at": 1796554442
-    },
-    "b957c5cd42e58a3e0c5c": {
-      "source_title": "US military executes Fort Hood attacker by firing squad",
-      "source_summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "language": "en",
-      "title": "Військові США страчують нападника Форт - Гуда, розстрілюючи загін.",
-      "summary": "Страта, перша, яку було виконано американськими військовими з 1961 року, була темою багаторічної юридичної битви.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "f8669495c0214106fcfa": {
-      "source_title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-      "source_summary": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
-      "language": "en",
-      "title": "Хто такий Майк Волц, Дональд Перемф новий прес-сервер Білого Дому?",
-      "summary": "Посол США в ООН займає нову роль як публічне обличчя адміністрації Трампа.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "c131fbc14cc96afed81e": {
-      "source_title": "Sebastian Stan Calls ‘Batman 2’ the ‘Hardest Job’ of His Career: It’s Something ‘I’ve Never Done Before’",
-      "source_summary": "Sebastian Stan, whose character’s identity in “Batman Part II” remains a mystery, has called his role in the Warner Bros. film the “hardest job” of his entire career. Stan recently sat down with Entertainment Weekly to discuss the differences between shooting “The Batman Part II” and his Marvel credits, including “Thunderbolts,” “Captain America: The First […]",
-      "language": "en",
-      "title": "Sebastian Stan Calls 'Batman 2's the 'Hardest Joth } Його Mourer:",
-      "summary": "Себастіан Стен, чия особистість означає ідентичність у частині II, залишається таємницею, назвав свою роль у Варнер-Брос.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "aa4d3db30201a16485dd": {
-      "source_title": "Android 17 lets you customize your phone's lock screen to your heart's desire – here's how",
-      "source_summary": "Every Android phone is a little different, but they all offer extensive customization options.",
-      "language": "en",
-      "title": "Андроїд 17 дозволяє вам налаштувати екран вашого телефону так, щоб бажання вашого серця було таким, як",
-      "summary": "Кожен телефон Андроїда трохи відрізняється від інших, але всі вони пропонують широкий варіант налаштування.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "3aa93803fd5999156597": {
-      "source_title": "Ventana Sur Takeaways From Netflix Hits to Buzz Titles and Threat of Sales Sector Shakeout",
-      "source_summary": "They came, they saw, and they thought they might roll the dice on one or two new pickups. Over Nov.30-Dec. 4, a cohort of sales agents descended on Montevideo’s Ventana Sur, Latin America’s foremost film mart-meet, principally to screen 12 titles in post-production at a Primer Corte/Copia Final strand, and peruse new feature projects hitting […]",
-      "language": "en",
-      "title": "Виверження в виливі від нерівних ударів до Базових заголовків і загрози від сектора продажу",
-      "summary": "Вони прийшли, побачили, і думали, що можуть крутити кості на один або два нових пікап. понад 30-Дек 4-й, колитка агентів продажів йде на Монте-Вентана Сур, Латинська Америка ступила на перший фільм, в основному на екран 12 заголовків у пост-продуктній мережі Корте/Корапія, і застосувала нові проекти, що вдаряють [...]",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "4f07c36453aec8cd5ce3": {
-      "source_title": "Al Mayadeen correspondent struck by rubber bullets live on air",
-      "source_summary": "Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests",
-      "language": "en",
-      "title": "Від нашого кореспондента, якого вдарили гумовими кулями, живе в повітрі.",
-      "summary": "Ел Маядін кореспондент Аббас Саббаґ був вражений гумовими кулями, повідомляючи про життя з протестів Хезболла.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "221683710dafa02e1f4c": {
-      "source_title": "Why you probably shouldn't put your laptop in airplane seat pockets",
-      "source_summary": "There are better places to store your laptop on a plane than the seatback pocket. A bit more effort will keep it clean and safe.",
-      "language": "en",
-      "title": "Чому тобі не варто класти ноутбук у кишені літаків?",
-      "summary": "Є краще місце, де ваш ноутбук може зберігатися в літаку, ніж у кишені безпеки.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "88f34cbd7017dae08f59": {
-      "source_title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
-      "source_summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold projectGet our breaking news email, free app or daily news podcastAn Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed.A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. The identity of the Australian who was killed has not been",
-      "language": "en",
-      "title": "Албанець засуджує терористичні акти після австралійського заручника, вбитих бойовиками у пакистанському руднику.",
-      "summary": "Закордонна служба Пакистану підтверджує, що троє іноземних громадян з восьми вбитих після того, як войовнича група напала на Баррік Мінінґс Перек Мік Міґ Мід Д'Ік Проект Оунджо Пошта, безкоштовна програма або щоденна австралійська заручника серед восьми людей, що загинули після нападу озброєних боїв на канадійця Барріка Реко Д'Ік Мідміну в Пакистані, згідно з цим було підтверджено, що другий австралійський заручник вижив, а також два південноафрика і п'ять пакистанських народностей були вбиті.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "80d15a7d6dbd5fbfc3f3": {
-      "source_title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-      "source_summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
-      "language": "en",
-      "title": "Затримка 10-Q Нвідії збільшує тривогу інвесторів через свідчення Хуана.",
-      "summary": "Інвестори дуже бажають знати чи директор Нвідії Єнсен Гуанг з'єднався з офіційним звітом.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "0227ac98b302b0957ab7": {
-      "source_title": "Why iPhones hold their value better than most Android phones",
-      "source_summary": "Thanks to a combination of tech and branding, iPhones usually beat Android phones when it comes to resale value. And it's not particularly close.",
-      "language": "en",
-      "title": "Чому iPhone має свою цінність краще, ніж більшість телефонів Андроїда.",
-      "summary": "Завдяки техніці та брендінгу айфони, як правило, б'ють телефони Андроїда, коли йдеться про перерозподіл цін, і це не зовсім близько.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "a93278e14386f99608e7": {
-      "source_title": "Iran’s national identity in the face of the US-Israeli War",
-      "source_summary": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
-      "language": "en",
-      "title": "ІІІІС національна ідентичність перед лицем війни США",
-      "summary": "Марк Ламонт Гілл розмовляє з професором Хамідом Дабаші про іранську національну єдність під час війни в США.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 13,
-    "remaining_candidates": 187
+    "new_translations": 11,
+    "remaining_candidates": 189
   }
 }
