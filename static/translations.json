@@ -1,7 +1,169 @@
 {
   "schema": 1,
-  "updated": 1797756302,
+  "updated": 1797846073,
   "articles": {
+    "9c4372f3aae5d7016028": {
+      "source_title": "Nastolatkowie planowali zamach terrorystyczny we Francji. Chcieli użyć m.in. rycyny",
+      "source_summary": "Nastolatkowie planowali zamach terrorystyczny we Francji. Chcieli użyć m.in. rycyny",
+      "language": "pl",
+      "title": "Підлітки планували терористичні акти у Франції.",
+      "summary": "Підлітки планували терористичні акти у Франції.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "a006f9ea1363ade45b9a": {
+      "source_title": "Nowy premier Izraela jedzie do Donalda Trumpa. Chce konkretów",
+      "source_summary": "Nowy premier Izraela jedzie do Donalda Trumpa. Chce konkretów",
+      "language": "pl",
+      "title": "Новий прем’єр - міністр Ізраїлю їде до Дональда Трампа.",
+      "summary": "Новий прем’єр - міністр Ізраїлю їде до Дональда Трампа.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "4227b4f20a4373b96b82": {
+      "source_title": "Rosjanie nisko latają. Norwegowie zaostrzają procedury na platformach wiertniczych",
+      "source_summary": "Rosjanie nisko latają. Norwegowie zaostrzają procedury na platformach wiertniczych",
+      "language": "pl",
+      "title": "Росіяни низько літають, Норові постійно концентруються на нафтових платформах.",
+      "summary": "Росіяни низько літають, Норові постійно концентруються на нафтових платформах.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "0d99bba65fe940b212d3": {
+      "source_title": "Czym była Gwiazda Betlejemska? Nie mogła być naturalnym obiektem na niebie",
+      "source_summary": "Czym była Gwiazda Betlejemska? Nie mogła być naturalnym obiektem na niebie",
+      "language": "pl",
+      "title": "Що таке Віфлеємська зоря?",
+      "summary": "Що таке Віфлеємська зоря?",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "00402db0b80566a35ab8": {
+      "source_title": "MON nie otrzymał notatki ze spotkania Nawrocki-Trump. W poniedziałek rozmowa z szefem BBN",
+      "source_summary": "MON nie otrzymał notatki ze spotkania Nawrocki-Trump. W poniedziałek rozmowa z szefem BBN",
+      "language": "pl",
+      "title": "МОН не отримав запис про зустріч на Науроці-Трумпу в понеділок розмову з босом ББН.",
+      "summary": "МОН не отримав запис про зустріч на Науроці-Трумпу в понеділок розмову з босом ББН.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "eeaebb60e43a8485f463": {
+      "source_title": "Mieszkańcy mają zostać w domach. Obława na niedźwiedzia polarnego na Islandii",
+      "source_summary": "Mieszkańcy mają zostać w domach. Obława na niedźwiedzia polarnego na Islandii",
+      "language": "pl",
+      "title": "Люди повинні залишатися вдома.",
+      "summary": "Люди повинні залишатися вдома.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "0054fed570e878495940": {
+      "source_title": "Tusk, Żurek, Bodnar i Kierwiński na „czarnej liście”. „W trzy miesiące będzie po wszystkim”",
+      "source_summary": "Tusk, Żurek, Bodnar i Kierwiński na „czarnej liście”. „W trzy miesiące będzie po wszystkim”",
+      "language": "pl",
+      "title": "\"Туск, Жуки, Боднар і Кервінський на « темному списку”.„ Після кінця три місяці буде все після”",
+      "summary": "\"Туск, Жуки, Боднар і Кервінський на « темному списку”.„ Після кінця три місяці буде все після”",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "4dfa474184927c22225b": {
+      "source_title": "Rosja: Ukraina po raz pierwszy zaatakowała Moskwę rakietami balistycznymi",
+      "source_summary": "Rosja: Ukraina po raz pierwszy zaatakowała Moskwę rakietami balistycznymi",
+      "language": "pl",
+      "title": "Росія: Україна вперше напала на Балістичні ракети.",
+      "summary": "Росія: Україна вперше напала на Балістичні ракети.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "d18456cb3f51ce5b8313": {
+      "source_title": "Atak na ratownika medycznego w Chojnicach. 31-latek awanturował się i uszkodził karetkę",
+      "source_summary": "Atak na ratownika medycznego w Chojnicach. 31-latek awanturował się i uszkodził karetkę",
+      "language": "pl",
+      "title": "31-річний атака на медпрацівника в Хоєнці.",
+      "summary": "31-річний атака на медпрацівника в Хоєнці.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "e0ccef9ba0419e545383": {
+      "source_title": "\"Czarny tydzień w handlu\". Co przyniesie protest pracowników?",
+      "source_summary": "\"Czarny tydzień w handlu\". Co przyniesie protest pracowników?",
+      "language": "pl",
+      "title": "\"Чорний тиждень у торгівлі\". Що принесе протест працівників?",
+      "summary": "\"Чорний тиждень у торгівлі\". Що принесе протест працівників?",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "ab1916ad5a85e43ec903": {
+      "source_title": "Dobre wieści dla kierowców czy problem bezpieczeństwa? Co z nowymi fotoradarami w 2027 roku?",
+      "source_summary": "Dobre wieści dla kierowców czy problem bezpieczeństwa? Co z nowymi fotoradarami w 2027 roku?",
+      "language": "pl",
+      "title": "Добра новина для водіїв, проблема безпеки, нові фториди 2027 року?",
+      "summary": "Добра новина для водіїв, проблема безпеки, нові фториди 2027 року?",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "30276e32ebdb05b009b3": {
+      "source_title": "Premier Słowacji oskarża Ukrainę o blokowanie pokoju. „Nasze stanowisko jest oczywiste”",
+      "source_summary": "Premier Słowacji oskarża Ukrainę o blokowanie pokoju. „Nasze stanowisko jest oczywiste”",
+      "language": "pl",
+      "title": "Прем'єр-міністр Словаччини звинувачує Україну в тому, що вона блокує мир.",
+      "summary": "Прем'єр-міністр Словаччини звинувачує Україну в тому, що вона блокує мир.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "362784fbc32c4f6862bc": {
+      "source_title": "Eksplozja pick-upa w Safadaszcie pod Teheranem. Irańczycy spekulują, że to zamach",
+      "source_summary": "Eksplozja pick-upa w Safadaszcie pod Teheranem. Irańczycy spekulują, że to zamach",
+      "language": "pl",
+      "title": "Вибухи пік-упа в Сафадасі під Тегераном.",
+      "summary": "Вибухи пік-упа в Сафадасі під Тегераном.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "ab9f669d3ae04d58686f": {
+      "source_title": "Ceny papieru toaletowego mocno w górę. Producent podał datę podwyżki",
+      "source_summary": "Ceny papieru toaletowego mocno w górę. Producent podał datę podwyżki",
+      "language": "pl",
+      "title": "Ціни туалетного паперу були дуже високими. Виробник дав вам дату підвищки",
+      "summary": "Ціни туалетного паперу були дуже високими. Виробник дав вам дату підвищки",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "5cb5b2d7eac490563df0": {
+      "source_title": "Historyczny moment: Polska po 14 latach przerwy otworzyła ambasadę w Damaszku",
+      "source_summary": "Historyczny moment: Polska po 14 latach przerwy otworzyła ambasadę w Damaszku",
+      "language": "pl",
+      "title": "Історичний момент: Польща через 14 років відкрила посольство в Дамаску.",
+      "summary": "Історичний момент: Польща через 14 років відкрила посольство в Дамаску.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "0a69beaa9bb6ed373833": {
+      "source_title": "Przelew bankowy w czasie świąt? Sprawdź przerwy w funkcjonowaniu systemu Elixir",
+      "source_summary": "Przelew bankowy w czasie świąt? Sprawdź przerwy w funkcjonowaniu systemu Elixir",
+      "language": "pl",
+      "title": "Банковий трансферт на свята? Перевірте перерву у використанні системи Еліксіра.",
+      "summary": "Банковий трансферт на свята? Перевірте перерву у використанні системи Еліксіра.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "c40b4f99b735690fcac0": {
+      "source_title": "Pogoda na Boże Narodzenie: Koniec „wiosennej” aury, nadciąga ochłodzenie",
+      "source_summary": "Pogoda na Boże Narodzenie: Koniec „wiosennej” aury, nadciąga ochłodzenie",
+      "language": "pl",
+      "title": "Погода на Різдво: кінець « прекрасної» аури, що наближається охолодження.",
+      "summary": "Погода на Різдво: кінець « прекрасної» аури, що наближається охолодження.",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
+    "416253606867bb3c7bf7": {
+      "source_title": "Bogucki zarzuca ABW brak odpowiedzi. Dobrzyński: Proszę łaskawie włączyć szyfrofaks",
+      "source_summary": "Bogucki zarzuca ABW brak odpowiedzi. Dobrzyński: Proszę łaskawie włączyć szyfrofaks",
+      "language": "pl",
+      "title": "Добринська: Будь ласка, увімкніть шифрофакс",
+      "summary": "Добринська: Будь ласка, увімкніть шифрофакс",
+      "engine": "opus_mt",
+      "translated_at": 1797846073
+    },
     "5d9e0458a628b5aa3497": {
       "source_title": "Czy można spożywać alkohol podczas Wigilii? Stanowisko Kościoła",
       "source_summary": "Czy można spożywać alkohol podczas Wigilii? Stanowisko Kościoła",
@@ -16039,174 +16201,12 @@
       "summary": "Леонард Німой, який грав у Спока десятиліттями до того часу, коли прийшло перезавантаження J.J.Arus 2009 року, зробив інший підхід до його виступу в тому фільмі.",
       "engine": "opus_mt",
       "translated_at": 1796554442
-    },
-    "48e074b2ed4502f3b180": {
-      "source_title": "Watch: What we know about attack on Pakistan mine",
-      "source_summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "language": "en",
-      "title": "Дивись: Що ми знаємо про напад на пакистанський міновий рудник?",
-      "summary": "За словами органів влади, три іноземці та п'ять пакистанців загинули під час збройного нападу на гірничий проект у Пакистані, що в Балохістані.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "54385cb0ffac0de9260d": {
-      "source_title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More - Forbes",
-      "source_summary": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More Forbes",
-      "language": "en",
-      "title": "Що дивитися на цей тиждень: нові фільми і фільми, щоб потонути в Netflix, Hulu, Preme Video, Apple TVV та більше - Forbs",
-      "summary": "Що дивитися на цей тиждень: нові фільми і фільми, які потечуть по Netflix, Hulu, Preme Video, Apple TVV та більше Форбс",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "4d7fe82ffebcab8df2fe": {
-      "source_title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad - Reuters",
-      "source_summary": "US Army executes Fort Hood shooter Nidal Hasan by firing squad Reuters",
-      "language": "en",
-      "title": "Армія США стріляє у Форт - Худ, стріляючи в Нада Хасан, стріляючи загін - Рейтер.",
-      "summary": "Армія США вбиває Форт-Худ стрілялка Навіна Хашана пострілом Рейтера.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "e1bb2685ccbf84803c2f": {
-      "source_title": "Young Nigerians going off campus and getting online as social media industry booms",
-      "source_summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-      "language": "en",
-      "title": "Молоді нігерійці виходять з університету і отримують доступ до Інтернету, коли індустрія соціальних медіа буяє.",
-      "summary": "У міру того як зростає економіка нігерійців, дедалі більше молодих людей кидають коледж, щоб здобути славу і багатство в соціальних медіа, розпалюючи жорстокі дебати про майбутнє освіти.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "ea1ea82aff364a7e6d64": {
-      "source_title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "source_summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
-      "language": "en",
-      "title": "Після свята Палантір з Бруклінського художнього простору видніється зворотна відвага.",
-      "summary": "Багато художників, у тому числі жителі Діджея Харама, виступили проти праці піонерів, і це було примушено скасувати фестивалю преси Грати художнє мистецтво, а також охоронець [...]",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "063f77068909021c178d": {
-      "source_title": "How Google Maps is failing Palestinians",
-      "source_summary": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
-      "language": "en",
-      "title": "Як не вдається палестинців Google Maps",
-      "summary": "\" Лейла Вара \" Аль-Джазіра пояснює, як система карт Google допомагає нормалізувати діяльність Ізраїлю.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "c936d047427187dd8c91": {
-      "source_title": "Meet the goats soft-launching Scottish-grown cashmere",
-      "source_summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-      "language": "en",
-      "title": "Знайомтесь, кози, що м'якотіли шотландські касири.",
-      "summary": "Козел на ферме Ангус помогает вернуть шотландским касовим восстановлением.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "644d065a005bd5eee645": {
-      "source_title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-      "source_summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attackNew York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work.“His life was not cheap. Our lives are not cheap,” Susan Zhuang, a New York City council member, who organized the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him, and calle",
-      "language": "en",
-      "title": "Марш у Нью - Йорку приносить честь кухареві, якого вбили під час нападу метро.",
-      "summary": "Законотворці та родичі перетинають Бруклінський міст, щоб вимагати правосуддя для Ліанг Джі Каї, які померли після нападу метро в Нью - Йорку, провідники громади та інші, які проходили міст Брукліна в суботу, щоб викликати справедливість для Ліанг Джі Каї, шеф-рестор, який помер після суворого биття в метро на його шляху додому з роботи.'-------------- життя не було дешевим.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "01ef041d42438f1705c5": {
-      "source_title": "Jesse Eisenberg Says He Once Worked With an ‘Utter Blowhard’ Actor Who’s Famous for ‘All the Wrong Reasons’: ‘My Biggest Fear Is to Become That Person’",
-      "source_summary": "Jesse Eisenberg is getting candid about working with hotshot Hollywood actors, revealing that he once did a movie with a star he deemed a “complete and utter blowhard” whom the public adores. The “A Real Pain” director made the confession in a new video interview with The New York Times, during which the star and […]",
-      "language": "en",
-      "title": "Джессі Ейсенберг каже, що він колись працював з \"Отже, що чайник\" , Який говорить про всі хибні причини: мій найбільший страх - стати тією Особою",
-      "summary": "Джессі Ейсенберг щиро бажає працювати з голлівудськими акторами, викриваючи, що він колись робив фільм із зіркою, яку він вважав \"айс'єрх\" і має на увазі \"догож, яким насолоджується публіка.\"",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "3445c57a26a4236aadfe": {
-      "source_title": "Vought Rising Trailer: The New Boys Spin-Off Is A Blast From The Past",
-      "source_summary": "A new trailer has dropped for Vought Rising, the latest spin-off of The Boys and a series that may resemble DC's superhero murder mystery Lanterns.",
-      "language": "en",
-      "title": "Голосний трейдер з підйомом: нові хлопці прядуть з минулого",
-      "summary": "Новий трейлер впав для Voight Pring, останній розворот \"Бойз\" і серія, що може бути схожа на таємницю вбивства супергероїв Вашингтона.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "73dee3d93109bfad178b": {
-      "source_title": "Here's where Samsung's One UI still has room to improve",
-      "source_summary": "There's a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
-      "language": "en",
-      "title": "Тут у Самсунга один інтерфейс все ще є місця для покращення.",
-      "summary": "В одном институте очень нравится, включая его сложный інтерфейс и эксклюзивные возможности, но есть некоторые очки боли, которые Сэмсунг должен обратить.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "886c6957c15b400dc0de": {
-      "source_title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
-      "source_summary": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten through, the number is massively reduced from before the war.",
-      "language": "en",
-      "title": "Іран каже 5 танкерів від вибухів у Гормузовій протоці.",
-      "summary": "Тегерани тримали цю стратегічну протоку майже закритою протягом десяти місяців після того, як Сполучені Штати та Ізраїль розпочали свою війну.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "9edd648169d1f509da9b": {
-      "source_title": "Protesting fans block Man United bus and force delayed kickoff in Premier League game - AP News",
-      "source_summary": "Protesting fans block Man United bus and force delayed kickoff in Premier League game AP News",
-      "language": "en",
-      "title": "Поборюючі фанати блокують Людина Об'єднаного Автобуса й сили відкладали викиди в гру прем'єр Ліги - AP News",
-      "summary": "Поборюючі фанати блокують Людина Об'єднаного Автобуса й сили відкладали викиди в гру \"Перм'єр ліги AP News\"",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "aca215df2fe8f8c9e4b3": {
-      "source_title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-      "source_summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
-      "language": "en",
-      "title": "Коли Ф-16 опустилися біля Хормуза, скільки американських літаків відбулося під час Іранської війни?",
-      "summary": "Щонайменше 82 американських літаків було втрачено або пошкоджено після війни США проти Ірану в лютому, в основному безпілотними.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "97716c88820f4fee76f9": {
-      "source_title": "15 iMessage settings you might want to disable",
-      "source_summary": "iMessage offers lots of options that aren't ideal by default. Make messaging more private, less annoying and smoother by tweaking a few.",
-      "language": "en",
-      "title": "15 параметрів ice, які ви можете вимкнути",
-      "summary": "icesage надає вам багато параметрів, які типово не є ідеальними. Зробити обмін повідомленнями більш особистим, менш набридливим і плавнішим, налаштувавши декілька параметрів.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "b3c6359b82cef119a9a8": {
-      "source_title": "What you need to know about new White House press secretary Mike Waltz",
-      "source_summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-      "language": "en",
-      "title": "Те, що вам потрібно знати про нового прес-секретаря Білого Дому Майка Волца.",
-      "summary": "Президент Трамп прослуховував посла ООН, щоб зробити роль, яка була практично безвихідною з літа.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "0835fb197b2dcc91acf1": {
-      "source_title": "External vs. internal antenna: Does it really matter which your router uses?",
-      "source_summary": "External antennas aren't always the better choice.",
-      "language": "en",
-      "title": "Зовнішня антена: Чи має значення, який маршрутизатор використовує ваш?",
-      "summary": "Зовнішні антени не завжди є кращим вибором.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "7419e99ceb0939092923": {
-      "source_title": "Even Tommy Lee Jones And Cate Blanchett Couldn't Save This Ron Howard-Directed Western Flop",
-      "source_summary": "In 2003, Ron Howard directed a Western starring Tommy Lee Jones and Cate Blanchett. Sounds great, right? Well, about that...",
-      "language": "en",
-      "title": "Навіть Томмі Лі Джонс і Кейт Бланшет не змогли врятувати цей рулон, що був закритий Роном Говардом",
-      "summary": "У 2003 р. Рон Говард керував західною зіркою Томмі Лі Джонса і Кейт Бланшет.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 11,
-    "remaining_candidates": 189
+    "new_translations": 18,
+    "remaining_candidates": 182
   }
 }
