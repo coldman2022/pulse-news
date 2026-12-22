@@ -1,7 +1,97 @@
 {
   "schema": 1,
-  "updated": 1797846073,
+  "updated": 1797932050,
   "articles": {
+    "5763bce65b5542f838c5": {
+      "source_title": "Rosja przygotowuje kolejne ataki rakietowe. Zełenski rozmawiał z szefem NATO",
+      "source_summary": "Rosja przygotowuje kolejne ataki rakietowe. Zełenski rozmawiał z szefem NATO",
+      "language": "pl",
+      "title": "Росія підготовляє ракетні атаки.",
+      "summary": "Росія підготовляє ракетні атаки.",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "749ec10522e8a215229b": {
+      "source_title": "Rozbrojenie Hamasu bez użycia siły? Rada Pokoju: istnieje realna szansa",
+      "source_summary": "Rozbrojenie Hamasu bez użycia siły? Rada Pokoju: istnieje realna szansa",
+      "language": "pl",
+      "title": "Чи існує справжній шанс, щоб покласти край гамасу?",
+      "summary": "Чи існує справжній шанс, щоб покласти край гамасу?",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "d2873199729b27a3e85e": {
+      "source_title": "„Lekcja pokory”. Szef Nvidii przeprasza",
+      "source_summary": "„Lekcja pokory”. Szef Nvidii przeprasza",
+      "language": "pl",
+      "title": "« Полювання на смиренність».",
+      "summary": "« Полювання на смиренність».",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "b2b4d846efe8d7321943": {
+      "source_title": "Przez 13 lat odurzał i gwałcił żonę, zapraszał innych mężczyzn. Jest wyrok",
+      "source_summary": "Przez 13 lat odurzał i gwałcił żonę, zapraszał innych mężczyzn. Jest wyrok",
+      "language": "pl",
+      "title": "Протягом 13 років він зловживав алкоголем і ґвалтував свою дружину, запрошував інших чоловіків.",
+      "summary": "Протягом 13 років він зловживав алкоголем і ґвалтував свою дружину, запрошував інших чоловіків.",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "16a4a2f37cb6bc98a313": {
+      "source_title": "Pierwszy lot medyczny z Ukrainy do Polski. Nowa procedura ewakuacji ratuje życie",
+      "source_summary": "Pierwszy lot medyczny z Ukrainy do Polski. Nowa procedura ewakuacji ratuje życie",
+      "language": "pl",
+      "title": "Перший медичний рейс з України до Польщі. Нова процедура евакуації рятує життя",
+      "summary": "Перший медичний рейс з України до Польщі. Нова процедура евакуації рятує життя",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "6292105021b1f2027354": {
+      "source_title": "Zaczęło się od wpisu, potem zmieniły się mapy. Do sądu trafił pozew przeciwko decyzji Trumpa",
+      "source_summary": "Zaczęło się od wpisu, potem zmieniły się mapy. Do sądu trafił pozew przeciwko decyzji Trumpa",
+      "language": "pl",
+      "title": "Суд подав позов проти рішення Трумпи.",
+      "summary": "Суд подав позов проти рішення Трумпи.",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "b3c090483e08d20983b7": {
+      "source_title": "Rosja rehabilituje zbrodniarza. Dzieciom opowiadano o Dzierżyńskim",
+      "source_summary": "Rosja rehabilituje zbrodniarza. Dzieciom opowiadano o Dzierżyńskim",
+      "language": "pl",
+      "title": "Діти розповідали про Діржину.",
+      "summary": "Діти розповідали про Діржину.",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "d2bcd5d6233de0542805": {
+      "source_title": "Amerykański atak w Iraku. W samochodzie znaleziono cztery zwęglone ciała",
+      "source_summary": "Amerykański atak w Iraku. W samochodzie znaleziono cztery zwęglone ciała",
+      "language": "pl",
+      "title": "В Іракській атакі було знайдено чотири обвуглені тіла.",
+      "summary": "В Іракській атакі було знайдено чотири обвуглені тіла.",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "ccb3b57d538a96924304": {
+      "source_title": "Atak hakerów. Skradziono dane uczestników programu Ikea Family",
+      "source_summary": "Atak hakerów. Skradziono dane uczestników programu Ikea Family",
+      "language": "pl",
+      "title": "Атака хакерів. було вкрадено дані про учасників Ikee Ikea сім’ї.",
+      "summary": "Атака хакерів. було вкрадено дані про учасників Ikee Ikea сім’ї.",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
+    "9ec8ca6319db1617a285": {
+      "source_title": "22-latek w BMW wjechał w seniorkę. Był pijany",
+      "source_summary": "22-latek w BMW wjechał w seniorkę. Był pijany",
+      "language": "pl",
+      "title": "22-річний хлопець з БМВ в'їхав у стару жінку.",
+      "summary": "22-річний хлопець з БМВ в'їхав у стару жінку.",
+      "engine": "opus_mt",
+      "translated_at": 1797932050
+    },
     "9c4372f3aae5d7016028": {
       "source_title": "Nastolatkowie planowali zamach terrorystyczny we Francji. Chcieli użyć m.in. rycyny",
       "source_summary": "Nastolatkowie planowali zamach terrorystyczny we Francji. Chcieli użyć m.in. rycyny",
@@ -16111,102 +16201,12 @@
       "summary": "Один офіцер поліції Великобританії сказав протестувачу, що коли б доповнити знак про арешт, то це не буде перешкодою.",
       "engine": "opus_mt",
       "translated_at": 1796554442
-    },
-    "e6572de1398ce46ad649": {
-      "source_title": "How to resize and annotate an image on Mac Preview",
-      "source_summary": "If you're using a Mac and need to do some basic image editing, it's likely that you can accomplish it right in the Preview app.",
-      "language": "en",
-      "title": "Як змінити розмір та анотувати зображення у перегляді Mac",
-      "summary": "Якщо ви використовуєте Mac і вам потрібно зробити базове редагування зображень, ймовірно, що ви можете зробити це у програмі попереднього перегляду.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "3bd7d63fa113e146d444": {
-      "source_title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - AP News",
-      "source_summary": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says AP News",
-      "language": "en",
-      "title": "Вбивця від ІСЕ в Сан Антоніо в критичному, але стабільному стані, іспанська група з захисту громадянських прав каже - AP News",
-      "summary": "Вбивця від ІСЕ в Сан-Антоніо в критичному, але стабільному стані, іспанська група з захисту громадянських прав каже",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "2922935d47113b329bbc": {
-      "source_title": "Bethlehem Christmas tree lights up during troubled times",
-      "source_summary": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
-      "language": "en",
-      "title": "У неспокійні часи засяє ялинка у Віфлеємі.",
-      "summary": "Віфлеєм запалив різдвяну ялинку на площі Манґера на другий рік після припинення свят під час війни в Газі.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "5a62d15f667988d99117": {
-      "source_title": "British businessman released after 18 years’ imprisonment in Dubai",
-      "source_summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detentionA British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years.Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others, including his business partner Charles Ridley, of defrauding Dubai Islamic Bank (DIB). Continue reading...",
-      "language": "en",
-      "title": "Британський бізнесмен випустив 18 років потому в Дубаї.",
-      "summary": "Раян Корниліус, 72 р., звільнений від тиску уряду з ООН над його групою 'арбітрі в 2008 р., британський комерсант був звільнений від магабітрр'ю в Дубі, після 18 років.Rian Cornelius, 72 р., був затриманий в Об' єднаному Арабському Емірі, щоб покривати підозру про обман. Його засудили у 2011 р. разом з трьома іншими, включаючи його ділового партнера Чарлза Рідлі, у вигадуванні Дубаїмуму (ДІВ). Продовжіть читати...",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "7150e1e0444fcf0e51a2": {
-      "source_title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-      "source_summary": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
-      "language": "en",
-      "title": "П'ять нафтових танкерів підхоплюють вогонь у Гормузі, каже Іран.",
-      "summary": "Військові сили IRGC кажуть, що кораблі були в транспорті сирої нафти незаконно і використання zaunautected маршрути.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "4b5b42f805653a637d0f": {
-      "source_title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "source_summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "language": "en",
-      "title": "Глобальні конфлікти загострюються, і головний агент Великобританії говорить, що їм стає важче покінчити з ними.",
-      "summary": "Вона попереджала, що Росія та Іран є найбільшою загрозою для миру.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "089b4339a6c1e5539a65": {
-      "source_title": "Clear cache vs. clear storage on Android: What's the difference?",
-      "source_summary": "You can clear data for Android apps in two different ways, but be sure you understand what you're erasing before you do.",
-      "language": "en",
-      "title": "Очистити кеш/ Очистити зберігання Андроїда: яка різниця?",
-      "summary": "Ви можете очистити дані для програм Android двома різними способами, але переконайтеся, що розумієте, що ви стираєте перед тим, як зробити.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "60bb0a03cd8365cb0f86": {
-      "source_title": "Miami’s fake field goal backfires in ACC title game loss to Wake Forest - AP News",
-      "source_summary": "Miami’s fake field goal backfires in ACC title game loss to Wake Forest AP News",
-      "language": "en",
-      "title": "Mamyo} Підробна мета поля зворотна відпочинка у грі з назвою ACC до Wake Forest - AP News",
-      "summary": "Mamyo} Підробна мета поля зворотна відпочинка у програшах на ACC для Fake Forest AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "31e4a02889c92c1ab48d": {
-      "source_title": "The pros and cons of overclocking your PC's GPU",
-      "source_summary": "One-click tools make GPU overclocking easy, letting more users enjoy the benefits of overclocking. But they haven't eliminated all of the downsides.",
-      "language": "en",
-      "title": "Профілактика і прискорення ПК GPU",
-      "summary": "За допомогою інструментів з одним клацанням можна полегшити прискорення процесора, щоб більше користувачів могли отримувати задоволення від прискорення, але вони не усунули всі зворотні боки.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "4df43ecdad2bd16c0f9d": {
-      "source_title": "Star Trek's Leonard Nimoy Had A Different Approach To Playing Spock In The 2009 Reboot",
-      "source_summary": "Leonard Nimoy, who had played Spock for decades by the time J.J. Abrams' 2009 reboot came around, took a different approach to his performance in that movie.",
-      "language": "en",
-      "title": "Леонард Німой з \" Зоряний шлях \" у 2009 році по - іншому підійшов до гри в скакуна",
-      "summary": "Леонард Німой, який грав у Спока десятиліттями до того часу, коли прийшло перезавантаження J.J.Arus 2009 року, зробив інший підхід до його виступу в тому фільмі.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 18,
-    "remaining_candidates": 182
+    "new_translations": 10,
+    "remaining_candidates": 190
   }
 }
