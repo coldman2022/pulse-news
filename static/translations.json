@@ -1,7 +1,97 @@
 {
   "schema": 1,
-  "updated": 1797932050,
+  "updated": 1798016806,
   "articles": {
+    "677ff79423f275f15717": {
+      "source_title": "Rakiety nad Kijowem. Rosyjskie bombowce poderwane, możliwe są kolejne ataki",
+      "source_summary": "Rakiety nad Kijowem. Rosyjskie bombowce poderwane, możliwe są kolejne ataki",
+      "language": "pl",
+      "title": "Ракети над Києва. Російські бомбардувальники підірвані, можливо, ще більше атак.",
+      "summary": "Ракети над Києва. Російські бомбардувальники підірвані, можливо, ще більше атак.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "f39b22547d1d7d09c73f": {
+      "source_title": "Media: Uzbrojone drony mogły zaatakować fabrykę w Serbii na zlecenie Rosji",
+      "source_summary": "Media: Uzbrojone drony mogły zaatakować fabrykę w Serbii na zlecenie Rosji",
+      "language": "pl",
+      "title": "Радіоактивні дрони могли напасти на сербську фабрику.",
+      "summary": "Радіоактивні дрони могли напасти на сербську фабрику.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "909f47bc148da3012b63": {
+      "source_title": "„Nie podjął działań”, „Nie miał możliwości pomocy”. Zwrot w sprawie ułaskawień",
+      "source_summary": "„Nie podjął działań”, „Nie miał możliwości pomocy”. Zwrot w sprawie ułaskawień",
+      "language": "pl",
+      "title": "« Він не вдавався до дій”, « він не мав можливості допомогти ».",
+      "summary": "« Він не вдавався до дій”, « він не мав можливості допомогти ».",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "a0cddcef2e5d8913a630": {
+      "source_title": "Zapytał AI o atak na sędziów. Firma powiadomiła FBI, do akcji wkroczyła policja",
+      "source_summary": "Zapytał AI o atak na sędziów. Firma powiadomiła FBI, do akcji wkroczyła policja",
+      "language": "pl",
+      "title": "Компанія повідомила ФБР, що поліція напала на атаку суддів.",
+      "summary": "Компанія повідомила ФБР, що поліція напала на атаку суддів.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "fd7c82ac6a7c90ada6aa": {
+      "source_title": "Protest na Placu na Rozdrożu. Jest reakcja policji",
+      "source_summary": "Protest na Placu na Rozdrożu. Jest reakcja policji",
+      "language": "pl",
+      "title": "Протестую на площі роздоріжжя - реакція поліції.",
+      "summary": "Протестую на площі роздоріжжя - реакція поліції.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "c129d7d67f9a877bb1a9": {
+      "source_title": "500 euro kary za jedno zdjęcie. Corleone walczy z „turystyką mafijną”",
+      "source_summary": "500 euro kary za jedno zdjęcie. Corleone walczy z „turystyką mafijną”",
+      "language": "pl",
+      "title": "500 євро штрафу за одне фото. Корлін бореться з мафіозною природою.",
+      "summary": "500 євро штрафу за одне фото. Корлін бореться з мафіозною природою.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "78dc55f9a77301dc8793": {
+      "source_title": "Rosyjskie miliardy poczekają. Kijów wybiera inną drogę",
+      "source_summary": "Rosyjskie miliardy poczekają. Kijów wybiera inną drogę",
+      "language": "pl",
+      "title": "Російські мільярди зачекають. Київ обирає інший шлях.",
+      "summary": "Російські мільярди зачекають. Київ обирає інший шлях.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "fc880060d480e6f824bf": {
+      "source_title": "Afera Zondacrypto. Sąd zmienił decyzję, podejrzani idą do aresztu",
+      "source_summary": "Afera Zondacrypto. Sąd zmienił decyzję, podejrzani idą do aresztu",
+      "language": "pl",
+      "title": "Суд змінив своє рішення, підозрювані приходять до в'язниці.",
+      "summary": "Суд змінив своє рішення, підозрювані приходять до в'язниці.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "04e2ea6e3dd0a7b14be5": {
+      "source_title": "Ucieczka z krakowskiego aresztu. Dyrektor odwołany",
+      "source_summary": "Ucieczka z krakowskiego aresztu. Dyrektor odwołany",
+      "language": "pl",
+      "title": "- Втеча з Кракового загону.",
+      "summary": "- Втеча з Кракового загону.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
+    "155bac7823ac1d9bc7a1": {
+      "source_title": "377 lat i 9 miesięcy więzienia. Takiej kary chce prokuratura dla rywala Erdogana",
+      "source_summary": "377 lat i 9 miesięcy więzienia. Takiej kary chce prokuratura dla rywala Erdogana",
+      "language": "pl",
+      "title": "377 років і 9 місяців ув’язнення.",
+      "summary": "377 років і 9 місяців ув’язнення.",
+      "engine": "opus_mt",
+      "translated_at": 1798016806
+    },
     "5763bce65b5542f838c5": {
       "source_title": "Rosja przygotowuje kolejne ataki rakietowe. Zełenski rozmawiał z szefem NATO",
       "source_summary": "Rosja przygotowuje kolejne ataki rakietowe. Zełenski rozmawiał z szefem NATO",
@@ -16109,96 +16199,6 @@
       "language": "en",
       "title": "Екватор: Keithi Hobbs планує зростання демократичних переваг як новий керівник асоціації губернаторів - AP News",
       "summary": "Exclusive: Kithi Hobbs планує зростання демократичних переваг як новий керівник асоціації AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "97bb51707a3fd383c48c": {
-      "source_title": "People going without heating due to 'diabolical' price of oil",
-      "source_summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
-      "language": "en",
-      "title": "Люди йдуть без огрівання через \"діаболічну ціну\" на нафту",
-      "summary": "Останні дані від ради споживачів пропонують 500 літрів огрівання домашнього жиру цього тижня коштують 485.36 фунтів.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "4da814180a51361ac61c": {
-      "source_title": "‘Concrete Land’ and ‘Fruits of Despair’ Among IDA Award Winners",
-      "source_summary": "“Concrete Land,” “Fruits of Despair” and directors Mehrdad Oskouei and Soraya Akhlaghi were among the winners of the International Documentary Association’s 42nd Annual IDA Documentary Awards held Friday. Asmahan Bkerat’s “Concrete Land” won for best feature documentary, Nima Nassaj’s “Fruits of Despair” won best short documentary and Oskouei and Akhlaghi won best director for “A […]",
-      "language": "en",
-      "title": "}Вигравці землі і сили ЧАР МАЄ ПЕРЕМОГУ В ІДА",
-      "summary": "У п' ятницю відбувся документ IDA Documentary Awards. Ашмаган Бкератсонс і Солея Аклагі були серед переможців Міжнародної асоціації з документів, що відбулася в ІД.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "0a377c9a0bfac996247f": {
-      "source_title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-      "source_summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
-      "language": "en",
-      "title": "Іранська війна жива: IRGC каже, що п'ять танкерів у вогні; Хезболла протестує в Бейруті",
-      "summary": "Гезболла каже, що її захисники продовжуватимуть протестувати проти рішення подати справу про зброю до найвищого суду країни.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "1f6e930ed5c7a1995d47": {
-      "source_title": "What is a solar inverter and how does it work?",
-      "source_summary": "Your solar panels can't power your home on their own. Learn what a solar inverter does and why it matters for your system's output and safety.",
-      "language": "en",
-      "title": "Що таке сонячний інвертер і як він працює?",
-      "summary": "Довідайтесь, що робить інвертер сонячної енергії і чому це важливо для виведення та безпеки вашої системи.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "5db0fd33dbc6c626001f": {
-      "source_title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
-      "source_summary": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.",
-      "language": "en",
-      "title": "Командир MI6 попереджає про озброєні російські брехні підсилені ШІ під час виборів ключів.",
-      "summary": "У Великобританії очікується, що наступного року Росія вивільнить смертоносну атаку, щоб створити поділ та підірвати демократію Європи, а голова MI6 отримала сигнал.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "a0f4f0fa211abb388654": {
-      "source_title": "5 Best Movies Like Home Alone",
-      "source_summary": "There's no movie quite like Home Alone, but here are the five best family movies that with similar energy - including several that star Macaulay Culkin.",
-      "language": "en",
-      "title": "5 Найкращі фільми, як вдома самі",
-      "summary": "Немає такого фільму, як Домівка сама, але ось п'ять найкращих сімейних фільмів з подібною енергією, у тому числі з тією зіркою, Макаулі Кулькін.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "7edc6e39f70497389630": {
-      "source_title": "IndieWire’s Casting Roundtable Celebrated the Search for This Year’s Movie Stars — Watch",
-      "source_summary": "Five of Hollywood's finest casting directors broke down their often misunderstood art form in a conversation moderated by IndieWire's Chris O'Falt.",
-      "language": "en",
-      "title": "Indie'rees Rasting ROuntable moontable зупиняв \" Пошук цього року\" } ♫ \"Дивись\"",
-      "summary": "П'ять найкращих директорів Голлівуда розбили свою форму мистецтва, яку часто неправильно розуміли у розмові з Інді-Вайером Крісом О'Фалетом.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "2aa977ac90d6251decea": {
-      "source_title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - AP News",
-      "source_summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News",
-      "language": "en",
-      "title": "Британський головний велетень застерігає про акіатрофічний ризик і кіберрозрив попереду - AP News",
-      "summary": "Британський головний верфі застерігає про акіатрофічний ризик і кіберобвал попереду AP News.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "9e3056aa8372e04a9c17": {
-      "source_title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages - AP News",
-      "source_summary": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages AP News",
-      "language": "en",
-      "title": "Пакистан каже, що всі нападники загинули після нападу у гірничому таборі, в якому загинуло 8 заручників.",
-      "summary": "Пакистан сказал, что нападение на всех нападениех на шахтарные лагерии, убившее 8 заложников в АП Ньюс.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "6713981330bd3c0ceee4": {
-      "source_title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
-      "source_summary": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
-      "language": "en",
-      "title": "Pull stop представляє Палестину Action eptions from epterosis }'",
-      "summary": "Один офіцер поліції Великобританії сказав протестувачу, що коли б доповнити знак про арешт, то це не буде перешкодою.",
       "engine": "opus_mt",
       "translated_at": 1796554442
     }
