@@ -1,7 +1,133 @@
 {
   "schema": 1,
-  "updated": 1798016806,
+  "updated": 1798104191,
   "articles": {
+    "25dfd48170af9b01ff5a": {
+      "source_title": "„Włoszki szaleją!”. Polskie hity świątecznego jarmarku we Florencji",
+      "source_summary": "„Włoszki szaleją!”. Polskie hity świątecznego jarmarku we Florencji",
+      "language": "pl",
+      "title": "Польський вертикальний ярмарок у Флоренції.",
+      "summary": "Польський вертикальний ярмарок у Флоренції.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "a411df690b65c828fa18": {
+      "source_title": "Zamachy na przywódców albo „strzał ostrzegawczy”. Trump decyduje, co zrobić w sprawie Kuby",
+      "source_summary": "Zamachy na przywódców albo „strzał ostrzegawczy”. Trump decyduje, co zrobić w sprawie Kuby",
+      "language": "pl",
+      "title": "Трум вирішує, що робити з кубинськими керівниками, чи « попереджувальними стрілами ».",
+      "summary": "Трум вирішує, що робити з кубинськими керівниками, чи « попереджувальними стрілами ».",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "75ef02e10b3827fb21e2": {
+      "source_title": "Święta, bardzo zwyczajna, rodzina",
+      "source_summary": "Święta, bardzo zwyczajna, rodzina",
+      "language": "pl",
+      "title": "Різдво, дуже звичайна родина",
+      "summary": "Різдво, дуже звичайна родина",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "cea686bc69c5002157fd": {
+      "source_title": "Zgoda przez kolejne pół roku. Przedłużono chińsko-amerykańskie porozumienie z Pusan",
+      "source_summary": "Zgoda przez kolejne pół roku. Przedłużono chińsko-amerykańskie porozumienie z Pusan",
+      "language": "pl",
+      "title": "Домовились ще шість місяців, і ми продовжили Китайсько-американський договір з Пусаном.",
+      "summary": "Домовились ще шість місяців, і ми продовжили Китайсько-американський договір з Пусаном.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "36939fd881570c19a606": {
+      "source_title": "„Wszystko, czego chcemy na święta, to mówić po polsku”. Ambasada USA publikuje życzenia",
+      "source_summary": "„Wszystko, czego chcemy na święta, to mówić po polsku”. Ambasada USA publikuje życzenia",
+      "language": "pl",
+      "title": "Посол США видає бажання",
+      "summary": "Посол США видає бажання",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "81b1f2682a63b097305b": {
+      "source_title": "Dwa miesiące na czele ONZ. Pollard tymczasową szefową",
+      "source_summary": "Dwa miesiące na czele ONZ. Pollard tymczasową szefową",
+      "language": "pl",
+      "title": "Два місяці на чолі Організації Об’єднаних Націй.",
+      "summary": "Два місяці на чолі Організації Об’єднаних Націй.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "500ab545a0709d936c1d": {
+      "source_title": "Katastrofa autokaru z pielgrzymami. Węgry wydadzą kierowcę Polsce",
+      "source_summary": "Katastrofa autokaru z pielgrzymami. Węgry wydadzą kierowcę Polsce",
+      "language": "pl",
+      "title": "Угорщина видасть водія Польщі.",
+      "summary": "Угорщина видасть водія Польщі.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "b4ba6813b64b4e394d86": {
+      "source_title": "Ukraina odpowiedziała Rosji potężnym atakiem tuż przed zawieszeniem broni",
+      "source_summary": "Ukraina odpowiedziała Rosji potężnym atakiem tuż przed zawieszeniem broni",
+      "language": "pl",
+      "title": "Україна відреагувала на Росію сильним нападом якраз перед припиненням вогню.",
+      "summary": "Україна відреагувала на Росію сильним нападом якраз перед припиненням вогню.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "8ddd8eb145ab60122e80": {
+      "source_title": "SpaceX przyznaje: Prędkość Starlinków na okupowanych terenach Ukrainy jest ograniczona",
+      "source_summary": "SpaceX przyznaje: Prędkość Starlinków na okupowanych terenach Ukrainy jest ograniczona",
+      "language": "pl",
+      "title": "СпейсX визнає: швидкість Старлин у окупованих територіях України обмежена.",
+      "summary": "СпейсX визнає: швидкість Старлин у окупованих територіях України обмежена.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "160d27d215d00e472f22": {
+      "source_title": "Izrael wysyła „młode, poważne, kierujące się zasadami pary” w pobliże granicy z Egiptem",
+      "source_summary": "Izrael wysyła „młode, poważne, kierujące się zasadami pary” w pobliże granicy z Egiptem",
+      "language": "pl",
+      "title": "Ізраїль посилає « молодших, серйозних, гідних принципів пари» до кордону з Єгиптом.",
+      "summary": "Ізраїль посилає « молодших, серйозних, гідних принципів пари» до кордону з Єгиптом.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "3cedd983c56869ff9206": {
+      "source_title": "Dzieci wśród rannych po wypadku w Gdańsku. Kierowca po alkoholu i narkotykach",
+      "source_summary": "Dzieci wśród rannych po wypadku w Gdańsku. Kierowca po alkoholu i narkotykach",
+      "language": "pl",
+      "title": "Діти у поранених після нещасного випадку в Ґданська.",
+      "summary": "Діти у поранених після нещасного випадку в Ґданська.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "cdceac212e2547d22dff": {
+      "source_title": "Dzieci ze Słowenii wysłały do Świętego Mikołaja list długi na 314 metrów",
+      "source_summary": "Dzieci ze Słowenii wysłały do Świętego Mikołaja list długi na 314 metrów",
+      "language": "pl",
+      "title": "Діти зі Словенії написали Сантілу лист завдовжки 314 метри.",
+      "summary": "Діти зі Словенії написали Сантілу лист завдовжки 314 метри.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "17b946825b185cda5b94": {
+      "source_title": "Opady śniegu w Wigilię w dwóch województwach. IMGW wydał ostrzeżenie",
+      "source_summary": "Opady śniegu w Wigilię w dwóch województwach. IMGW wydał ostrzeżenie",
+      "language": "pl",
+      "title": "Снігова опа у Святвечір у двох воєводах.",
+      "summary": "Снігова опа у Святвечір у двох воєводах.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
+    "29a625934e9e007c17bd": {
+      "source_title": "Budynek Czerwonego Krzyża uszkodzony. Prawie milion osób bez prądu w Kijowie",
+      "source_summary": "Budynek Czerwonego Krzyża uszkodzony. Prawie milion osób bez prądu w Kijowie",
+      "language": "pl",
+      "title": "Майже мільйон людей без електрики в Києві, пошкоджений будинок Червоного Хреста.",
+      "summary": "Майже мільйон людей без електрики в Києві, пошкоджений будинок Червоного Хреста.",
+      "engine": "opus_mt",
+      "translated_at": 1798104191
+    },
     "677ff79423f275f15717": {
       "source_title": "Rakiety nad Kijowem. Rosyjskie bombowce poderwane, możliwe są kolejne ataki",
       "source_summary": "Rakiety nad Kijowem. Rosyjskie bombowce poderwane, możliwe są kolejne ataki",
@@ -16075,138 +16201,12 @@
       "summary": "Начальник розвідувальної служби UK MI6 попереджає про небезпеку ШІ, каже, що конфлікт з Росією не \"невиправний\" Рейтер",
       "engine": "opus_mt",
       "translated_at": 1796554442
-    },
-    "f6180834a4a38c628d9d": {
-      "source_title": "How long do solar batteries usually last?",
-      "source_summary": "How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.",
-      "language": "en",
-      "title": "Скільки часу зазвичай тривають сонячні батареї?",
-      "summary": "Скільки років можна очікувати від сонячної батареї?",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "733acff18f6d8755eb65": {
-      "source_title": "Big Changes Are Coming To Star Wars In 2027",
-      "source_summary": "A New Hope turning 50 in 2027 and returning to theaters in its original form isn't the only major Star Wars event on the docket for next year.",
-      "language": "en",
-      "title": "Великі зміни настають на війну за зірки в 2027 році",
-      "summary": "Нова надія, повернута на 50 в 2027 році, і повернення до театрів у початковій формі - це не єдина велика подія Зоряних війн на доці на наступний рік.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "791ddcce18764f46da8b": {
-      "source_title": "Fort Hood families and survivors meet Nidal Hasan’s execution with anguish and relief - AP News",
-      "source_summary": "Fort Hood families and survivors meet Nidal Hasan’s execution with anguish and relief AP News",
-      "language": "en",
-      "title": "Сім'ї Форт - Гуд і ті, що вижили, зустрічаються з Н'ян - Хасан - виконанням з болем і полегшенням - AP - News",
-      "summary": "Сім'ї Форт-Ход і ті, хто вижили, зустрічаються з Н'ян-Гасенсом, виконаним з мукою і полегшенням з ПП-Ні",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "24b1467680a609e671e6": {
-      "source_title": "Do you need a back-up bank account? Why millions of people already have one",
-      "source_summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-      "language": "en",
-      "title": "Вам потрібен резервний банківський рахунок? Чому мільйони людей вже мають один.",
-      "summary": "Відкладаючи гроші на потім, щоб полегшити бюджетування, то є багато причин чому люди мають більше, як один рахунок.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "856d54ac13081c20a3f7": {
-      "source_title": "Five celestial events to look out for this winter",
-      "source_summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-      "language": "en",
-      "title": "П'ять небесних подій, які можуть бути варті цієї зими.",
-      "summary": "Метеорічні зливи, надм'яни і комета - це одне з найсучасніших небесних подій, які чекають цієї зими.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "76f5785370eaf29a213f": {
-      "source_title": "Common problems with Fitbit devices and how to fix them",
-      "source_summary": "Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good.",
-      "language": "en",
-      "title": "Звичайні проблеми з портативними пристроями і як їх виправити",
-      "summary": "Дізнайтеся про найбільш поширені проблеми і про те, що робити, перш ніж назвати його \" кинути \" на краще.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "76c1dea0b413cd89e248": {
-      "source_title": "New York City activists rally against plan to raze and rebuild public housing",
-      "source_summary": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housingDozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday, decrying the city’s plan to raze and rebuild a Manhattan public housing development.Private developers are set to construct mixed-income units on a parcel where the Fulton and Elliott-Chelsea houses currently stand in Chelsea. Tenants have been promised apartments in the new building. Continue reading...",
-      "language": "en",
-      "title": "Делегати Нью - Йорка з'єднуються проти планів, щоб перебудувати громадське житло.",
-      "summary": "Протектори включають жертв розпаду смертельної будівлі у Флетбуші, яким все ще потрібні постійні житлові будинки активістів громади, зібрані поза межами міста Грасі, нью-йоркського мера, в суботу, дедінги планують облаштувати місто Разу і відбудувати громадський проект Манхеттена.Private розробники збираються будувати підрозділи змішаного прибутку на ділянці, де будинки Фултона і Еліота-Хельсі зараз стоять у Челсі. Тентани були обіцяні квартири у новому будинку. Продовжіть читати...",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "854ff28b59ce9c279318": {
-      "source_title": "Hits, misses and hidden gems - the games that made 2026",
-      "source_summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "language": "en",
-      "title": "Влучання, промахи і заховані самоцвіти - ігри 2026 року.",
-      "summary": "Це ігри, які привернули нашу увагу, і те, що вони нам розповіли про ширшу індустрію ігор.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "dd3516d394ee359c8084": {
-      "source_title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
-      "source_summary": "Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola.",
-      "language": "en",
-      "title": "5 Телефони Андроїда, які випереджують iPhone 18 на акумуляції",
-      "summary": "Найсвіжіший Про-фунфон Apple не є неприємним, коли йдеться про життя в акумуляторах, але він все ще не співпадає з деякими китайськими флагманами та однією мотолакою бюджету.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "c5d06b25d29695bdc85b": {
-      "source_title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-      "source_summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
-      "language": "en",
-      "title": "Трумп перейменовує 2 каліфорнійські пам'ятки на честь Джона Вейна після зміни імені аеропорту.",
-      "summary": "Президент Трамп назвав рішення видалити назву кінозірки з аеропорту Оранжевого округу \"жахливою.\"",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "322deb2aaa568b870ea5": {
-      "source_title": "Cars swept away as floods devastate Portugal’s Azores",
-      "source_summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
-      "language": "en",
-      "title": "Коли повінь спустошує Португалію, машини змиваються.",
-      "summary": "Потопні води промивали автомашини по вулицях Португалії ступили на острів Сао Міґель після дощу, якого азори побивали.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "b71609f1ea6a2db04e9a": {
-      "source_title": "10 fun tiny gadgets you've probably never heard of",
-      "source_summary": "Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages.",
-      "language": "en",
-      "title": "10 веселих крихітних гаджетів, про які ви, мабуть, ніколи не чули.",
-      "summary": "Крихітні технології чудово допомагають заощаджувати простір, і це дивовижно, що компанії можуть зібрати в такі маленькі пакунки.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "08e491d9a8f297fe8ded": {
-      "source_title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians, PM says - Reuters",
-      "source_summary": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians, PM says Reuters",
-      "language": "en",
-      "title": "Ювілей Бонді Біч \"дуже складно\" для єврейських австралійців, каже ПМ - Рейтер",
-      "summary": "Ювілей Бонді Біч \"дуже складно\" для єврейських австралійців, каже Рейтер.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "064e25c7578ffb1745eb": {
-      "source_title": "Exclusive: Katie Hobbs outlines plan to grow Democratic gains as new head of governors association - AP News",
-      "source_summary": "Exclusive: Katie Hobbs outlines plan to grow Democratic gains as new head of governors association AP News",
-      "language": "en",
-      "title": "Екватор: Keithi Hobbs планує зростання демократичних переваг як новий керівник асоціації губернаторів - AP News",
-      "summary": "Exclusive: Kithi Hobbs планує зростання демократичних переваг як новий керівник асоціації AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 10,
-    "remaining_candidates": 190
+    "new_translations": 14,
+    "remaining_candidates": 186
   }
 }
