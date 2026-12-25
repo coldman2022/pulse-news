@@ -1,7 +1,196 @@
 {
   "schema": 1,
-  "updated": 1798104191,
+  "updated": 1798191048,
   "articles": {
+    "24bb02ceedf1b7d260bf": {
+      "source_title": "UdSC — karta pobytu CUKR - Gov.pl - Gov.pl",
+      "source_summary": "UdSC — karta pobytu CUKR - Gov.pl Gov.pl",
+      "language": "pl",
+      "title": "UdSC — картка, що зберігається у CUKR - Gov.pl - Gov.pl",
+      "summary": "UdSC — картка, що зберігається у CUKR - Gov.phov.pl.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "e5d455cfca375f891aba": {
+      "source_title": "Ostra reakcja Chin na groźby Trumpa wobec Kuby. „USA muszą natychmiast zaprzestać”",
+      "source_summary": "Ostra reakcja Chin na groźby Trumpa wobec Kuby. „USA muszą natychmiast zaprzestać”",
+      "language": "pl",
+      "title": "Жахлива реакція Китаю на загрозу Куби. « США повинні негайно припинити свою діяльність»",
+      "summary": "Жахлива реакція Китаю на загрозу Куби. « США повинні негайно припинити свою діяльність»",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "539bdcf92fd258b1f87c": {
+      "source_title": "Usterka na Międzynarodowej Przestrzeni Kosmicznej. Astronauci musieli pilnie wyjść w przestrzeń kosmiczną",
+      "source_summary": "Usterka na Międzynarodowej Przestrzeni Kosmicznej. Astronauci musieli pilnie wyjść w przestrzeń kosmiczną",
+      "language": "pl",
+      "title": "Астронавти повинні були ретельно виходити в космос.",
+      "summary": "Астронавти повинні були ретельно виходити в космос.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "2a4b9787a9b01bb5f5b9": {
+      "source_title": "Światło betlejemskiej nocy. Ostatnie arcydzieło malarza „Króla Słońce”",
+      "source_summary": "Światło betlejemskiej nocy. Ostatnie arcydzieło malarza „Króla Słońce”",
+      "language": "pl",
+      "title": "Останній шедевр художника « Король Сонця»",
+      "summary": "Останній шедевр художника « Король Сонця»",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "4379210f0e6eb32b3b2f": {
+      "source_title": "Pożar w wigilijną noc w Złocieńcu. Mieszkańcy budynku byli wtedy na pasterce",
+      "source_summary": "Pożar w wigilijną noc w Złocieńcu. Mieszkańcy budynku byli wtedy na pasterce",
+      "language": "pl",
+      "title": "У той час мешканці будинку були на пасовищі.",
+      "summary": "У той час мешканці будинку були на пасовищі.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "a120bcb9f54e1b26d817": {
+      "source_title": "Były brytyjski minister wezwany do Moskwy. Rosja stawia mu zarzuty",
+      "source_summary": "Były brytyjski minister wezwany do Moskwy. Rosja stawia mu zarzuty",
+      "language": "pl",
+      "title": "Колишній міністр Великобританії викликає звинувачення в Москві.",
+      "summary": "Колишній міністр Великобританії викликає звинувачення в Москві.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "c36199b520dd8fe14bee": {
+      "source_title": "Nowe miasto na Podlasiu. Wraca na mapę Polski po 157 latach przerwy",
+      "source_summary": "Nowe miasto na Podlasiu. Wraca na mapę Polski po 157 latach przerwy",
+      "language": "pl",
+      "title": "Нове місто на Підлясі повертається на карту Польщі після 157 років перерви.",
+      "summary": "Нове місто на Підлясі повертається на карту Польщі після 157 років перерви.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "15c37b5b57b4f6ab4e18": {
+      "source_title": "Najczęściej czytane książki na świecie. Zaskakujące starcie w czołówce",
+      "source_summary": "Najczęściej czytane książki na świecie. Zaskakujące starcie w czołówce",
+      "language": "pl",
+      "title": "Незвичайні польоти на льоту",
+      "summary": "Незвичайні польоти на льоту",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "3a93798866935fc98a0d": {
+      "source_title": "Mniej potu, więcej spokoju. Oto najważniejszy trend zdrowotny na 2027 rok",
+      "source_summary": "Mniej potu, więcej spokoju. Oto najważniejszy trend zdrowotny na 2027 rok",
+      "language": "pl",
+      "title": "Це найважливіша тенденція для здоров'я на 2027 рік.",
+      "summary": "Це найважливіша тенденція для здоров'я на 2027 рік.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "5b54890190ead70e2cc1": {
+      "source_title": "Rząd zalecił posiadanie gotówki, w części banków jej zabrakło",
+      "source_summary": "Rząd zalecił posiadanie gotówki, w części banków jej zabrakło",
+      "language": "pl",
+      "title": "Уряд запропонував мати готівку. У деяких банках її не було.",
+      "summary": "Уряд запропонував мати готівку. У деяких банках її не було.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "8253348dd79dd2ce1af0": {
+      "source_title": "„To rekordowe ciepło” . Majowa temperatura w Alpach",
+      "source_summary": "„To rekordowe ciepło” . Majowa temperatura w Alpach",
+      "language": "pl",
+      "title": "« Це рекордне тепло» . Травна температура в Альпах",
+      "summary": "« Це рекордне тепло» . Травна температура в Альпах",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "6334ab9cf77caa791081": {
+      "source_title": "Osobówka uderzyła w sygnalizację świetlną na DK94. Nie żyje dwóch mężczyzn",
+      "source_summary": "Osobówka uderzyła w sygnalizację świetlną na DK94. Nie żyje dwóch mężczyzn",
+      "language": "pl",
+      "title": "Особа вдарила світлофора на DK94.",
+      "summary": "Особа вдарила світлофора на DK94.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "f8daa4b876779131fe00": {
+      "source_title": "Duży pożar w Bochni. Płonie hala magazynowa",
+      "source_summary": "Duży pożar w Bochni. Płonie hala magazynowa",
+      "language": "pl",
+      "title": "Велика пожежа в Бохні.",
+      "summary": "Велика пожежа в Бохні.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "16eccded1db5276e0e35": {
+      "source_title": "Japonia zapłaci USA ponad 10 mld dolarów. Trump chciał niemal dwa razy więcej",
+      "source_summary": "Japonia zapłaci USA ponad 10 mld dolarów. Trump chciał niemal dwa razy więcej",
+      "language": "pl",
+      "title": "Японці платять США понад 10 мільярдів доларів, тож Трум хотів вдвічі більше.",
+      "summary": "Японці платять США понад 10 мільярдів доларів, тож Трум хотів вдвічі більше.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "f030585a08101dad293d": {
+      "source_title": "Fedorow: Cztery osoby ranne na południu Ukrainy",
+      "source_summary": "Fedorow: Cztery osoby ranne na południu Ukrainy",
+      "language": "pl",
+      "title": "Федогор. Чотири поранені на півдні України",
+      "summary": "Федогор. Чотири поранені на півдні України",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "25121abdc6442b7f5f70": {
+      "source_title": "Bożonarodzeniowe przesłanie Trumpa: Kuba państwem upadłym, Iran nie przetrwa długo",
+      "source_summary": "Bożonarodzeniowe przesłanie Trumpa: Kuba państwem upadłym, Iran nie przetrwa długo",
+      "language": "pl",
+      "title": "Трампа, релігійна звістка.",
+      "summary": "Трампа, релігійна звістка.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "75073021636e8029212a": {
+      "source_title": "„Nie jesteśmy już sami, Pan jest z nami”. Papież o nadziei i „pokoju Bożego Narodzenia”",
+      "source_summary": "„Nie jesteśmy już sami, Pan jest z nami”. Papież o nadziei i „pokoju Bożego Narodzenia”",
+      "language": "pl",
+      "title": "Папа з надією і « Мир Різдва»",
+      "summary": "Папа з надією і « Мир Різдва»",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "4fa492c00a9f0ba54c96": {
+      "source_title": "Oto najpiękniejszy dom na świecie. Znajdziecie go pod Krakowem",
+      "source_summary": "Oto najpiękniejszy dom na świecie. Znajdziecie go pod Krakowem",
+      "language": "pl",
+      "title": "Це найкрасивіший будинок у світі.",
+      "summary": "Це найкрасивіший будинок у світі.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "f9e44f234cd7491c778d": {
+      "source_title": "Dojdzie do interwencji militarnej na Kubie? Trump: w ciągu kilku tygodni ustalimy",
+      "source_summary": "Dojdzie do interwencji militarnej na Kubie? Trump: w ciągu kilku tygodni ustalimy",
+      "language": "pl",
+      "title": "Додому для військового втручання на Кубі?",
+      "summary": "Додому для військового втручання на Кубі?",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "891053ca90d514d639e7": {
+      "source_title": "Katastrofa w Peru. Rośnie liczba ofiar osunięcia ziemi",
+      "source_summary": "Katastrofa w Peru. Rośnie liczba ofiar osunięcia ziemi",
+      "language": "pl",
+      "title": "Кількість жертв зсуву в Перу зростає",
+      "summary": "Кількість жертв зсуву в Перу зростає",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
+    "cf6c2ab424bedf6cd2e3": {
+      "source_title": "Cyberatak na Urząd Miasta Krakowa. Część ważnych dla mieszkańców usług nie działa",
+      "source_summary": "Cyberatak na Urząd Miasta Krakowa. Część ważnych dla mieszkańców usług nie działa",
+      "language": "pl",
+      "title": "Кібератака з Національного центру міста. Деякі служби, важливі для населення, не працюють.",
+      "summary": "Кібератака з Національного центру міста. Деякі служби, важливі для населення, не працюють.",
+      "engine": "opus_mt",
+      "translated_at": 1798191048
+    },
     "25dfd48170af9b01ff5a": {
       "source_title": "„Włoszki szaleją!”. Polskie hity świątecznego jarmarku we Florencji",
       "source_summary": "„Włoszki szaleją!”. Polskie hity świątecznego jarmarku we Florencji",
@@ -629,15 +818,6 @@
       "language": "pl",
       "title": "Суд виніс вирок, сім'я вимагала довічне ув’язнення.",
       "summary": "Суд виніс вирок, сім'я вимагала довічне ув’язнення.",
-      "engine": "opus_mt",
-      "translated_at": 1797669414
-    },
-    "24bb02ceedf1b7d260bf": {
-      "source_title": "- Gov.pl",
-      "source_summary": "Gov.pl",
-      "language": "pl",
-      "title": "- Гов.п.",
-      "summary": "Гов.п.",
       "engine": "opus_mt",
       "translated_at": 1797669414
     },
@@ -16021,192 +16201,12 @@
       "summary": "Дані пів мільйона норвежців у руках хакерів.",
       "engine": "opus_mt",
       "translated_at": 1796645295
-    },
-    "b3a1b3b9073043413f71": {
-      "source_title": "Marine Le Pen wzywa do odrodzenia Europy. „To wielka zmiana”",
-      "source_summary": "Marine Le Pen wzywa do odrodzenia Europy. „To wielka zmiana”",
-      "language": "pl",
-      "title": "Марін Ле Пен закликає відновити Європу. « Це велика зміна»",
-      "summary": "Марін Ле Пен закликає відновити Європу. « Це велика зміна»",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "530f5ab0f361917262b8": {
-      "source_title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "source_summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-      "language": "en",
-      "title": "Поневолювачі вбивають 8 заручників під час нападу на проект видобутку золота в Пакистані",
-      "summary": "Серед тих, хто загинув, було троє іноземців.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "6ea9676132902ba4ba1e": {
-      "source_title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-      "source_summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
-      "language": "en",
-      "title": "Блискавка спричиняється не менше п'яти разів.",
-      "summary": "Потопні води змивають автомашини й інкубаційні доми на Сан - Міґелі, найбільшому острові архіпелагу.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "b1df9eba043efe752777": {
-      "source_title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
-      "source_summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two peopleIndia’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure.The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, also known as the Vandalur zoo, in Tamil Nadu state on Saturday morning, state forest minister RV Ranjithkumar said. “Search operations to locate the tiger that went missing ... are being carried out inte",
-      "language": "en",
-      "title": "Перебіг зоологічного зоопарку в Індії стимулює пошук за допомогою дронів, кумосів та кіз.",
-      "summary": "Кров і живі козли, які розміщуються як принада, щоб приманити великого кота на ім'я Т37, який був захоплений і збережений у Тамільському місті Наду, після звітів, вбили двох людей у південній частині штату Санна, застосували бойовики, термальні дрони і навіть кози, щоб знайти тигра, що втік із загородження зоопарку. Тигр, на ім'я Т37, зник від клітки в Аріньарському зоопарку Анна, також відомий як зоопарк вандалюр, у штаті Таміду вранці в суботу, міністр лісу Рундіткумар сказав.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "c2d0e39df056fc8c0284": {
-      "source_title": "Arch Manning hit hard by Georgia in SEC title game loss. ‘He battled,’ Sarkisian says - AP News",
-      "source_summary": "Arch Manning hit hard by Georgia in SEC title game loss. ‘He battled,’ Sarkisian says AP News",
-      "language": "en",
-      "title": "Грузинська гра \"Озера\" ударила армічної мантації \"Грузія\" у втраті.",
-      "summary": "Грузинська гра \"Згуба\" робить удар на Аркуш-Монінг.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "939e18f017c5a6c60615": {
-      "source_title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-      "source_summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
-      "language": "en",
-      "title": "Hegset викликає виконання Форт-Худ з вистріленням магайса",
-      "summary": "Секрет оборони США Піт Гегеста назвав страту загону у Форт-Худ кермовика Н'ян Хасана прямо заразі.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "6dc6dd3e86cb04935ab8": {
-      "source_title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran - AP News",
-      "source_summary": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran AP News",
-      "language": "en",
-      "title": "Центральний ЦРУ каже, що Росія не припинить війну в Україні цієї зими, вуздечки на Ірані вісті",
-      "summary": "Центральний ЦРУ каже, що Росія не припинить війну в Україні цієї зими, пом'якшує терпінь на Ірані Ньюз.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "8a75110774186ea50012": {
-      "source_title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-      "source_summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-      "language": "en",
-      "title": "Ізраїльські ультра- ортодоксові лідери обговорюють пропозицію коаліції Eisencotets",
-      "summary": "Розмови про звільнення від військової служби продовжуються, коли Ейзенкот приходить на термін створення нового уряду.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "772d7615b9a5cfdcf8c7": {
-      "source_title": "Grenade injures Lebanese security forces during Hezbollah protests",
-      "source_summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
-      "language": "en",
-      "title": "Граната ранить примари Ліванської безпеки під час протестів Гезболла.",
-      "summary": "Більше 80 ліванських солдатів і працівників безпеки було поранено під час сутичок на про-Гезболлаських протестах.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "137a58c69fd8ab9ed371": {
-      "source_title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
-      "source_summary": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says Reuters",
-      "language": "en",
-      "title": "Неймовірно, що Росія має угоду з Україною, щоб покінчити з війною до весни, сказав директор ЦРУ Рейтер.",
-      "summary": "Уряд ЦРУ повідомляє, що Росія навряд чи зможе припинити війну до весни, повідомляє агентство Рейтер.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "4b419c90300c292e5355": {
-      "source_title": "One last championship Saturday for conference title games before they fade away - AP News",
-      "source_summary": "One last championship Saturday for conference title games before they fade away AP News",
-      "language": "en",
-      "title": "Остання субота чемпіонату за ігри-головні ігри на конференції, перш ніж вони зникнуть - AP News",
-      "summary": "Остання субота чемпіонату за ігри з заголовками на конференції, перш ніж вони зникнуть з AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "552fa1e1240de321d80e": {
-      "source_title": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal - AP News",
-      "source_summary": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal AP News",
-      "language": "en",
-      "title": "Abdul El-Sayed, вхідний сенатор США з Мічигану, погоджується з книжковою угодою - AP News",
-      "summary": "Abdul El-Sayed, oneing US Senator з Мічигану, погоджується з book AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "237ed1a8c016b2dfde08": {
-      "source_title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-      "source_summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-      "language": "en",
-      "title": "Страх перед тим, як у ДРК з'явиться інший бунтар, зростає внаслідок боротьби біля Увіри.",
-      "summary": "Відновлені сутички змушують сім'ї зі своїх домів, де багато людей втікають у сусідню Бурунді.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "716ef35eed6800479b32": {
-      "source_title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-      "source_summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-      "language": "en",
-      "title": "Чому ті, що викидають цигарки на Газу?",
-      "summary": "Ізраїльські квадрокоптери скидають цигарки, каву та запальнички через Газу разом з листівками.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "247634189092d4c076bb": {
-      "source_title": "Human remains found after shark attack on surfer in Australia",
-      "source_summary": "A surfboard was also found by the search and rescue operation launched after the reported shark attack.",
-      "language": "en",
-      "title": "Після нападу акул на серфінг в Австралії знайдено людські рештки.",
-      "summary": "Також знайшли серфінг на борту пошукової та рятувальної служби, яку було проведено після нападу акули.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "701efbd8fd71276c0619": {
-      "source_title": "David Harbour Played A James Bond Character Before Stranger Things Made Him A Star",
-      "source_summary": "Daniel Craig's James Bond faced off against a pre-Stranger Things David Harbour as a corrupt CIA agent during one of his on-screen appearances as 007.",
-      "language": "en",
-      "title": "Дейвід Харбор грав роль Джеймса Бонда перед тим, як дивні речі зробили його зіркою",
-      "summary": "Деніела Крейга Бонда було проти перед-задушливого Те, що Девід Харбор був корумпованим агентом ЦРУ під час його екранного вигляду як 007.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "299613c0a0ebbd1ba142": {
-      "source_title": "Georgia joins Wake Forest and Utah as CFP auto qualifiers; Texas awaits word on bye or home game - AP News",
-      "source_summary": "Georgia joins Wake Forest and Utah as CFP auto qualifiers; Texas awaits word on bye or home game AP News",
-      "language": "en",
-      "title": "Грузія разом з лісами Вейк і Ютою, як автопараметри CFP; Техас чекає на слово після прощання або додому - AP News",
-      "summary": "Грузія разом з лісами Вейк і Ютою, як автопараметри CFP; Техас чекає на слово після прощання або на домашню гру AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "51a8c369ae729781c2b8": {
-      "source_title": "France to slash Russian tourist visas by half in 2027",
-      "source_summary": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
-      "language": "en",
-      "title": "Франція, щоб скоротити російські туристичні візи на половину у 2027 році.",
-      "summary": "Російським дипломатам також потрібно буде отримати дозвіл на подорож з Франції до інших Шенгенських країн.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "3ef179b7dcf64fcd94bc": {
-      "source_title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
-      "source_summary": "Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected.",
-      "language": "en",
-      "title": "Як перейменувати пристрій Bluetooth на вашому iPhone, iPad і Mac",
-      "summary": "Довгі і заплутані назви пристроїв Bluetooth нікому не допоможуть. Перейменуйте ваші пристрої на обладнаннях Apple, щоб стежити за тим, що з' єднано.",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
-    },
-    "2d12035ed35e320026a8": {
-      "source_title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-      "source_summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
-      "language": "en",
-      "title": "Американський шеф шпигунів УБЕ застерігає про небезпеку АІ, повідомляє, що конфлікт з Росією не \"невиправний\" - Рейтер.",
-      "summary": "Начальник розвідувальної служби UK MI6 попереджає про небезпеку ШІ, каже, що конфлікт з Росією не \"невиправний\" Рейтер",
-      "engine": "opus_mt",
-      "translated_at": 1796554442
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 14,
-    "remaining_candidates": 186
+    "new_translations": 21,
+    "remaining_candidates": 179
   }
 }
