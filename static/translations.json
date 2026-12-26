@@ -1,7 +1,196 @@
 {
   "schema": 1,
-  "updated": 1798191048,
+  "updated": 1798275915,
   "articles": {
+    "0fd4e5827d908a6b2869": {
+      "source_title": "Świąteczny rozejm między Rosją a Ukrainą dobiegł końca",
+      "source_summary": "Świąteczny rozejm między Rosją a Ukrainą dobiegł końca",
+      "language": "pl",
+      "title": "Свята війна між Росією та Україною закінчилась.",
+      "summary": "Свята війна між Росією та Україною закінчилась.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "26938b5375c9f1f44957": {
+      "source_title": "Awaria na stoku. 24 osoby utknęły na wyciągu krzesełkowym w Białce Tatrzańskiej",
+      "source_summary": "Awaria na stoku. 24 osoby utknęły na wyciągu krzesełkowym w Białce Tatrzańskiej",
+      "language": "pl",
+      "title": "24 людини спакували кремнієву виписку в Татцорі (Білце).",
+      "summary": "24 людини спакували кремнієву виписку в Татцорі (Білце).",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "a3e9e439adcef7c7c2be": {
+      "source_title": "Rosyjski samolot naruszył fińską przestrzeń powietrzną? Oświadczenie resortu",
+      "source_summary": "Rosyjski samolot naruszył fińską przestrzeń powietrzną? Oświadczenie resortu",
+      "language": "pl",
+      "title": "Російський літак перекинувся на фінський простір.",
+      "summary": "Російський літак перекинувся на фінський простір.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "9c95b5a099551fc4fc5b": {
+      "source_title": "Finlandia: Rosyjska rakieta leciała w kierunku obiektów wojskowych. „Niczego nie możemy być pewni”",
+      "source_summary": "Finlandia: Rosyjska rakieta leciała w kierunku obiektów wojskowych. „Niczego nie możemy być pewni”",
+      "language": "pl",
+      "title": "Фінляндія: Російська ракета летіла до військових об'єктів.",
+      "summary": "Фінляндія: Російська ракета летіла до військових об'єктів.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "c043a030218fd607fcb6": {
+      "source_title": "„Niech spłoną wasze wioski”. Przemoc na ulicach Izraela, apel byłych przywódców",
+      "source_summary": "„Niech spłoną wasze wioski”. Przemoc na ulicach Izraela, apel byłych przywódców",
+      "language": "pl",
+      "title": "Насилля на вулицях Ізраїлю, заклик колишніх керівників",
+      "summary": "Насилля на вулицях Ізраїлю, заклик колишніх керівників",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "2f9d94d20d81305a072b": {
+      "source_title": "Odpowiedzialny za rzeź Pragi uznany za świętego. Rosyjska Cerkiew kanonizuje Suworowa",
+      "source_summary": "Odpowiedzialny za rzeź Pragi uznany za świętego. Rosyjska Cerkiew kanonizuje Suworowa",
+      "language": "pl",
+      "title": "Російська церква канонізує Сувору",
+      "summary": "Російська церква канонізує Сувору",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "11980e089a73dbc5b538": {
+      "source_title": "Cztery lata bez odpowiedzi. Tajne rozmowy Steve’a Witkoffa z talibami i potwierdzenie DNA",
+      "source_summary": "Cztery lata bez odpowiedzi. Tajne rozmowy Steve’a Witkoffa z talibami i potwierdzenie DNA",
+      "language": "pl",
+      "title": "Чотири роки без відповіді.",
+      "summary": "Чотири роки без відповіді.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "98af5af437a3dab06381": {
+      "source_title": "IMGW ostrzega przed gęstą mgłą. Uwaga na trudne warunki na drogach",
+      "source_summary": "IMGW ostrzega przed gęstą mgłą. Uwaga na trudne warunki na drogach",
+      "language": "pl",
+      "title": "МОГВ попереджає про густий туман.",
+      "summary": "МОГВ попереджає про густий туман.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "32158df438a8a260c6a5": {
+      "source_title": "Zmarł Romain Zaleski – francusko-polski magnat finansowy. Miał 93 lata",
+      "source_summary": "Zmarł Romain Zaleski – francusko-polski magnat finansowy. Miał 93 lata",
+      "language": "pl",
+      "title": "У нього було 93 роки.",
+      "summary": "У нього було 93 роки.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "078fe9314cebbb61141e": {
+      "source_title": "Ilu Polaków naprawdę chodzi do kościoła? Statystyki mogą zastanawiać",
+      "source_summary": "Ilu Polaków naprawdę chodzi do kościoła? Statystyki mogą zastanawiać",
+      "language": "pl",
+      "title": "Скільки поляків дійсно ходять до церкви?",
+      "summary": "Скільки поляків дійсно ходять до церкви?",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "bcb81b60d33a1821db96": {
+      "source_title": "Hakerski atak na kościelne strony w Wigilię. Cyberprzestępcy zażądali okupu",
+      "source_summary": "Hakerski atak na kościelne strony w Wigilię. Cyberprzestępcy zażądali okupu",
+      "language": "pl",
+      "title": "Циберни вимагали викупу.",
+      "summary": "Циберни вимагали викупу.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "5136238dd16605b50004": {
+      "source_title": "Błysk w Kosmosie. AI dostrzegło coś, czego nie zauważano przez sześć dekad",
+      "source_summary": "Błysk w Kosmosie. AI dostrzegło coś, czego nie zauważano przez sześć dekad",
+      "language": "pl",
+      "title": "Блискавка в Космосі.",
+      "summary": "Блискавка в Космосі.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "5421ccaa61f7840c61a9": {
+      "source_title": "Rosja zwiększa pobór do armii. Putin podpisał dekret o mobilizacji",
+      "source_summary": "Rosja zwiększa pobór do armii. Putin podpisał dekret o mobilizacji",
+      "language": "pl",
+      "title": "Путін підписав постанову про мобілізацію.",
+      "summary": "Путін підписав постанову про мобілізацію.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "b08c8354234d966675a4": {
+      "source_title": "Śmierć gwiazdy sprintu. Clarence Munyai zmarł w wieku 28 lat",
+      "source_summary": "Śmierć gwiazdy sprintu. Clarence Munyai zmarł w wieku 28 lat",
+      "language": "pl",
+      "title": "Кларенс Муней помер у 28 років.",
+      "summary": "Кларенс Муней помер у 28 років.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "2a455f287252730c8a6d": {
+      "source_title": "Będą przynajmniej kolejne dwa lata wojny? Putin pozbawia złudzeń oligarchów",
+      "source_summary": "Będą przynajmniej kolejne dwa lata wojny? Putin pozbawia złudzeń oligarchów",
+      "language": "pl",
+      "title": "Путін позбавляє Олімпійських ігор ілюзії",
+      "summary": "Путін позбавляє Олімпійських ігор ілюзії",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "22c86467496969273dbe": {
+      "source_title": "Nie żyje Kazimierz Wiśniak. Jeden z założycieli Piwnicy pod Baranami",
+      "source_summary": "Nie żyje Kazimierz Wiśniak. Jeden z założycieli Piwnicy pod Baranami",
+      "language": "pl",
+      "title": "Один з засновників пивоварі Баранів.",
+      "summary": "Один з засновників пивоварі Баранів.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "8ae989ba806fa93ae200": {
+      "source_title": "Sztuczne jezioro ocali… czosnek",
+      "source_summary": "Sztuczne jezioro ocali… czosnek",
+      "language": "pl",
+      "title": "За допомогою штучного озера можна врятувати часник.",
+      "summary": "За допомогою штучного озера можна врятувати часник.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "1d204250025ba1fe807d": {
+      "source_title": "Papież udzielił błogosławieństwa Urbi et Orbi. O czym mówił w orędziu?",
+      "source_summary": "Papież udzielił błogosławieństwa Urbi et Orbi. O czym mówił w orędziu?",
+      "language": "pl",
+      "title": "Папа поблагословив Урбі et Orbi.",
+      "summary": "Папа поблагословив Урбі et Orbi.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "1e0ab6ac185c4ae24f2f": {
+      "source_title": "Ponad 150 pijanych kierowców. Policja podsumowała Wigilię na drogach",
+      "source_summary": "Ponad 150 pijanych kierowców. Policja podsumowała Wigilię na drogach",
+      "language": "pl",
+      "title": "Поліція підготувала свято на дорогах більш ніж 150 водіїв - п’яниць.",
+      "summary": "Поліція підготувала свято на дорогах більш ніж 150 водіїв - п’яниць.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "43a1e27c4af41284dd50": {
+      "source_title": "Most Kerczeński naprawiony? Rosjanie ogłaszają wznowienie ruchu",
+      "source_summary": "Most Kerczeński naprawiony? Rosjanie ogłaszają wznowienie ruchu",
+      "language": "pl",
+      "title": "Керченський міст полагоджено? Росіяни оголошують відродження руху.",
+      "summary": "Керченський міст полагоджено? Росіяни оголошують відродження руху.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
+    "ffa0db3a1c83a65d3bf8": {
+      "source_title": "Podpalają kościoły i dewastują klasztory. Tak wyglądają święta chrześcijan na Zachodnim Brzegu",
+      "source_summary": "Podpalają kościoły i dewastują klasztory. Tak wyglądają święta chrześcijan na Zachodnim Brzegu",
+      "language": "pl",
+      "title": "Так виглядають свята християн на західному березі моря.",
+      "summary": "Так виглядають свята християн на західному березі моря.",
+      "engine": "opus_mt",
+      "translated_at": 1798275915
+    },
     "24bb02ceedf1b7d260bf": {
       "source_title": "UdSC — karta pobytu CUKR - Gov.pl - Gov.pl",
       "source_summary": "UdSC — karta pobytu CUKR - Gov.pl Gov.pl",
@@ -16010,195 +16199,6 @@
       "language": "en",
       "title": "Гамбійський президент виграє третій термін під час тісного виборів.",
       "summary": "Адама Бэрроу почти бьёт своего главного конкурента и бывший преследователь Усайну Дарбоу, показывают результаты.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "bc160cc63ed3a67d771d": {
-      "source_title": "Flash floods tear through villages in Indonesia’s Aceh",
-      "source_summary": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
-      "language": "en",
-      "title": "Індонезійські села, що проливаються спалахами спалахів спалаху",
-      "summary": "Індонезійські повені та зсуви знову наносяться на територію Ачех, через рік після спустошливих повеней, затоплених у Суматрі.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "0cb2467172f721042306": {
-      "source_title": "The powerful figures and detail behind Man City deception - over 958 pages",
-      "source_summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
-      "language": "en",
-      "title": "Могутні цифри та деталі, що лежать за обманом людини - понад 958 сторінок",
-      "summary": "BBC Sport дивиться на ключові пункти з 958-сторінкового рішення незалежної комісії у фінансові порушення міста людини.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "f8931362a29b07f60527": {
-      "source_title": "How to cancel your SiriusXM account",
-      "source_summary": "Canceling SiriusXM doesn't have to be a hassle. Learn which route fits your situation and how to avoid paying for one more month you won't use.",
-      "language": "en",
-      "title": "Як скасувати ваш обліковий запис CrieriXM",
-      "summary": "Вивчити, який маршрут пасуватиме до вашої ситуації, і як уникнути сплати за ще один місяць, яким ви не будете користуватися.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "6cd6df1d32384a9f1428": {
-      "source_title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
-      "source_summary": "Incoming Senate majority leader will seek to transform America into the ‘shining city on the hill’ before retiringChuck Schumer pledged to spend the next two years working to elect Democratic supermajorities in Congress and a Democratic president to replace Donald Trump even as the incoming majority Senate leader announced his own retirement in 2028.Schumer, 76, announced he would leave his job just days after he won a bid to return as the party’s leader in the Senate, staving off a progressive-backed challenger. The New York senator has been a huge force in American politics for decades, who",
-      "language": "en",
-      "title": "Чак Шумер намагається використати наступні два роки, щоб почати в рузефельській е",
-      "summary": "Вхідна більшість лідерів сенатів будуть намагатися перетворити Америку на місто, що виїжджає на схід перед тим, як буде проводити наступні два роки, працюючи над вибраними Демократичними супермайджами в Конгресі і демократичним президентом замінити Дональда Трампа, навіть коли майбутній лідер Сенату оголосив про свою власну пенсію у 2028.Schumer, 76, оголосив, що залишить свою роботу через кілька днів після того, як він виграв зробити крок назад, як лідер партії в Сенаті, що викинув прогресивного виклика.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "548770981a2ab3cf465f": {
-      "source_title": "‘Sense and Sensibility’ Costume Designer Grace Snell ‘Had to Get Really Personal’ for Her First Foray Into Period Work",
-      "source_summary": "Twenty years ago, a pair of Converse sneakers included in Sofia Coppola’s period drama “Marie Antoinette” hit the world of costume design like an atom bomb. It was a simple, yet punk-rock, artistic choice that perfectly embodied the disruptive energy the film brought to the sometimes-stodgy period-piece genre. At the Academy Awards in 2007, the […]",
-      "language": "en",
-      "title": "}Саме і няня, дизайнер Гранде Снел дріт, щоб дійсно отримати особисту перевагу для свого першого \"Впівденно\"",
-      "summary": "Двадцять років тому двоє конверсантних кросівок, включених у період Софії Копполя, де ♫ Марія Антуанета } ступила на світ костюмованого дизайну, як атомна бомба. Це був простий, але панк-рок, художній вибір, який ідеально втілив руйнівну енергію, яку фільм приніс іноді-тототодному жанру періоду-хмару. У Академії в 2007 році.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "ef0ce72a86b0aec84b41": {
-      "source_title": "Here's why your emails might be going to spam (and how you can fix it)",
-      "source_summary": "Your emails could be landing in spam without you ever knowing. Learn why filters flag messages and what can help your emails reach the inbox.",
-      "language": "en",
-      "title": "Ось чому у ваших листах можуть з'явитися спам (і як їх виправити)",
-      "summary": "Якщо ви ніколи не знаєте, що робити, ваші електронні повідомлення можуть потрапити у спам.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "ead0e370247757cf9643": {
-      "source_title": "The uncredited father of the CD has died",
-      "source_summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]",
-      "language": "en",
-      "title": "Нерозмірений батько КД помер.",
-      "summary": "Джеймс Рассел навіть розробив ідею заміни патефонної голки променями світла і зберіганням музики у цифровому вигляді до 1964 року. Він навіть розробив процес виправлення помилок, який міг би повернутися до цифрової музики і вилучити тріщини та поп. На відміну від CD, його версія оптичної музики мала б [...]",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "0371f825b4eb12b2c295": {
-      "source_title": "Why are right-wing parties winning more votes in Europe?",
-      "source_summary": "Vote share for right-wing parties is on the rise across the European Union.",
-      "language": "en",
-      "title": "Чому праві сторони перемагають більше голосів в Європі?",
-      "summary": "Спільна частка голосових партій за правими крилами зростає по Європейському Союзі.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "dd5cb1358ac816e7f2f7": {
-      "source_title": "Iran allows women to get motorcycle licenses, with hijab mandatory",
-      "source_summary": "Iran has opened the way for women to obtain motorcycle licenses for the first time, ending years of legal uncertainty. But applicants must still follow strict safety rules and wear the mandatory hijab.",
-      "language": "en",
-      "title": "Іран дозволяє жінкам отримати ліцензію на мотоцикл з обов'язковою умовою для хіджабів.",
-      "summary": "Иран разрешил женщинам впервые получить лицензию на мотоциклы, и закончились годы законной неопределенности, но заявники все еще должны следить строгим правилам безопасности и носить обязательную гиджаб.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "d166575987a070e1b5b3": {
-      "source_title": "Why plugging in your laptop always gives the best gaming performance",
-      "source_summary": "Gaming on battery sounds convenient until your laptop starts to struggle. Learn why it happens and when playing unplugged can still be worth it.",
-      "language": "en",
-      "title": "Чому підключення до ноутбука завжди дає найкращі результати",
-      "summary": "Позначення на акумуляторі звучить зручно, доки ваш ноутбук не почне боротися. Дізнайтеся, чому він відбувається, і якщо ви не заблокували його, ви можете його і не вимкнути.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "76d2c948885bee97f100": {
-      "source_title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack - AP News",
-      "source_summary": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack AP News",
-      "language": "en",
-      "title": "Пакистан звинувачує індійське шпигунське агентство в оркеструванні смертельних мін.",
-      "summary": "Пакистан звинувачує індійське шпигунське агентство в оркеструванні смертоносної міни в AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "bea34c5cb94eaa8f2e81": {
-      "source_title": "Gambia: President Adama Barrow wins re-election",
-      "source_summary": "Gambia's electoral commission says incumbent Adama Barrow, who came to power a decade ago, has secured a third term.",
-      "language": "en",
-      "title": "Гамбія: президент Адама Барроу виграє перевиборення.",
-      "summary": "Виборча комісія Гамбії повідомляє, що представник Адами Барроу, який прийшов до влади десять років тому, здобув третій термін.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "200393934d948207846f": {
-      "source_title": "Burnham to make decision on BBC funding within days, sources say",
-      "source_summary": "PM likely to cut TV licence fee and offer discounts for poorer viewers in return for making streaming users payAndy Burnham will decide the fate of the BBC within days, according to government sources, with the prime minister likely to offer a cut in the TV licence fee and discounts for poorer viewers in return for forcing more people to pay for the corporation.Burnham has been presented with a list of options for how to fund the corporation in the long term amid the decline of live television, and will make his decision before Christmas, insiders say. Continue reading...",
-      "language": "en",
-      "title": "Burnham, щоб прийняти рішення щодо фінансування BBC протягом кількох днів, кажуть джерела",
-      "summary": "ПРИБЛИЗНО, щоб зменшити плату за ліцензію на телебачення і запропонувати знижку для бідніших глядачів у відповідь за те, що вони заплатять споживачам комп'ютерну комп'ютерну комп'ютерну комп'ютерну комп'ютерну комп'ютерну комп'ютерну комп'ютерну компенсацію за те, що вони змушують більше людей платити за корпорацію. Бюрнхем було представлено списком варіантів, за які можна фінансувати корпорацію в довгостроковому періоді серед зменшення рівня існування телебачення, і він прийме рішення перед Різдвом, скажімо.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "bb80c11441fbdda9caf9": {
-      "source_title": "Bill clamping down on chipmaking equipment could slip to next year, senator says",
-      "source_summary": "Democrat Ruben Gallego says lawmakers may leave the controversial measure out of the annual defense package as they work to iron out details.",
-      "language": "en",
-      "title": "Білл, який затиснув обладнання для виготовлення чіпів, може просуватися до наступного року, каже сенатор.",
-      "summary": "Демократ Рубен Галлего каже, що законодавці, аби не створювати жодних подробиць, можуть не брати до уваги щорічні заходи захисту.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "8d72843e14dde12becbb": {
-      "source_title": "Pentagon ujawnił przyczyny katastrofy F-16. Myśliwiec został „błędnie namierzony”",
-      "source_summary": "Pentagon ujawnił przyczyny katastrofy F-16. Myśliwiec został „błędnie namierzony”",
-      "language": "pl",
-      "title": "Пентагон виявив причини катастрофи Ф-16.",
-      "summary": "Пентагон виявив причини катастрофи Ф-16.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "c58230c35ee2b5434c6f": {
-      "source_title": "Trudna sytuacja na froncie. Najgorzej w Konstantynówce, ale Ukraina nie traci kontroli",
-      "source_summary": "Trudna sytuacja na froncie. Najgorzej w Konstantynówce, ale Ukraina nie traci kontroli",
-      "language": "pl",
-      "title": "Це дуже важкий випадок на фронті. але Україна не втрачає контролю.",
-      "summary": "Це дуже важкий випадок на фронті. але Україна не втрачає контролю.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "9542906af6bd45f25cd7": {
-      "source_title": "Pożar poddasza w nadmorskim pensjonacie. Jedna osoba poszkodowana",
-      "source_summary": "Pożar poddasza w nadmorskim pensjonacie. Jedna osoba poszkodowana",
-      "language": "pl",
-      "title": "Пожежа знижується у надморському палаці.",
-      "summary": "Пожежа знижується у надморському палаці.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "a911f0c1c9d3f9997677": {
-      "source_title": "Niespodziewana wizyta w Moskwie samolotu rządowego USA",
-      "source_summary": "Niespodziewana wizyta w Moskwie samolotu rządowego USA",
-      "language": "pl",
-      "title": "Несподіваний візит до Москви урядового літака США",
-      "summary": "Несподіваний візит до Москви урядового літака США",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "829a6c1720c9e9ff1bcf": {
-      "source_title": "Przełom w Izraelu? Ajzenkot ogłasza utworzenie rządu",
-      "source_summary": "Przełom w Izraelu? Ajzenkot ogłasza utworzenie rządu",
-      "language": "pl",
-      "title": "Айнкокт оголошує заснування уряду.",
-      "summary": "Айнкокт оголошує заснування уряду.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "734f370f80b22090895b": {
-      "source_title": "Do tanga trzeba dwojga. Europa czeka na ruch Putina",
-      "source_summary": "Do tanga trzeba dwojga. Europa czeka na ruch Putina",
-      "language": "pl",
-      "title": "Європа чекає на рух Путіна.",
-      "summary": "Європа чекає на рух Путіна.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "7dba971f40da379083eb": {
-      "source_title": "Dane pół miliona Norwegów w rękach hakerów. Atak cybernetyczny na salony fryzjerskie",
-      "source_summary": "Dane pół miliona Norwegów w rękach hakerów. Atak cybernetyczny na salony fryzjerskie",
-      "language": "pl",
-      "title": "Дані пів мільйона норвежців у руках хакерів.",
-      "summary": "Дані пів мільйона норвежців у руках хакерів.",
       "engine": "opus_mt",
       "translated_at": 1796645295
     }
