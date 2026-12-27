@@ -1,7 +1,187 @@
 {
   "schema": 1,
-  "updated": 1798275915,
+  "updated": 1798363671,
   "articles": {
+    "b46aab3867c74c85ca30": {
+      "source_title": "Serbowie wybierają nowego prezydenta. Przełomowe głosowanie po fali protestów",
+      "source_summary": "Serbowie wybierają nowego prezydenta. Przełomowe głosowanie po fali protestów",
+      "language": "pl",
+      "title": "Серби обирають нового президента.",
+      "summary": "Серби обирають нового президента.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "15314d6a3dfdfedbb21d": {
+      "source_title": "Dron naruszył polską przestrzeń powietrzną. Nowe informacje prokuratury po odnalezieniu obiektu",
+      "source_summary": "Dron naruszył polską przestrzeń powietrzną. Nowe informacje prokuratury po odnalezieniu obiektu",
+      "language": "pl",
+      "title": "Dron заломив польським повітрям. Нова інформація про прокуратури після відкриття об'єкта.",
+      "summary": "Dron заломив польським повітрям. Нова інформація про прокуратури після відкриття об'єкта.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "85bc544f0f852f34527f": {
+      "source_title": "Brutalne starcia z policją w Tel Awiwie. Dziesiątki rannych, w tym kilkunastu funkcjonariuszy",
+      "source_summary": "Brutalne starcia z policją w Tel Awiwie. Dziesiątki rannych, w tym kilkunastu funkcjonariuszy",
+      "language": "pl",
+      "title": "Десятки поранених, у тому числі десять поліцейських, зазнали жорстоких нападів з поліцією в Тель - Авіві.",
+      "summary": "Десятки поранених, у тому числі десять поліцейських, зазнали жорстоких нападів з поліцією в Тель - Авіві.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "154bd98b1118c01f1336": {
+      "source_title": "Osły na etacie w mieście. „To powrót do tradycji z przeszłości”",
+      "source_summary": "Osły na etacie w mieście. „To powrót do tradycji z przeszłości”",
+      "language": "pl",
+      "title": "« Це повернення традиції минулого»",
+      "summary": "« Це повернення традиції минулого»",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "7e1fccbd96a1312f63e9": {
+      "source_title": "Ciała kobiety i trójki dzieci w mieszkaniu. Makabryczna zbrodnia na Florydzie",
+      "source_summary": "Ciała kobiety i trójki dzieci w mieszkaniu. Makabryczna zbrodnia na Florydzie",
+      "language": "pl",
+      "title": "Тіла жінок і трьох дітей у квартирі.",
+      "summary": "Тіла жінок і трьох дітей у квартирі.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "1367ca2e0ec08ce294fd": {
+      "source_title": "Hezbollah potwierdza. Szef sztabu zginął w izraelskim ataku",
+      "source_summary": "Hezbollah potwierdza. Szef sztabu zginął w izraelskim ataku",
+      "language": "pl",
+      "title": "Гезболла підтверджує, що глава штаб-квартири була вбита в ізраїльському нападі.",
+      "summary": "Гезболла підтверджує, що глава штаб-квартири була вбита в ізраїльському нападі.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "d31bba9c300b3688d982": {
+      "source_title": "Okręty USA u wybrzeży Kuby. „Stanom Zjednoczonym nie wolno podjąć działań”",
+      "source_summary": "Okręty USA u wybrzeży Kuby. „Stanom Zjednoczonym nie wolno podjąć działań”",
+      "language": "pl",
+      "title": "Американські кораблі біля узбережжя Куби.",
+      "summary": "Американські кораблі біля узбережжя Куби.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "aaf6bfbf46566650d2e6": {
+      "source_title": "Upadek drona w rejonie wsi Miętkie-Kolonia. Prokuratura rozpoczęła czynności procesowe",
+      "source_summary": "Upadek drona w rejonie wsi Miętkie-Kolonia. Prokuratura rozpoczęła czynności procesowe",
+      "language": "pl",
+      "title": "Друзяче падіння в селі М’ яче- Колонія. Прокуратура розпочала процес.",
+      "summary": "Друзяче падіння в селі М’ яче- Колонія. Прокуратура розпочала процес.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "6eb4ce76586355dce9fd": {
+      "source_title": "Święty Aleksander Suworow. Polska Cerkiew wyraziła ubolewanie, nie doda go do spisu",
+      "source_summary": "Święty Aleksander Suworow. Polska Cerkiew wyraziła ubolewanie, nie doda go do spisu",
+      "language": "pl",
+      "title": "Польщу Серчев оплакувала, не додавши його до перепису.",
+      "summary": "Польщу Серчев оплакувала, не додавши його до перепису.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "3caf03876794761ee115": {
+      "source_title": "Nietypowe ostrzeżenie przed incydentem w Finlandii. „Możliwe, że Rosja celowo skierowała pocisk”",
+      "source_summary": "Nietypowe ostrzeżenie przed incydentem w Finlandii. „Możliwe, że Rosja celowo skierowała pocisk”",
+      "language": "pl",
+      "title": "Неймовірне попередження про випадок у Фінляндії.",
+      "summary": "Неймовірне попередження про випадок у Фінляндії.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "b0b141c91f20c9887b03": {
+      "source_title": "Alert dla Lubelszczyzny i Podkarpacia. „Zagrożenie atakiem z powietrza”",
+      "source_summary": "Alert dla Lubelszczyzny i Podkarpacia. „Zagrożenie atakiem z powietrza”",
+      "language": "pl",
+      "title": "Алерт для Любельщини та Покарпаття. « Загроза повітряним нападом»»",
+      "summary": "Алерт для Любельщини та Покарпаття. « Загроза повітряним нападом»»",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "18d9c4be5c11b7a470ba": {
+      "source_title": "Obiekt, który naruszył polską przestrzeń powietrzną, odnaleziony",
+      "source_summary": "Obiekt, który naruszył polską przestrzeń powietrzną, odnaleziony",
+      "language": "pl",
+      "title": "Об’єкт, який затопив повітряний простір, знайшли.",
+      "summary": "Об’єкт, який затопив повітряний простір, знайшли.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "3ff0cacf1fd27e4d64ac": {
+      "source_title": "Nuncjusz zabrał głos. Był świadkiem rosyjskiego ostrzału w czasie zawieszenia broni",
+      "source_summary": "Nuncjusz zabrał głos. Był świadkiem rosyjskiego ostrzału w czasie zawieszenia broni",
+      "language": "pl",
+      "title": "Він був свідком російськомовного стрільби під час припинення вогню.",
+      "summary": "Він був свідком російськомовного стрільби під час припинення вогню.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "26edfcb9a8388bcdec52": {
+      "source_title": "Doszło do naruszenia polskiej przestrzeni powietrznej",
+      "source_summary": "Doszło do naruszenia polskiej przestrzeni powietrznej",
+      "language": "pl",
+      "title": "Польові повітряні простори зазнали краху.",
+      "summary": "Польові повітряні простори зазнали краху.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "7c3d05afe6a981b8f142": {
+      "source_title": "Wypadek na torach w Milewie. Nie żyje kobieta",
+      "source_summary": "Wypadek na torach w Milewie. Nie żyje kobieta",
+      "language": "pl",
+      "title": "Поразка на коліях Мілеви.",
+      "summary": "Поразка на коліях Мілеви.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "0d71478cf087ccf027ee": {
+      "source_title": "Alert RCB na Lubelszczyźnie odwołany",
+      "source_summary": "Alert RCB na Lubelszczyźnie odwołany",
+      "language": "pl",
+      "title": "Alert RCB на Любельшому скасовано",
+      "summary": "Alert RCB на Любельшому скасовано",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "99f7b2d434446292c1b5": {
+      "source_title": "Zaginiona 27-letnia kobieta została odnaleziona",
+      "source_summary": "Zaginiona 27-letnia kobieta została odnaleziona",
+      "language": "pl",
+      "title": "Загублена 27-річна жінка була знайдена",
+      "summary": "Загублена 27-річна жінка була знайдена",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "ec7cf3871c37dfdd4f5b": {
+      "source_title": "Katastrofa śmigłowca w Afryce. 15 osób nie żyje",
+      "source_summary": "Katastrofa śmigłowca w Afryce. 15 osób nie żyje",
+      "language": "pl",
+      "title": "15 людей загинули, коли в Африці стався землетрус.",
+      "summary": "15 людей загинули, коли в Африці стався землетрус.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "d8bcdfb72410df20c0a4": {
+      "source_title": "Kolejka na Kotelnicy znowu działa. W Boże Narodzenie ewakuowano narciarzy",
+      "source_summary": "Kolejka na Kotelnicy znowu działa. W Boże Narodzenie ewakuowano narciarzy",
+      "language": "pl",
+      "title": "На Різдво на лижах висікли лижників.",
+      "summary": "На Різдво на лижах висікли лижників.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
+    "4ae64ef118ddceb82b5b": {
+      "source_title": "Gdy proboszcz zasiadł do wigilijnego stołu, wandale zniszczyli jego samochód",
+      "source_summary": "Gdy proboszcz zasiadł do wigilijnego stołu, wandale zniszczyli jego samochód",
+      "language": "pl",
+      "title": "Коли парафіяльний священик сів на різдвяний стіл, вандали знищили його машину.",
+      "summary": "Коли парафіяльний священик сів на різдвяний стіл, вандали знищили його машину.",
+      "engine": "opus_mt",
+      "translated_at": 1798363671
+    },
     "0fd4e5827d908a6b2869": {
       "source_title": "Świąteczny rozejm między Rosją a Ukrainą dobiegł końca",
       "source_summary": "Świąteczny rozejm między Rosją a Ukrainą dobiegł końca",
@@ -16021,192 +16201,12 @@
       "summary": "Apple не дуже добре працює над поясненням, що означають всі піктограми у інструменті пошуку, але вони надають вам важливі питання щодо стану хмар ваших файлів.",
       "engine": "opus_mt",
       "translated_at": 1796645295
-    },
-    "bb4d5605ba5dc9904b1d": {
-      "source_title": "Runner hurt in Colombia crash improving, say team",
-      "source_summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
-      "language": "en",
-      "title": "Покращений бігун в Колумбії, скажімо, команда.",
-      "summary": "Як повідомляє команда підтримки Майк Гамфріс, \" через стан свідомості...",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "71a95c3ea43e7277e4b7": {
-      "source_title": "Israel coalition live: Eisenkot says he has formed an emergency government",
-      "source_summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
-      "language": "en",
-      "title": "Ізраїльська коаліція жива: Ейзенкот каже, що він сформував аварійний уряд.",
-      "summary": "Гаді Ейсенкот, лідер партії центриста Яшара, тепер шукає схвалення парламенту перед Бенджаміном Нетанягу.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "3afa08cc96f2bd94ae65": {
-      "source_title": "Schumer’s victory: The Establishment Strikes Back",
-      "source_summary": "Chuck Schumer holds on as Democratic leader, but the left’s media is a rising force.",
-      "language": "en",
-      "title": "Застановка завдає удару у відповідь",
-      "summary": "Чак Шумер залишається демократичним лідером, але ліве медіа - це рушійна сила, що піднімається.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "dd1a1444e58d4d8e88cd": {
-      "source_title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
-      "source_summary": "Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.",
-      "language": "en",
-      "title": "Gadi Eisenkent: колишній генерал IDF і наступний прем'єр- міністр Ізраїлю",
-      "summary": "Колишній військовий начальник, який втратив сина в конфлікті Гази, може не бути радикальним відступом від Бенджаміна Нетаньягу.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "eff9bcb4110a051921be": {
-      "source_title": "The state with the most operational data centers probably isn't where you think",
-      "source_summary": "One state is home to far more data centers than any other. Learn what drew them there and what residents and lawmakers are saying about it now.",
-      "language": "en",
-      "title": "Держава з найбільш діючими центрами даних, мабуть, не там, де ви думаєте",
-      "summary": "В одному штаті знаходиться багато більше центрів даних ніж у якому - небудь іншому.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "8e80c36a7abefea53c92": {
-      "source_title": "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
-      "source_summary": "David Corenswet is addressing his future as Superman following the departure of former DC Studio co-heads James Gunn and Peter Safran. Corenswet first stepped into the role of Clark Kent for Gunn’s “Superman,” released in 2025, and reprised the iconic character in the forthcoming sequel, “Man of Tomorrow,” also directed and written by Gunn. “As […]",
-      "language": "en",
-      "title": "David Corenswet addresss Його майбутність як Супермен після того, як Джеймс Ганн DC виходить: I'll Accesse the Call } Якщо вони будуть Ім ♫ Хто має робити це",
-      "summary": "Девід Корешвет звертається до свого майбутнього як Супермен після відстанню колишнього DC Studio co-hees James Gunn і Peter Safran. Corenswet перший виступив у роль Кларка Кента з Gunns сяймана, випущений в 2025, і відтворив іконічний характер у epce, } Людина майбутнього, також спрямовував і писав Gunn. As [...]",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "e771f084a49026e2f166": {
-      "source_title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-      "source_summary": "Eisenkot invites Netanyahu's Likud party to join his proposed coalition ahead of a Knesset confidence vote.",
-      "language": "en",
-      "title": "Eisenkent каже, що уряд невідкладної допомоги скинув Ненаягу.",
-      "summary": "Ейзенкотт запрошує партію \"Лікуд\" Нетаньягу, перш ніж голосувати за довір'я до Кнессета, приєднатися до його запропонованої коаліції.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "7d43b79f4f0c4b4143a2": {
-      "source_title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
-      "source_summary": "",
-      "language": "en",
-      "title": "Есенкот Ізраїлю оголошує, що він має достатньо голосів, аби сформувати уряд.",
-      "summary": "",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "a0014a7c6b251dde3f51": {
-      "source_title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates - AP News",
-      "source_summary": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates AP News",
-      "language": "en",
-      "title": "Республіканські проміжні втрати означають нові відкриття і ризики для потенційних 2028 кандидатів на президента - AP News",
-      "summary": "Республіканські проміжні втрати означають нові відкриття та ризики для потенційних 2028 кандидатів на президентські внески",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "cdb36cafea014bfe9147": {
-      "source_title": "Israel: Gadi Eisenkot tells president he can form government",
-      "source_summary": "Israel's opposition leader Gadi Eisenkot says he can form a government after weeks of talks. The former military chief still needs to win a vote in parliament before he can replace Benjamin Netanyahu.",
-      "language": "en",
-      "title": "Ізраель: Ґаді Айсінкот каже президенту, що він може сформувати уряд.",
-      "summary": "Ізраїльський провідник опору Ґаді Ейсенкот каже, що він може сформувати уряд після кількох тижнів розмов.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "5e53f396bc455cfae1ef": {
-      "source_title": "Rare Marilyn Monroe Photographs Reveal the Care Behind This Short Film About Time Travel",
-      "source_summary": "Exclusive: How color photos from \"The Misfits\" and candid images from Monroe's \"Some Like It Hot\" press tour helped filmmaker Remi Gangarossa and historian Scott Fortner retrace her steps for the short film, \"Marilyn’s Dark Paradise.\"",
-      "language": "en",
-      "title": "Рідкісна Мерилін Монро Фотографія виявляє турботу цієї короткої плівки про подорожі у часі",
-      "summary": "Як кольорові фотографії з \"Краси\" та відверті зображення з \"Деяких, як \"Пригорятих,\" допомогли кінорежисеру Ремі Ґанґаросса та історику Скотту Фортнеру відтворити її кроки для короткої плівки \"Темний Рай.\"",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "65662db527d9441bc34b": {
-      "source_title": "Five fitness tracker alternatives for those looking to ditch their Fitbit",
-      "source_summary": "Fitbit is hardly the only good option on the market now.",
-      "language": "en",
-      "title": "П'ять альтернатив відсканування від тих, хто хоче прокинутися",
-      "summary": "Не може бути, щоб такий товар тепер був єдиним хорошим варіантом на ринку.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "3afee0413f2665dd0189": {
-      "source_title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives - Reuters",
-      "source_summary": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives Reuters",
-      "language": "en",
-      "title": "Директор зовнішньої політики ЄС каже, що посланець Трумпа Кушнір бере участь у російських розповідях.",
-      "summary": "Директор зовнішньої політики ЄС каже, що Посол Трумпа Кушнір бере участь у розповіддю про Росію",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "2d5f451276cd678ec71e": {
-      "source_title": "Apple could build an App Store for AI agents",
-      "source_summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
-      "language": "en",
-      "title": "Apple може побудувати App Store для агентів AI",
-      "summary": "Ми знаємо, що Apple намагається перетворити Сирі на повністю агентного чат-бота, і працює над тим, щоб інтегрувати його з об' ємними послугами. Були припущення, що ці третій етапи можуть отримати свою частину App Store. Але останні дані з Марка Гурмана Bloomberg пропонують компанії продовжувати, по суті, за допомогою скорочення [...]",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "39cd74a5b7627ab2f23e": {
-      "source_title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
-      "source_summary": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscriptionA protester was advised by police to add a full stop between the words “Palestine” and “Action” on her sign to avoid being arrested.The footage was posted online by the activist group Defend Our Juries after a demonstration on Saturday in Truro, Cornwall, against the UK’s proscription of Palestine Action as a terrorist organisation. Continue reading...",
-      "language": "en",
-      "title": "Поліція радить протестувати про-палестин у Корнулі, щоб доповнити цю зупинку, щоб уникнути арешту.",
-      "summary": "Файс показує, що офіцер просить жінку з'ясувати, що робити, і підтримує Палестичну Діму, щоб її не заарештували. Сеанси розміщувалася онлайн групою активістів, Обороняючи наші Джуси після демонстрації в Суботі в Труо, Корнберг, проти UKS Proscription з Палестинськоїтупності як терористичну організацію. Продовжуйте читати...",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "a6cd628c16a6e54ad0ed": {
-      "source_title": "‘Project Hail Mary’ Team Shares the Credit for Its Scene-Stealing Alien: ‘We Play Rocky’",
-      "source_summary": "IndieWire Honors: Paul Lambert, Mag Sarnowska, Neal Scanlan, and James Ortiz used their Innovation Award to recognize the many artists who brought Rocky to life.",
-      "language": "en",
-      "title": "сяє Діва Марія поділяє \"Заслугу за її сцену\" Прибульців: \"Ми починаємо\"",
-      "summary": "\" Інді-Вайєрс: Пол Ламберт, Маґ Сарнівська, Ніл Сканлан, і Джеймс Ортіц, ужив свою Інновацію нагороду за те, що вони пізнали багатьох художників, які оживили Роккі.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "c33455b6636248c55bf9": {
-      "source_title": "We Asked A Real-Life Interior Designer: How Can You Make Your Home Look Like A Wes Anderson Movie?",
-      "source_summary": "Wes Anderson has one of the most distinctive styles of any working director, and an interior designer tells us how you can recreate his style in your home.",
-      "language": "en",
-      "title": "Ми запитали про реального проектування внутрішніх справ: як зробити свій дім схожим на фільм Андерсона?",
-      "summary": "У Вес Андерсона є один з найбільш характерних стилів будь-якого робочого режисера, і один дизайнер внутрішніх справ розповідає нам, як можна відтворити його стиль у вашому домі.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "7332656bfec406c3ff37": {
-      "source_title": "6 old tech habits you can finally let go of",
-      "source_summary": "Some of these common device-related habits can actually make it more difficult for your devices to operate smoothly.",
-      "language": "en",
-      "title": "6 Старих технических привычек, которые ты наконец-то отпустишь.",
-      "summary": "Деякі з цих загальних звичок, пов'язаних з пристроями, насправді можуть ускладнити роботу пристроїв.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "eff7488c76a8343ef577": {
-      "source_title": "Thousands flood Mexico streets in protest over election rules - Reuters",
-      "source_summary": "Thousands flood Mexico streets in protest over election rules Reuters",
-      "language": "en",
-      "title": "Тисячі людей наповнюють вулиці Мексики протестами проти виборчих правил - Рейтер.",
-      "summary": "Тисячі затоплюють вулиці Мексики протестами проти виборчих правил Рейтер.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "a4810f2e19057d3b9196": {
-      "source_title": "Gambian president wins third term in tight election",
-      "source_summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "language": "en",
-      "title": "Гамбійський президент виграє третій термін під час тісного виборів.",
-      "summary": "Адама Бэрроу почти бьёт своего главного конкурента и бывший преследователь Усайну Дарбоу, показывают результаты.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 21,
-    "remaining_candidates": 179
+    "new_translations": 20,
+    "remaining_candidates": 180
   }
 }
