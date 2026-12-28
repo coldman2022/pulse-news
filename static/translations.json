@@ -1,7 +1,250 @@
 {
   "schema": 1,
-  "updated": 1798363671,
+  "updated": 1798453423,
   "articles": {
+    "c98e75bbd56d41f4a327": {
+      "source_title": "Pierwsza reakcja Hawany na atak USA. Rubio prowadzi rozmowy z władzami Kuby",
+      "source_summary": "Pierwsza reakcja Hawany na atak USA. Rubio prowadzi rozmowy z władzami Kuby",
+      "language": "pl",
+      "title": "Перша реакція Гавани на напад США.",
+      "summary": "Перша реакція Гавани на напад США.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "c0d7140b415756e2bf8e": {
+      "source_title": "Gigantyczny pożar hali w Bochni. Koniec akcji strażaków, na miejscu prokuratura",
+      "source_summary": "Gigantyczny pożar hali w Bochni. Koniec akcji strażaków, na miejscu prokuratura",
+      "language": "pl",
+      "title": "На місці прокуратури.",
+      "summary": "На місці прокуратури.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "db44256d4a854def7d87": {
+      "source_title": "Amerykanie zaatakowali Kubę. Polskie MSZ reaguje",
+      "source_summary": "Amerykanie zaatakowali Kubę. Polskie MSZ reaguje",
+      "language": "pl",
+      "title": "Американці напали на Кубу.",
+      "summary": "Американці напали на Кубу.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "309d3154e310fe6685f8": {
+      "source_title": "Atak USA na Kubę. Rosyjska ambasada ostrzega swoich obywateli",
+      "source_summary": "Atak USA na Kubę. Rosyjska ambasada ostrzega swoich obywateli",
+      "language": "pl",
+      "title": "Російський посольство попереджає своїх громадян про напад США на Кубу.",
+      "summary": "Російський посольство попереджає своїх громадян про напад США на Кубу.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "aaf1bcadf88e1d2d325b": {
+      "source_title": "To najbardziej kolorowy bieg na świecie. Rekordowe pożegnanie roku w Krakowie",
+      "source_summary": "To najbardziej kolorowy bieg na świecie. Rekordowe pożegnanie roku w Krakowie",
+      "language": "pl",
+      "title": "Це найкольоровіший пробіг у світі.",
+      "summary": "Це найкольоровіший пробіг у світі.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "82cc3d6c792708d3160e": {
+      "source_title": "„Renta alkoholowa” pójdzie w górę. Tyle może wynieść od 2027 roku",
+      "source_summary": "„Renta alkoholowa” pójdzie w górę. Tyle może wynieść od 2027 roku",
+      "language": "pl",
+      "title": "« Алкогольна партія” зросте до 2027 року.",
+      "summary": "« Алкогольна партія” зросте до 2027 року.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "8d6b207d7ec9497d1b8e": {
+      "source_title": "„To wywoła burzę. Trump może mieć duże problemy”. Dura o ataku na Kubę",
+      "source_summary": "„To wywoła burzę. Trump może mieć duże problemy”. Dura o ataku na Kubę",
+      "language": "pl",
+      "title": "« Це викличе бурю. Труп може мати великі проблеми».",
+      "summary": "« Це викличе бурю. Труп може мати великі проблеми».",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "79132d6a3c1134b61f92": {
+      "source_title": "Wspólna kolacja PSL ze Sławomirem Mentzenem. Piotr Zgorzelski zdradza kulisy",
+      "source_summary": "Wspólna kolacja PSL ze Sławomirem Mentzenem. Piotr Zgorzelski zdradza kulisy",
+      "language": "pl",
+      "title": "П’єр - Гоф’є, що означає « біфштекс ».",
+      "summary": "П’єр - Гоф’є, що означає « біфштекс ».",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "dd92b2d804e243c2d89d": {
+      "source_title": "Mniej wypadków, ale więcej pijanych kierowców. Policja podsumowuje święta na drogach",
+      "source_summary": "Mniej wypadków, ale więcej pijanych kierowców. Policja podsumowuje święta na drogach",
+      "language": "pl",
+      "title": "Поліція придумує свята на дорогах.",
+      "summary": "Поліція придумує свята на дорогах.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "1af81df7600dc0751ac5": {
+      "source_title": "Abonament RTV 2027: Stawki, zwolnienia i kary",
+      "source_summary": "Abonament RTV 2027: Stawki, zwolnienia i kary",
+      "language": "pl",
+      "title": "Резюме RTV 2027: Ставки, звільнення і покарання",
+      "summary": "Резюме RTV 2027: Ставки, звільнення і покарання",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "ea645532fc9ece5263ed": {
+      "source_title": "USA zaatakowały Kubę. Iran błyskawicznie zareagował",
+      "source_summary": "USA zaatakowały Kubę. Iran błyskawicznie zareagował",
+      "language": "pl",
+      "title": "Сполучені Штати напали на Кубу, і Іран швидко відреагував.",
+      "summary": "Сполучені Штати напали на Кубу, і Іран швидко відреагував.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "c369be24723cfb5ade62": {
+      "source_title": "Tylu Polaków jest na płacy minimalnej. Resort podał dane",
+      "source_summary": "Tylu Polaków jest na płacy minimalnej. Resort podał dane",
+      "language": "pl",
+      "title": "Ту кількість поляків на мінімальній заробітній платі. Resort надав дані",
+      "summary": "Ту кількість поляків на мінімальній заробітній платі. Resort надав дані",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "2ae3821b2768d10c8aba": {
+      "source_title": "Kolejna fala ataków na Ukrainę. Są ofiary śmiertelne, zniszczona infrastruktura",
+      "source_summary": "Kolejna fala ataków na Ukrainę. Są ofiary śmiertelne, zniszczona infrastruktura",
+      "language": "pl",
+      "title": "Ще одна хвиля атаки на Україну - це жертви, які гинуть, зруйнованої інфраструктури.",
+      "summary": "Ще одна хвиля атаки на Україну - це жертви, які гинуть, зруйнованої інфраструктури.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "90e54252b103515f7e84": {
+      "source_title": "Amerykanie uderzyli w cele na Kubie. Donald Trump zabrał głos",
+      "source_summary": "Amerykanie uderzyli w cele na Kubie. Donald Trump zabrał głos",
+      "language": "pl",
+      "title": "Американці вдарили цілі на Кубу.",
+      "summary": "Американці вдарили цілі на Кубу.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "58bd91e115d727a748c2": {
+      "source_title": "Tragiczny wypadek w Łódzkiem. Bus roztrzaskał się o barierę, dwie osoby zginęły",
+      "source_summary": "Tragiczny wypadek w Łódzkiem. Bus roztrzaskał się o barierę, dwie osoby zginęły",
+      "language": "pl",
+      "title": "Бус розбився на бар’єр, двоє людей загинули.",
+      "summary": "Бус розбився на бар’єр, двоє людей загинули.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "ab2e3c27d1e426da8536": {
+      "source_title": "Wyrok śmierci nazywa „farsą”. Była premier chce wrócić do kraju i „przywrócić demokrację”",
+      "source_summary": "Wyrok śmierci nazywa „farsą”. Była premier chce wrócić do kraju i „przywrócić demokrację”",
+      "language": "pl",
+      "title": "Колишній прем'єр-міністр хоче повернутися в країну і « відновити демократію»",
+      "summary": "Колишній прем'єр-міністр хоче повернутися в країну і « відновити демократію»",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "7a781bbef25b861b0f24": {
+      "source_title": "Tor Poznań uratowany. „Poczuliśmy ulgę”",
+      "source_summary": "Tor Poznań uratowany. „Poczuliśmy ulgę”",
+      "language": "pl",
+      "title": "Тор Познань врятовано. « Ми відчули полегшення»",
+      "summary": "Тор Познань врятовано. « Ми відчули полегшення»",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "c8f3becdf8a217f877f4": {
+      "source_title": "Ile zapłacimy dziś na stacjach? Jutro decyzja rządu ws. CPN",
+      "source_summary": "Ile zapłacimy dziś na stacjach? Jutro decyzja rządu ws. CPN",
+      "language": "pl",
+      "title": "Скільки ми заплатимо сьогодні на станціях?",
+      "summary": "Скільки ми заплатимо сьогодні на станціях?",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "a78fbffa71d42565b5d9": {
+      "source_title": "Szef OpenAI szykuje się na koniec świata? Sam Altman buduje luksusowy bunkier za miliony",
+      "source_summary": "Szef OpenAI szykuje się na koniec świata? Sam Altman buduje luksusowy bunkier za miliony",
+      "language": "pl",
+      "title": "Сам Альтман будує розкішний бункер за мільйони.",
+      "summary": "Сам Альтман будує розкішний бункер за мільйони.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "c3d5152bf97125162471": {
+      "source_title": "Biały Dom rozsyła alarmujące SMS-y do kongresmenów. „Inwazja nieunikniona”",
+      "source_summary": "Biały Dom rozsyła alarmujące SMS-y do kongresmenów. „Inwazja nieunikniona”",
+      "language": "pl",
+      "title": "Білий Дом надсилає сигнал тривоги на конгресменів. « Приєднання неминуче»",
+      "summary": "Білий Дом надсилає сигнал тривоги на конгресменів. « Приєднання неминуче»",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "58a676b2ca61ef9a0cb8": {
+      "source_title": "Katastrofa w Leverkusen. Zawalił się wielorodzinny budynek mieszkalny",
+      "source_summary": "Katastrofa w Leverkusen. Zawalił się wielorodzinny budynek mieszkalny",
+      "language": "pl",
+      "title": "У Леверкузені, що в Леверкуені, завалився багатоденний житловий будинок.",
+      "summary": "У Леверкузені, що в Леверкуені, завалився багатоденний житловий будинок.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "e5381ae4597b143d285e": {
+      "source_title": "Burza po słowach proboszcza. Powiedział dzieciom, że święty Mikołaj nie istnieje",
+      "source_summary": "Burza po słowach proboszcza. Powiedział dzieciom, że święty Mikołaj nie istnieje",
+      "language": "pl",
+      "title": "Він сказав, що Санта Клауса не існує.",
+      "summary": "Він сказав, що Санта Клауса не існує.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "e40c00255aa2f5ceeae8": {
+      "source_title": "Zabił 19 osób w domu opieki. Wykonano wyrok śmierci",
+      "source_summary": "Zabił 19 osób w domu opieki. Wykonano wyrok śmierci",
+      "language": "pl",
+      "title": "Вбив 19 осіб у будинку для престарілих.",
+      "summary": "Вбив 19 осіб у будинку для престарілих.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "99c05c937f8853cb4ce0": {
+      "source_title": "Fajerwerki znikną ze sklepów? Wyniki najnowszego sondażu",
+      "source_summary": "Fajerwerki znikną ze sklepów? Wyniki najnowszego sondażu",
+      "language": "pl",
+      "title": "Завершальне опитування показало, що « в останні роки життя в Інтернеті » вже не буде зареєстровано.",
+      "summary": "Завершальне опитування показало, що « в останні роки життя в Інтернеті » вже не буде зареєстровано.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "6b5d643bb70d5301a54e": {
+      "source_title": "„Paryżanie w żałobie”. Kultowy dom handlowy zamknięty po 170 latach",
+      "source_summary": "„Paryżanie w żałobie”. Kultowy dom handlowy zamknięty po 170 latach",
+      "language": "pl",
+      "title": "Культурний дім, закритий через 170 років.",
+      "summary": "Культурний дім, закритий через 170 років.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "fd0b255c9ef9656d82d2": {
+      "source_title": "Trump: Kuba produkuje drony i rakiety. Stany Zjednoczone mają szansę ją „wyzwolić”",
+      "source_summary": "Trump: Kuba produkuje drony i rakiety. Stany Zjednoczone mają szansę ją „wyzwolić”",
+      "language": "pl",
+      "title": "Куба виробляє дрони та ракети. Сполучені Штати мають шанс « звільнити її »!",
+      "summary": "Куба виробляє дрони та ракети. Сполучені Штати мають шанс « звільнити її »!",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
+    "c0702a729ed0def6aee9": {
+      "source_title": "Miażdżąca przewaga kandydata studentów. Oficjalne wyniki wyborów prezydenckich w Serbii",
+      "source_summary": "Miażdżąca przewaga kandydata studentów. Oficjalne wyniki wyborów prezydenckich w Serbii",
+      "language": "pl",
+      "title": "Висока перевага кандидата студентів, офіційні результати президентських виборів Сербії.",
+      "summary": "Висока перевага кандидата студентів, офіційні результати президентських виборів Сербії.",
+      "engine": "opus_mt",
+      "translated_at": 1798453423
+    },
     "b46aab3867c74c85ca30": {
       "source_title": "Serbowie wybierają nowego prezydenta. Przełomowe głosowanie po fali protestów",
       "source_summary": "Serbowie wybierają nowego prezydenta. Przełomowe głosowanie po fali protestów",
@@ -15958,255 +16201,12 @@
       "summary": "Ізраїльський провідник опору Ґаді Ейсенкот достатньо підтримав створення уряду коаліції, щоб прокласти шлях до голосування Кнесета, що побачить його як прем'єр-міністра Ізраїлю.",
       "engine": "opus_mt",
       "translated_at": 1796645295
-    },
-    "412f3322a37964bc3c3f": {
-      "source_title": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?",
-      "source_summary": "We're used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?",
-      "language": "en",
-      "title": "Швидкість розгону у 2001 році проти 2026: наскільки швидше вони будуть через 25 років?",
-      "summary": "Ми звикли отримувати сотні мегабіт в секунду з нашого інтернет-бібліотеки зараз, але як все було на початку тисячоліття?",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "5de7a4d5a7f6166e5d3a": {
-      "source_title": "Before Marvel And DC, James Gunn Made This R-Rated Superhero Movie With Rainn Wilson",
-      "source_summary": "James Gunn's Marvel and DC movies are a far cry from this bleak and violent superhero film he made starring Rainn Wilson earlier on in his career.",
-      "language": "en",
-      "title": "Перед Marvel і DC, Джеймс Гунн создал этот развёртый супергеройский фильм с Рейном Уилсоном",
-      "summary": "А фільми Джеймса Гунна та Вашингтона дуже далекі від цього похмурого і насильницького фільму супергероїв, який він зробив з самого початку своєї кар'єри Рейна Вільсона.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "c182140a394be117c617": {
-      "source_title": "Breaking Ukraine’s Will",
-      "source_summary": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
-      "language": "en",
-      "title": "ЗАКОНЧИТЬ",
-      "summary": "Коли Київ та інші великі міста стали відносно безпечними, то, як припинені російські сили намагаються зламати цивільний дух і зруйнувати економіку країни.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "653d8e23fc2c2d6eb591": {
-      "source_title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-      "source_summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
-      "language": "en",
-      "title": "Єнсен Гуангс Сенсіоршорс поглиблює тупик Ндіції.",
-      "summary": "У своїй недільній колонці Джім Крамер пише про падіння Дженса Гуанга зі зборів і про шлях до інвесторів.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "f440c10a0ac947ec0966": {
-      "source_title": "Thousands take to Mexico's streets to protest electoral rules",
-      "source_summary": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections, scheduled for June 2027. The tensions follow corruption allegations and accusations that current rules favour the ruling party, Morena.",
-      "language": "en",
-      "title": "Тисячі людей йдуть на вулиці Мексики, щоб протестувати проти виборчих правил.",
-      "summary": "Тисячі марширували в неділю в Мехіко і по цілій країні вимагали, щоб незалежна виборча влада призначалась перед центральними законодавчими виборах у Мексіці, запланованими на червень 2027 р.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "e23393a67097fad2d8bd": {
-      "source_title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
-      "source_summary": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack Reuters",
-      "language": "en",
-      "title": "Іконічна вежа Ріяда, вбита дроном під час атаки Готі - Рейтер.",
-      "summary": "Іконічна вежа Ріяда, вбита дроном у Гофі, атакувала Рейтер.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "36840ba015586fcff3e8": {
-      "source_title": "5 children killed as heavy rains in Ecuador unleash landslide and floods - AP News",
-      "source_summary": "5 children killed as heavy rains in Ecuador unleash landslide and floods AP News",
-      "language": "en",
-      "title": "5 Діти загинули в Еквадорі від сильного дощу, який випустив зсув і повінь.",
-      "summary": "5 Діти загинули в еквадорських зливах.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "4dd019a779dc5828e6af": {
-      "source_title": "How to clear the cache on Instagram",
-      "source_summary": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.",
-      "language": "en",
-      "title": "Як очистити кеш на Instagram",
-      "summary": "Якщо цей пункт не буде позначено довго, Instagram може з'їсти багато гігабайтів зберігання. Ось як очистити кеш IG та вбудований переглядач інтернету.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "e0cc4ab9899e1f117aff": {
-      "source_title": "Costume Designer Trish Summerville Signed On to ‘Cliff Booth’ Without Knowing What Film David Fincher Was Making",
-      "source_summary": "IndieWire Honors: Spotlight Honoree Yahya Abdul-Mateen II jokes he got an award for costumes because “I look good in clothes.”",
-      "language": "en",
-      "title": "Vardume Designer Trish Summerville On }Кіфф ♪ Не знаючи, що саме робив Девід Фінч",
-      "summary": "\"Песпулярна чеснота\" - жарти \"Песпуляр\" - \"Портлайт Чорті\" - \"Яя Абдул-Матейн\" - він отримав нагороду за костюми, тому що я виглядаю гарно в одязі.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "5a04c1dedaceb89b51d9": {
-      "source_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "source_summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "language": "en",
-      "title": "Прокурор Тодд Бланше думає, що Nvidia вчинила будь-які злочини.",
-      "summary": "Генеральний прокурор США з'явився у кількох недільних новинах на захист Нвідії.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "db89372657542fe1031b": {
-      "source_title": "Slovenian voters reject sweeping economic reforms critics said would favor the wealthy - AP News",
-      "source_summary": "Slovenian voters reject sweeping economic reforms critics said would favor the wealthy AP News",
-      "language": "en",
-      "title": "Словенські виборці відкидають радикальні економічні реформи, які, за словами критиків, будуть прихильно ставитися до новин про заможних людей.",
-      "summary": "Словенські виборці відкидають радикальні економічні реформи, які, за словами критиків, сприятимуть заможній новині АП",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "0c9ecad1172914b6a082": {
-      "source_title": "How Myanmar was finally held accountable for genocide",
-      "source_summary": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
-      "language": "en",
-      "title": "Як М'янма зрештою стала підзвітною за геноцид?",
-      "summary": "Арсалан Сулеман, порада для Гамбії в справі ІЦД проти М'янми, пояснює як цей історичний вирок був винесений.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "d07ade29bcb5eb04718d": {
-      "source_title": "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
-      "source_summary": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds. When the (dry) carpet was eventually rolled out, Zendaya, Timothée Chalamet, Anya Taylor-Joy and Florence […]",
-      "language": "en",
-      "title": "Zenaya Stuns at }Dune: Part Three Commentre in Berlin, Aманда Seyfrides Gounning msNL і Moreeb Red Carpet Photos: грудень 2026",
-      "summary": "Світова прем'єра \"Одних\" була відведена від Рівнини 1 до наступного дня через бурю, яка оточила більшу частину території дощем і високими вітрами.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "7a283cb6d81dcfe1eef6": {
-      "source_title": "Houthi drone strikes iconic Riyadh tower",
-      "source_summary": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
-      "language": "en",
-      "title": "Фронт Houthi б'є іконічну вежу Ріяд",
-      "summary": "Останній напад Гуті на Саудівську столицю відбувається після того, як коаліція напала на Сануа.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "92c26ec4304d4f95c244": {
-      "source_title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-      "source_summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-      "language": "en",
-      "title": "Немає доказів, що Хуан, Навідія вчинив злочин, але розслідування продовжується, генеральний прокурор Тодд Бланше каже:",
-      "summary": "Прокурори розслідують Нвідію, але, на сьогодні, як сказав Бланше, він був добрим корпоративним громадянином.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "8f95b2154870f8e5a31f": {
-      "source_title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
-      "source_summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in WashingtonThe Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrated successive US administrations and increasingly turned American public opinion against Israel.Netanyahu’s exit, if it comes, will give Eisenkot an opportunity to distance Israel from the ex-prime minister’s toxic legacy, but the damage done to US support for Israel, once a bedrock of US foreign policy, will leave him w",
-      "language": "en",
-      "title": "Гаді Ейсенкот стоїть на вершині гірської битви, щоб перезапустити Ізраїль, зруйновані відносини з США.",
-      "summary": "Мабуть, новий ізраїльський ПМ спробує від'єднатися від Ньянягу, токсичної спадщини, але там є ще одна сепситизму в Вашінгтоні Ізраїльський провідник опору, Гаді Ейзенкот, здається, вижене Бенджаміна Нетаньягу, прем'єр-міністра, який був захоплений і розчарований наступних адміністрацій США і все більше змінив американську громадську думку проти Ізраїлю.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "a943ca9a528ded8801c8": {
-      "source_title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
-      "source_summary": "The Switch 2 is a big upgrade over the original model, but can still fall victim to scratches in a similar way.",
-      "language": "en",
-      "title": "Чому вам ніколи не слід пришвартовувати ваш Nintendo Switch 2 без екранного захисту",
-      "summary": "Перемикання 2 - це велике оновлення оригінальної моделі, але все одно може стати жертвою подряпини у подібний же спосіб.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "f60e51fd2851c00d0b3a": {
-      "source_title": "Key Man City leadership figures implicated in scandal as Premier League releases 958-page ruling - AP News",
-      "source_summary": "Key Man City leadership figures implicated in scandal as Premier League releases 958-page ruling AP News",
-      "language": "en",
-      "title": "Головні особи в місті, причетні до скандалу, як Прем'єр - міністр Ліги, випускають 958 сторінок правил - AP News",
-      "summary": "Головні організації людей в місті, причетні до скандалу, як Прем'єр - міністр Ліги, випускають 958 сторінок, які регулюють AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "52e9df6992c8976fd3a4": {
-      "source_title": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
-      "source_summary": "French presidential frontrunner Marine Le Pen is the headline draw of a political festival this weekend that was founded by Georgia Meloni, Italy’s prime minister. It’s the first meeting between the two right wing nationalist leaders in a decade. Both have elections next year, so why now, why here, what’s at stake and who has what to gain? Gavin Lee speaks to Andrea Mammone, an expert on the far right, nationalism and European politics.",
-      "language": "en",
-      "title": "Морська пера і Джорджа Мелоні: Хто отримує користь від зустрічі?",
-      "summary": "Французький президент претендент морської піхоти Le Pen - це заголовок політичного фестивалю на цих вихідних, який був заснований Георгією Мелоні, Італія, прем'єр-міністром.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "c136ac71756bd6de2b8f": {
-      "source_title": "Verstappen wins F1’s season-ending race in Abu Dhabi with daring late overtake - AP News",
-      "source_summary": "Verstappen wins F1’s season-ending race in Abu Dhabi with daring late overtake AP News",
-      "language": "en",
-      "title": "Верстаппен бере участь у гонках, що відбуваються у сезоні в Абу-Дабі з сміливими пізніми AP News",
-      "summary": "Верстаппен бере участь у гонках сезону в Абу-Дабі з сміливими пізною обслугою на AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "5df6c503e724ae01e9cb": {
-      "source_title": "Southern California beaches close after storm-related sewage spills into ocean",
-      "source_summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfersSeveral beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California.The Los Angeles county department of public health and the county of Ventura issued statements on Thursday and Friday warning beach visitors to avoid the coastal strip extending from the Ventura county line down to Las Tunas State Beach. Continue reading...",
-      "language": "en",
-      "title": "Пружні пляжі Каліфорнії закриваються після того, як стічні води, пов'язані з штормом, проливаються в океан.",
-      "summary": "Клоурс впливає на пляжі в Лос - Анджелесі та Вентура, бо вивільняються випаровування, ризикуючи здоров'ям плавців і серфінгу у Лос - Анджелесі та Вентура закриваються до понеділка, коли мільйони галонів стічних вод та ураганів будуть випущені, що становитиме небезпеку для здоров'я плавців і серфінгу на півдні Каліфорнії.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "1aedf2373d3db1122b97": {
-      "source_title": "Don't throw away your old security cameras – use them to deter burglars instead",
-      "source_summary": "Making your home an unlikely burglary target involves several layers, which decommissioned cameras can be a part of.",
-      "language": "en",
-      "title": "Не викидайте свої старі камери безпеки ♫ Використовуйте їх, щоб відлякувати грабіжників замість",
-      "summary": "Якщо ви робите свій дім ненадійною мішенню для крадіжки зі зломом, у ньому можуть бути кілька шарів, які можуть бути частиною його роботи.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "2726dc16483c2e47ad40": {
-      "source_title": "Haley Lu Richardson's Gut-Wrenching Neo-Western Wowed Critics — And It's Streaming For Free",
-      "source_summary": "Haley Lu Richardson and Owen Teague starred in this acclaimed but underseen neo-Western family drama, which is currently streaming for free.",
-      "language": "en",
-      "title": "Haley Lu Richardson's Gut-Wrenching Neo-Wastern Wowed Lead ® і it's wing for free",
-      "summary": "Хэйли Лю Ричардсон и Оуэн Чайг снимались в этой возмещенной, но недооцененной семейной драмы нео-Вестернов, которая в настоящем настоящем стоке бесплатно.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "9b296cb6c45bb659c38b": {
-      "source_title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
-      "source_summary": "Eisenkot told Israel's president on Sunday evening that he has enough votes to form a government, which he is set to present to parliament for approval.",
-      "language": "en",
-      "title": "Ізраїльський Гаді Ейсенкот каже, що він сформував уряд, щоб замінити Неанягу на ПМ.",
-      "summary": "Ейсенкот сказав президенту Ізраїлю в неділю ввечері, що має достатньо голосів, аби сформувати уряд, який він має виступити в парламенті для схвалення.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "2f67cec0551f26655d6e": {
-      "source_title": "Here are 5 things to know about Gadi Eisenkot.",
-      "source_summary": "",
-      "language": "en",
-      "title": "Тут 5 речей, які треба знати про Гаді Ейзенкота.",
-      "summary": "",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "fb88e0c3e56c95190d47": {
-      "source_title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-      "source_summary": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
-      "language": "en",
-      "title": "Представники влади кажуть, що масова бомба, яку використовують під час нападу пакистанських гірничих таборів.",
-      "summary": "Пакистанські службовці кажуть, що атака на мідно - відкриту міну була проведена за допомогою машини, заповненої тоннами вибухівки.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "7fc5dead8fcd9dc07ba2": {
-      "source_title": "What the different cloud icons mean on your Mac files",
-      "source_summary": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
-      "language": "en",
-      "title": "Що різні піктограми хмар означають у ваших файлах Mac",
-      "summary": "Apple не дуже добре працює над поясненням, що означають всі піктограми у інструменті пошуку, але вони надають вам важливі питання щодо стану хмар ваших файлів.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 20,
-    "remaining_candidates": 180
+    "new_translations": 27,
+    "remaining_candidates": 173
   }
 }
