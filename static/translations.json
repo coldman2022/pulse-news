@@ -1,7 +1,79 @@
 {
   "schema": 1,
-  "updated": 1798453423,
+  "updated": 1798538464,
   "articles": {
+    "e95f841351e77805358e": {
+      "source_title": "Wall Streat reaguje na atak na Kubę. „Trump chce odwrócić uwagę od Iranu”",
+      "source_summary": "Wall Streat reaguje na atak na Kubę. „Trump chce odwrócić uwagę od Iranu”",
+      "language": "pl",
+      "title": "Уолл Стріт реагує на напад на Кубу.",
+      "summary": "Уолл Стріт реагує на напад на Кубу.",
+      "engine": "opus_mt",
+      "translated_at": 1798538464
+    },
+    "745e5f45a9aaa5f87987": {
+      "source_title": "Cyberatak u dostawcy Instytutu Łączności. Dane mogły zostać odczytane lub skopiowane",
+      "source_summary": "Cyberatak u dostawcy Instytutu Łączności. Dane mogły zostać odczytane lub skopiowane",
+      "language": "pl",
+      "title": "Cyberatot з постачальником об’ єднання. Дані можна прочитати або скопіювати",
+      "summary": "Cyberatot з постачальником об’ єднання. Дані можна прочитати або скопіювати",
+      "engine": "opus_mt",
+      "translated_at": 1798538464
+    },
+    "b88d48da82fee20ec9a7": {
+      "source_title": "Bella Dawidowicz odeszła we śnie. Jej zwycięstwo w Konkursie Chopinowskim przeszło do historii",
+      "source_summary": "Bella Dawidowicz odeszła we śnie. Jej zwycięstwo w Konkursie Chopinowskim przeszło do historii",
+      "language": "pl",
+      "title": "Її перемога в Шопенському Конкуренсі перевершила історію.",
+      "summary": "Її перемога в Шопенському Конкуренсі перевершила історію.",
+      "engine": "opus_mt",
+      "translated_at": 1798538464
+    },
+    "3d792caf51205e81bad7": {
+      "source_title": "Europejska metropolia traci blask. 1,8 mln mieszkańców opuściło miasto",
+      "source_summary": "Europejska metropolia traci blask. 1,8 mln mieszkańców opuściło miasto",
+      "language": "pl",
+      "title": "Європейське місто втрачає свій блиск. 1,8 мільйонів мешканців покинули місто.",
+      "summary": "Європейське місто втрачає свій блиск. 1,8 мільйонів мешканців покинули місто.",
+      "engine": "opus_mt",
+      "translated_at": 1798538464
+    },
+    "1120cf8401fee7dc163f": {
+      "source_title": "Szef MSZ Ukrainy: Jestem wdzięczny Polsce i Polakom",
+      "source_summary": "Szef MSZ Ukrainy: Jestem wdzięczny Polsce i Polakom",
+      "language": "pl",
+      "title": "Голова України. Я вдячний польцям та полькам",
+      "summary": "Голова України. Я вдячний польцям та полькам",
+      "engine": "opus_mt",
+      "translated_at": 1798538464
+    },
+    "620f3333b2bee4be4d55": {
+      "source_title": "Kuba wysyła USA „sygnał ostrzegawczy”. Mocne słowa po konferencji Trumpa",
+      "source_summary": "Kuba wysyła USA „sygnał ostrzegawczy”. Mocne słowa po konferencji Trumpa",
+      "language": "pl",
+      "title": "Куба висилає США « попереджувальний сигнал ».",
+      "summary": "Куба висилає США « попереджувальний сигнал ».",
+      "engine": "opus_mt",
+      "translated_at": 1798538464
+    },
+    "6394565b36aac2e6da4f": {
+      "source_title": "F-35, tankowce i siły w gotowości. USA ujawniły szczegóły operacji na Kubie",
+      "source_summary": "F-35, tankowce i siły w gotowości. USA ujawniły szczegóły operacji na Kubie",
+      "language": "pl",
+      "title": "Ф-35, танкери та сили готовності.",
+      "summary": "Ф-35, танкери та сили готовності.",
+      "engine": "opus_mt",
+      "translated_at": 1798538464
+    },
+    "61244c23a3abea8832cc": {
+      "source_title": "Brak miejsca dla wszystkich w schronach. Oslo mówi wprost: w razie wojny radźcie sobie sami",
+      "source_summary": "Brak miejsca dla wszystkich w schronach. Oslo mówi wprost: w razie wojny radźcie sobie sami",
+      "language": "pl",
+      "title": "Озло прямо каже: \"В разі війни, зробіть собі раду\".",
+      "summary": "Озло прямо каже: \"В разі війни, зробіть собі раду\".",
+      "engine": "opus_mt",
+      "translated_at": 1798538464
+    },
     "c98e75bbd56d41f4a327": {
       "source_title": "Pierwsza reakcja Hawany na atak USA. Rubio prowadzi rozmowy z władzami Kuby",
       "source_summary": "Pierwsza reakcja Hawany na atak USA. Rubio prowadzi rozmowy z władzami Kuby",
@@ -16129,84 +16201,12 @@
       "summary": "Це, ймовірно, було неминучим.",
       "engine": "opus_mt",
       "translated_at": 1796645295
-    },
-    "5a0b08d5938f3a36b573": {
-      "source_title": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
-      "source_summary": "At the Doha Forum, calls for greater regional self-reliance came alongside appeals to end the conflicts and warnings that 2027 may bring few diplomatic breakthroughs.",
-      "language": "en",
-      "title": "ЄС бачить \"нову еру\" в стосунках з Європою та Туреччиною, що вимагає регіональної безпеки самовідданості",
-      "summary": "На Форумі Доха закликається до більшої регіональної самовідданості, разом з тим, було закликано припинити конфлікти і попередити, що 2027 може призвести до кількох дипломатичних проривів.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "fa9732b030ed9ef1431a": {
-      "source_title": "Tornadoes tear through Texas and Arkansas, leaving homes destroyed",
-      "source_summary": "Tornadoes sweep across Texas and Arkansas as a severe storm system brings destructive winds, damaging buildings and knocking down power lines in Siloam Springs.",
-      "language": "en",
-      "title": "Торнаді проривається через Техас та Арканзас, залишаючи зруйновані будинки.",
-      "summary": "У Сілоам - Спрінгс дме в Техасі й Арканзасі, як сильна штормова система спричиняє руїнницькі вітри, шкодить будинкам і зламає лінії електропередач.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "d8d8451298f7d9e2cce3": {
-      "source_title": "The downsides of switching from Fitbit to Apple Watch",
-      "source_summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
-      "language": "en",
-      "title": "Знизу перемикання з Fitwit на Apple Watch",
-      "summary": "Apple Watch є вражаючим, do- it- all smartwatch з можливостями придатності спостереження, але, можливо, це не є простою заміною для вашого fitbit.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "aef4b2f1682ac2ea4b76": {
-      "source_title": "5 Best James Bond Watches Of All Time, Ranked",
-      "source_summary": "James Bond is synonymous with great style, and that extends to the character's watches. Here are the five best watches in the entire franchise, ranked.",
-      "language": "en",
-      "title": "5 Найкращі Джеймси з усіх сил пильнують,",
-      "summary": "Джеймс Бонд є синонімом чудового стилю, який поширюється до годинників героя. Ось п'ять найкращих годинників у цілому франкізі.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "7881df3a60c6f7b62e34": {
-      "source_title": "Israel’s Eisenkot says he has formed a new government for parliament approval - AP News",
-      "source_summary": "Israel’s Eisenkot says he has formed a new government for parliament approval AP News",
-      "language": "en",
-      "title": "Ізраель каже, що він створив новий уряд для парламентського схвалення - AP News",
-      "summary": "Ізраель каже, що він створив новий уряд для парламенту ухвалити AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "e40c9dff946eecbc7e01": {
-      "source_title": "US military hits tanker trying to evade its blockade of Iranian ports, and other Mideast news - AP News",
-      "source_summary": "US military hits tanker trying to evade its blockade of Iranian ports, and other Mideast news AP News",
-      "language": "en",
-      "title": "Американський військовий танкер, який намагався уникнути блокади іранських портів, та інші новини з AP News",
-      "summary": "Американський військовий танкер, який намагався уникнути блокади іранських портів, та інші новини з AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "ad28f1239184ef7c7a27": {
-      "source_title": "F-16 went down after 'incorrect targeting' by another US aircraft",
-      "source_summary": "A US fighter jet went down near the Strait of Hormuz after being wrongly targeted by another American aircraft, the military has said in an early assessment.",
-      "language": "en",
-      "title": "F-16 пролетів після того, як інший американський літак \"несправно націлився\"",
-      "summary": "Американський винищувач полетів біля протоки Гормуз після того, як американський літак неправильно націлився на них, то військо почало оцінювати.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "154c46ba4faabb3f2485": {
-      "source_title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-      "source_summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-      "language": "en",
-      "title": "Ґаді Ейзенкотт став наступним прем'єр-міністром Ізраїлю: ось що треба знати",
-      "summary": "Ізраїльський провідник опору Ґаді Ейсенкот достатньо підтримав створення уряду коаліції, щоб прокласти шлях до голосування Кнесета, що побачить його як прем'єр-міністра Ізраїлю.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 27,
-    "remaining_candidates": 173
+    "new_translations": 8,
+    "remaining_candidates": 192
   }
 }
