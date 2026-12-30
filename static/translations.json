@@ -1,7 +1,205 @@
 {
   "schema": 1,
-  "updated": 1798538464,
+  "updated": 1798624456,
   "articles": {
+    "53c65b35f3cbab49f31f": {
+      "source_title": "Putin wyśle tysiące żołnierzy do Królewca? Generał NATO mówi, jaki jest cel",
+      "source_summary": "Putin wyśle tysiące żołnierzy do Królewca? Generał NATO mówi, jaki jest cel",
+      "language": "pl",
+      "title": "Путін відправляє тисячі солдатів до Королівської Гавані.",
+      "summary": "Путін відправляє тисячі солдатів до Королівської Гавані.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "4451a11ce30ca8025bcb": {
+      "source_title": "Niemcy po 30 latach zamykają legendarną kolejkę górską",
+      "source_summary": "Niemcy po 30 latach zamykają legendarną kolejkę górską",
+      "language": "pl",
+      "title": "Німеччина закриває легендарну гірську залізницю через 30 років.",
+      "summary": "Німеччина закриває легендарну гірську залізницю через 30 років.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "9728fa553e8e2a2b2668": {
+      "source_title": "„Ktoś tu kłamie”. KPRP chce pełnej informacji o posiedzeniu rządu",
+      "source_summary": "„Ktoś tu kłamie”. KPRP chce pełnej informacji o posiedzeniu rządu",
+      "language": "pl",
+      "title": "КРП хоче повної інформації про уряд.",
+      "summary": "КРП хоче повної інформації про уряд.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "a14743ccce6303adb016": {
+      "source_title": "Rosja zaatakowała zachodnią Ukrainę. Alert RCB",
+      "source_summary": "Rosja zaatakowała zachodnią Ukrainę. Alert RCB",
+      "language": "pl",
+      "title": "Росія напала на Західну Україну.",
+      "summary": "Росія напала на Західну Україну.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "46922e7f4f9a2713e207": {
+      "source_title": "Sąd oddalił apelację Bartoszewskiego. „Pożegna się z pracą”",
+      "source_summary": "Sąd oddalił apelację Bartoszewskiego. „Pożegna się z pracą”",
+      "language": "pl",
+      "title": "Суд відхилив апеляцію Бартошевського.",
+      "summary": "Суд відхилив апеляцію Бартошевського.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "a8ded6bef45ad58cea8e": {
+      "source_title": "Nie żyje ponad 5700 migrantów. Hiszpańscy aktywiści publikują zatrważające dane",
+      "source_summary": "Nie żyje ponad 5700 migrantów. Hiszpańscy aktywiści publikują zatrważające dane",
+      "language": "pl",
+      "title": "В Іспанії немає більше 5700 емігрантів, які б публікували жахливі дані.",
+      "summary": "В Іспанії немає більше 5700 емігрантів, які б публікували жахливі дані.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "e2eb418edee4683e525e": {
+      "source_title": "Ponad 200 górników utknęło pod ziemią. Po rosyjskim ataku zabrakło prądu",
+      "source_summary": "Ponad 200 górników utknęło pod ziemią. Po rosyjskim ataku zabrakło prądu",
+      "language": "pl",
+      "title": "Понад 200 шахтарів застрягли під землею.",
+      "summary": "Понад 200 шахтарів застрягли під землею.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "0384088649a13b8997e2": {
+      "source_title": "W tej gminie zawyją syreny. Ważny komunikat RCB dla mieszkańców",
+      "source_summary": "W tej gminie zawyją syreny. Ważny komunikat RCB dla mieszkańców",
+      "language": "pl",
+      "title": "У цьому районі заглушують сирени. важливе повідомлення для жителів PCB",
+      "summary": "У цьому районі заглушують сирени. важливе повідомлення для жителів PCB",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "89399fe5f820d448023c": {
+      "source_title": "Włamanie do Google’a. Wykradziono kody najnowszych modeli AI",
+      "source_summary": "Włamanie do Google’a. Wykradziono kody najnowszych modeli AI",
+      "language": "pl",
+      "title": "Викрадено коди нових моделей модифікації AI.",
+      "summary": "Викрадено коди нових моделей модифікації AI.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "ef265258a594d8aaf0ab": {
+      "source_title": "Apel z Niemiec ws. rosyjskiej energii. „Nie możemy kierować się wyłącznie względami moralnymi”",
+      "source_summary": "Apel z Niemiec ws. rosyjskiej energii. „Nie możemy kierować się wyłącznie względami moralnymi”",
+      "language": "pl",
+      "title": "Апеляція з Німеччини в Росії.",
+      "summary": "Апеляція з Німеччини в Росії.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "110d92471efecbd300dd": {
+      "source_title": "Putin nie przeprosił? Były szef wywiadu rzuca nowe światło na rozmowę ze Stubbem",
+      "source_summary": "Putin nie przeprosił? Były szef wywiadu rzuca nowe światło na rozmowę ze Stubbem",
+      "language": "pl",
+      "title": "Путін не вибачився? коли колишній начальник інтерв'ю прокидав світло на розмову зі Стаббом.",
+      "summary": "Путін не вибачився? коли колишній начальник інтерв'ю прокидав світло на розмову зі Стаббом.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "89c6a75abe4c20db2ad2": {
+      "source_title": "Będzie więcej patroli na drogach. Rusza wielka akcja policji",
+      "source_summary": "Będzie więcej patroli na drogach. Rusza wielka akcja policji",
+      "language": "pl",
+      "title": "Переслідує більше патрулів на дорогах.",
+      "summary": "Переслідує більше патрулів на дорогах.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "671d986fef297172c917": {
+      "source_title": "Zaskakujący kierunek dla polskiej zbrojeniówki. Wiceminister ujawnia, czego szukamy w Japonii",
+      "source_summary": "Zaskakujący kierunek dla polskiej zbrojeniówki. Wiceminister ujawnia, czego szukamy w Japonii",
+      "language": "pl",
+      "title": "Дивний напрямок для польського озброєння. що ми шукаємо в Японії.",
+      "summary": "Дивний напрямок для польського озброєння. що ми шукаємо в Японії.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "32503680cc0669a2f00e": {
+      "source_title": "Żadnych rac i petard. Zakaz obowiązuje tam przez tydzień",
+      "source_summary": "Żadnych rac i petard. Zakaz obowiązuje tam przez tydzień",
+      "language": "pl",
+      "title": "- Ніяких рамок і петьард.",
+      "summary": "- Ніяких рамок і петьард.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "0308fc2f35d4770abe4e": {
+      "source_title": "Drugi etap zawieszenia broni na Ukrainie. „To taka szczególna rosyjska taktyka”",
+      "source_summary": "Drugi etap zawieszenia broni na Ukrainie. „To taka szczególna rosyjska taktyka”",
+      "language": "pl",
+      "title": "Другий етап припинення вогню в Україні.",
+      "summary": "Другий етап припинення вогню в Україні.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "8e29f9d4dabe2d6996a9": {
+      "source_title": "Absurdalne słowa przyszłego premiera Serbii ws. Rosji. W tle eksplozje pod Belgradem",
+      "source_summary": "Absurdalne słowa przyszłego premiera Serbii ws. Rosji. W tle eksplozje pod Belgradem",
+      "language": "pl",
+      "title": "Абсорбальні слова майбутнього прем'єр-міністра Сербії Росії.",
+      "summary": "Абсорбальні слова майбутнього прем'єр-міністра Сербії Росії.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "cded5ec9bee094bcbacf": {
+      "source_title": "Polacy coraz częściej biorą L4 z tego powodu. Wzrost o ponad 150 proc. w dekadę",
+      "source_summary": "Polacy coraz częściej biorą L4 z tego powodu. Wzrost o ponad 150 proc. w dekadę",
+      "language": "pl",
+      "title": "Тому що дедалі більше поляків отримують L4 з цієї причини, більше ніж на 150 відсотків.",
+      "summary": "Тому що дедалі більше поляків отримують L4 з цієї причини, більше ніж на 150 відсотків.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "df2fcb77f02d0f61a00c": {
+      "source_title": "Prawie 96 proc. zabiegów zakwestionowanych. Tak naciągnięto NFZ na miliony",
+      "source_summary": "Prawie 96 proc. zabiegów zakwestionowanych. Tak naciągnięto NFZ na miliony",
+      "language": "pl",
+      "title": "Майже 96 відсотків усіх операцій, які було перевірено, було привезено до мільйонів.",
+      "summary": "Майже 96 відсотків усіх операцій, які було перевірено, було привезено до мільйонів.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "37e15481e9b7ed03508c": {
+      "source_title": "Mar-a-Lago na celowniku dronów? Reuters ujawnia ustalenia izraelskiego wywiadu",
+      "source_summary": "Mar-a-Lago na celowniku dronów? Reuters ujawnia ustalenia izraelskiego wywiadu",
+      "language": "pl",
+      "title": "Ретерс показує, як в Ізраїлі взяли інтерв'ю.",
+      "summary": "Ретерс показує, як в Ізраїлі взяли інтерв'ю.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "6b217264658fe74687dd": {
+      "source_title": "Z końcem grudnia upływa ważny termin. Ostatni dzwonek na zmianę kodów",
+      "source_summary": "Z końcem grudnia upływa ważny termin. Ostatni dzwonek na zmianę kodów",
+      "language": "pl",
+      "title": "Наприкінці грудня закінчився важливий термін. Останній дзвінок для зміни коду",
+      "summary": "Наприкінці грудня закінчився важливий термін. Останній дзвінок для зміни коду",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "09b292ec4264a6f47d7d": {
+      "source_title": "Fatalne informacje o zadłużeniu szpitali. Podano kwoty",
+      "source_summary": "Fatalne informacje o zadłużeniu szpitali. Podano kwoty",
+      "language": "pl",
+      "title": "Фатальна інформація про борги лікарень — це сума грошей.",
+      "summary": "Фатальна інформація про борги лікарень — це сума грошей.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
+    "2492233299ea73fbb320": {
+      "source_title": "Donald Trump stawia sprawę jasno: Będziemy mieli wolną Kubę",
+      "source_summary": "Donald Trump stawia sprawę jasno: Będziemy mieli wolną Kubę",
+      "language": "pl",
+      "title": "Дональд Трумп прямо каже, що у нас буде свобода Куби.",
+      "summary": "Дональд Трумп прямо каже, що у нас буде свобода Куби.",
+      "engine": "opus_mt",
+      "translated_at": 1798624456
+    },
     "e95f841351e77805358e": {
       "source_title": "Wall Streat reaguje na atak na Kubę. „Trump chce odwrócić uwagę od Iranu”",
       "source_summary": "Wall Streat reaguje na atak na Kubę. „Trump chce odwrócić uwagę od Iranu”",
@@ -16003,210 +16201,12 @@
       "summary": "Вирішений: Європейський міністр стверджує, що план \"Будак\" може підірвати \"Добру П'ятницю,\" як голосує MP на Євро-Кемі Баденох\" ризикує підривом доброї п'ятниці, згідно з її планом відступати від європейської конвенції з прав людини (ECL), міністр відносин ЄС скаже в понеділок, як Хамер і Консерватист висувають лінії бою над питанням.",
       "engine": "opus_mt",
       "translated_at": 1796645295
-    },
-    "d6f9ba313a515020ad47": {
-      "source_title": "This Pixel Camera feature will make sure you look your best in every photo",
-      "source_summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
-      "language": "en",
-      "title": "Ця можливість піксель фотоапарата впевниться, що ви найкраще виглядаєте на кожній фотографії.",
-      "summary": "Для того, щоб ви або ваші друзі могли гарно роздивитися на фотографії, може знадобитися величезна кількість відбитків, але у Google є кмітливе розв'язання проблеми з інтелектом.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "4ecac802e23ae5128aec": {
-      "source_title": "After The A-Team, Mr. T Starred In An Underrated Detective Series That's Streaming For Free",
-      "source_summary": "Everyone knows about The A-Team, but you probably haven't heard of this other Mr. T series where he played a detective. You can watch it for free right now.",
-      "language": "en",
-      "title": "Після A-Team, пан T Stared in Underred детективні серії, які йдуть безкоштовно",
-      "summary": "Все знают о A-Team, но вы, вероятно, не слышали о других сериях мистера Т, где он играл в детектива.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "fe66675249d3e05d578a": {
-      "source_title": "Twenty-five years of repression through the lens of exile",
-      "source_summary": "Russia’s war in Ukraine since the full invasion in 2022 continues to be waged, as another anniversary looms. Coverage continues to be possible thanks to a network of correspondents, and from the news we receive from outside. But stories from within are more difficult to gain. What is seen and not seen, what is misunderstood and what is denied with wider questions around propaganda, an erosion of democratic values, and hardship within Putin’s Russia. These are some of the central themes explored in a new book: La Russie du déni: Vivre sous Poutine (Russia’s Denial: Living Under Putin) just rele",
-      "language": "en",
-      "title": "Двадцять п'ять років репресій через призму вигнання.",
-      "summary": "Росія продовжує війну в Україні з того часу, як відбудеться повний наступ у 2022 році, коли ще одна річниця, як ще одна, що вважається річницею, є можливою завдяки мережі кореспондентів і новин, які ми отримуємо ззовні. Але оповідання з середини важче здобути.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "9023a11aa75262c0b455": {
-      "source_title": "Eisenkot still has work to do before he can become prime minister.",
-      "source_summary": "",
-      "language": "en",
-      "title": "Ейзенкотт все ще має багато роботи, перш ніж стане прем'єр-міністром.",
-      "summary": "",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "2c619aaf71bbf2bfa96a": {
-      "source_title": "Netherlands: Hundreds march in The Hague in support of the ICC",
-      "source_summary": "Hundreds of demonstrators marched through The Hague on Sunday 6 December 2026 to express solidarity with the International Criminal Court (ICC) as it faces sanctions from the Trump administration.",
-      "language": "en",
-      "title": "Нідерланди: Сотні марширують у Гаазі на підтримку ICC",
-      "summary": "Сотні демонстрантів марширували через Гаагу в неділю 6 грудня 2026 року, щоб висловити солідарність з Міжнародним кримінальним судом (ІЦЦ) як він зустрічає санкціони від Мумп - адміністрації.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "ca8a75a50cab5af445a6": {
-      "source_title": "Hezbollah supporters block Beirut airport route amid government clashes",
-      "source_summary": "Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council – a court that deals with national security cases. President Joseph Aoun called for demonstrations to remain peaceful.",
-      "language": "en",
-      "title": "Підтримки Хезболла блокують маршрут до аеропорту Бейрут серед конфліктів між урядами.",
-      "summary": "У неділю в шостий день протесту за владою було звинувачено 13 людей у контрабанді вибухівок за іранським нападом на Судову раду, яка розглядає справи національної безпеки.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "b7bdde62ca48affd7ebe": {
-      "source_title": "John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’",
-      "source_summary": "The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with “unfinished business.”",
-      "language": "en",
-      "title": "Джон Ноттаж і Лінн.",
-      "summary": "У книжці та фільмах викривалася расова нерівність, але також наводяться стереотипи.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "8d3ebbf9b41397f007af": {
-      "source_title": "4 ways to test your PC's power supply and find out if it's failing",
-      "source_summary": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.",
-      "language": "en",
-      "title": "4 способи перевірити постачання живлення ПК і з'ясувати, чи не справдилася ця перевірка.",
-      "summary": "Ви не можете завжди покладатися на симптоми, щоб визначити, чи не справдилися у вас помилки PSU або якісь інші компоненти, отже ці тести PSU можуть бути дуже корисними.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "1b5ade4696025c6a9ccd": {
-      "source_title": "Superman Actor David Corenswet Reacts To James Gunn's DC Studios Exit",
-      "source_summary": "Superman star David Corenswet says he's mostly out of the loop when it comes to James Gunn exiting his CEO role at DC Studios.",
-      "language": "en",
-      "title": "Суперменний актор Девід Корсенсвит Реакцій до DC Studio Джеймса Гунна виходу",
-      "summary": "Суперменская звезда Дэвид Коренсвит говорит, что он в основном не в курсе, когда дело касается Джеймса Гунна, выходящего со своей главной роли в DC Studios.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "2a85c7e34ed3dd7f116b": {
-      "source_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "source_summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "language": "en",
-      "title": "Запуск кодування Vibe Any завершує створення програм I через рік після досягнення оцінки у розмірі $100M",
-      "summary": "Все, що пропонує клієнти для створення програм мігрувати до конкурентного Replit.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "ea9c573f14e99ccfc3dd": {
-      "source_title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
-      "source_summary": "After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.",
-      "language": "en",
-      "title": "Live Resolutions: Gadi Eisenkent says Він готовий сформувати уряд в Ізраїлі",
-      "summary": "Після тижнів переговорів, провідник опозиційного опозиційного опору повідомив Ізраїлеву про те, що він принесе новий уряд для голосування в парламенті.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "1f04634a1e5dbe73f2b1": {
-      "source_title": "Why do TVs use HDMI instead of DisplayPort?",
-      "source_summary": "Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market.",
-      "language": "en",
-      "title": "Чому телевізори використовують HDMI замість Dispport?",
-      "summary": "Ось чому HDMI підтримує залізні держаки на ринку розваг у вітальні.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "2bb11b63dd9f3c4ca0f9": {
-      "source_title": "Watch: Destruction as tornadoes hit southern US states",
-      "source_summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "language": "en",
-      "title": "Спостерігати: Коли торнадо врізається у південні штати США",
-      "summary": "Кілька торнадо було рапортовано в Техасі, Арканзасі, Луїзіані й Міссісіпі.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "ef4415f18ef384db2e3d": {
-      "source_title": "Gwyneth Paltrow Says Madonna Wrote a Letter Urging Her to Quit Smoking as a Teen and Signed It ‘Good Girls Live Longer’",
-      "source_summary": "Gwyneth Paltrow recently recalled the time she received a letter from Madonna encouraging her to stop smoking as a teenager. The actor and Goop founder revealed her father, Bruce Paltrow, had caught her smoking when she was 13. At the time, Sean Penn’s dad worked as a director on her father’s show and was married […]",
-      "language": "en",
-      "title": "Ґвіне Пальтро говорить, що Мадонна написала листа, в якому вона кинула палити, будучи підлітком, і підмітила, що вона живе.",
-      "summary": "Актор і засновник Гуп відкрив свого батька Брюса Палтрова, коли їй було 13. У той час Шон Пенс та тато працювали як директорка на її батьках і були одружені [...]",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "7d7365e45321620df6c9": {
-      "source_title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-      "source_summary": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
-      "language": "en",
-      "title": "Gamces ВОЗМОЖНИЙ Барроу переобраний на третій президентський термін",
-      "summary": "Результати показують, що Барроу виграє 39 відсотків голосів, поборюючи головного кандидата на опозицію Узану Дарбю.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "f0c5e02e89412bea3538": {
-      "source_title": "Five children killed as landslide buries family home in Ecuador",
-      "source_summary": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
-      "language": "en",
-      "title": "П'ятеро дітей загинули, коли в Еквадорі знайшли дім для сім'ї Равль.",
-      "summary": "Великі дощі, пов'язані з Ель - Ніно, також спричиняли повінь на узбережжя Еквадору, де загинуло принаймні троє людей.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "15c943d80985232b8eb9": {
-      "source_title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-      "source_summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
-      "language": "en",
-      "title": "Gamces Present, Adama Barrow, Wins Третьої, Unit Pledge",
-      "summary": "Адама Барроу, лідер Гамбії, якось сказав, що стане перехідним лідером своєї маленької західноафриканської країни.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "581a538dc5dbafad3c85": {
-      "source_title": "How Google Maps uses AI to forecast traffic",
-      "source_summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
-      "language": "en",
-      "title": "Як Google Maps використовує AI для прогнозування трафіку",
-      "summary": "Здатність Google Maps передбачати трафік і пропонувати альтернативні маршрути на мухі unsurrprisely покладатися на інтелект фірми.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "db8003052bbef3709648": {
-      "source_title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "source_summary": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
-      "language": "en",
-      "title": "Верховний суд Бразилії виконує закон, який може відрізати строк ув'язнення Больсонаро.",
-      "summary": "Закон Досиметрії може зменшити додаткове ув'язнення за злочини проти бразильської демократії, незважаючи на протидію Лули.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "011d901126132b8d0ab2": {
-      "source_title": "Here’s the latest.",
-      "source_summary": "",
-      "language": "en",
-      "title": "Тут ми знаходимо останні новини.",
-      "summary": "",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "3ac5ec1095663940169e": {
-      "source_title": "Eisenkot announces new government in Israel",
-      "source_summary": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
-      "language": "en",
-      "title": "Ейсінкот оголошує новий уряд в Ізраїлі",
-      "summary": "Ізраїльський опозиціональний лідер і голова партії Яшар Ґаді Ейзенкотт оголосив про створення нового евакуаційного уряду.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "b6ed7718b1b909900c2b": {
-      "source_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "source_summary": "This was probably inevitable.",
-      "language": "en",
-      "title": "SNL лампуни, що слухають сенат Єнсен Хуанг",
-      "summary": "Це, ймовірно, було неминучим.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 8,
-    "remaining_candidates": 192
+    "new_translations": 22,
+    "remaining_candidates": 178
   }
 }
