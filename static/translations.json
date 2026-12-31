@@ -1,7 +1,142 @@
 {
   "schema": 1,
-  "updated": 1798624456,
+  "updated": 1798710762,
   "articles": {
+    "7d9cf0b58870b4e32df7": {
+      "source_title": "Turcja: Tragiczny wypadek autobusu turystycznego. Stoczył się z wysokiego klifu",
+      "source_summary": "Turcja: Tragiczny wypadek autobusu turystycznego. Stoczył się z wysokiego klifu",
+      "language": "pl",
+      "title": "Трагічна аварія туристичного автобуса.",
+      "summary": "Трагічна аварія туристичного автобуса.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "75cd34e69cda69908b9d": {
+      "source_title": "„Żydowscy terroryści”. Prezes izraelskiego Sądu Najwyższego nie gryzie się w język",
+      "source_summary": "„Żydowscy terroryści”. Prezes izraelskiego Sądu Najwyższego nie gryzie się w język",
+      "language": "pl",
+      "title": "« Римські терористи».",
+      "summary": "« Римські терористи».",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "70611b5f1c6b42057c1f": {
+      "source_title": "2 promile alkoholu i 10-miesięczne dziecko na rękach. Interwencja policji",
+      "source_summary": "2 promile alkoholu i 10-miesięczne dziecko na rękach. Interwencja policji",
+      "language": "pl",
+      "title": "2 пропозиції щодо алкоголю і 10-місячної дитини на руках.",
+      "summary": "2 пропозиції щодо алкоголю і 10-місячної дитини на руках.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "a5fe54baf8556ad842b7": {
+      "source_title": "Ustalenia CIA podważają uzasadnienie Białego Domu dla ataku na Kubę",
+      "source_summary": "Ustalenia CIA podważają uzasadnienie Białego Domu dla ataku na Kubę",
+      "language": "pl",
+      "title": "CIIA визначив, що підриває Білий дім для атаки на Кубу.",
+      "summary": "CIIA визначив, що підриває Білий дім для атаки на Кубу.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "3aa4115d81d5202ca4fb": {
+      "source_title": "- Gov.pl",
+      "source_summary": "Gov.pl",
+      "language": "pl",
+      "title": "- Гов.п.",
+      "summary": "Гов.п.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "ebb8a3baee123798751c": {
+      "source_title": "Ponowne uderzenia na Iran możliwe w ciągu dni? Trump ściąga ludzi na naradę",
+      "source_summary": "Ponowne uderzenia na Iran możliwe w ciągu dni? Trump ściąga ludzi na naradę",
+      "language": "pl",
+      "title": "Трампи стягують людей нараду.",
+      "summary": "Трампи стягують людей нараду.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "72930eac6502b956a9e5": {
+      "source_title": "Zmarła Luiza Latkowska. Uczestniczka Powstania Warszawskiego miała 102 lata",
+      "source_summary": "Zmarła Luiza Latkowska. Uczestniczka Powstania Warszawskiego miała 102 lata",
+      "language": "pl",
+      "title": "У віці 102 років Луїза Варшава померла.",
+      "summary": "У віці 102 років Луїза Варшава померла.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "2ca582e84848a4c9aa6f": {
+      "source_title": "Zmarła Luiza Latkowska. Powstanka Warszawska miała 102 lata",
+      "source_summary": "Zmarła Luiza Latkowska. Powstanka Warszawska miała 102 lata",
+      "language": "pl",
+      "title": "Варшавський пункт у 102 роки.",
+      "summary": "Варшавський пункт у 102 роки.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "611ae6c0de3340b1479b": {
+      "source_title": "Atak bez celu? Ekspertka ostrzega ws. konsekwencji amerykańskiej polityki wobec Kuby",
+      "source_summary": "Atak bez celu? Ekspertka ostrzega ws. konsekwencji amerykańskiej polityki wobec Kuby",
+      "language": "pl",
+      "title": "Експерти застерігають, що наслідки американської політики проти Куби",
+      "summary": "Експерти застерігають, що наслідки американської політики проти Куби",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "6783e94a9566a3dffa78": {
+      "source_title": "Rozejm: Czas start. Putin szykuje przemówienie, ukraińskie wojsko apeluje do swoich obywateli",
+      "source_summary": "Rozejm: Czas start. Putin szykuje przemówienie, ukraińskie wojsko apeluje do swoich obywateli",
+      "language": "pl",
+      "title": "Путін готує промову, українські війська звертаються до своїх громадян.",
+      "summary": "Путін готує промову, українські війська звертаються до своїх громадян.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "9bbeb362f75faa3e3364": {
+      "source_title": "Szwedzi zamawiają fajerwerki w Polsce. W ich kraju to nielegalne",
+      "source_summary": "Szwedzi zamawiają fajerwerki w Polsce. W ich kraju to nielegalne",
+      "language": "pl",
+      "title": "Шведи замовляють феєрверки в Польщі.",
+      "summary": "Шведи замовляють феєрверки в Польщі.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "69736c4da26edf2c837a": {
+      "source_title": "Muzycznej tradycji nie stanie się zadość. To wyraz solidarności z Ukrainą",
+      "source_summary": "Muzycznej tradycji nie stanie się zadość. To wyraz solidarności z Ukrainą",
+      "language": "pl",
+      "title": "Музичної традиції не буде знайдено. Це вираз солідарності з Україною.",
+      "summary": "Музичної традиції не буде знайдено. Це вираз солідарності з Україною.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "a6c9be2ecb7f54390a5c": {
+      "source_title": "Tragedia w gospodarstwie na Mazowszu. Wstępne ustalenia wskazują na atak byka",
+      "source_summary": "Tragedia w gospodarstwie na Mazowszu. Wstępne ustalenia wskazują na atak byka",
+      "language": "pl",
+      "title": "Початкові закони вказують на напад бика.",
+      "summary": "Початкові закони вказують на напад бика.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "9489b0748f2d94c2dcfa": {
+      "source_title": "Najważniejsi klienci „dojeni jak krowy”. Wyciekły słowa szefa luksusowych marek",
+      "source_summary": "Najważniejsi klienci „dojeni jak krowy”. Wyciekły słowa szefa luksusowych marek",
+      "language": "pl",
+      "title": "Найпопулярніші клієнти, які « добре виховані, як корови», випали з серця слова шефа розкішних марок.",
+      "summary": "Найпопулярніші клієнти, які « добре виховані, як корови», випали з серця слова шефа розкішних марок.",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
+    "2d526dcd8d86444f6d3e": {
+      "source_title": "„Sniżano, wyjdź za mnie”. Muzyk odzyskał wolność i od razu się oświadczył",
+      "source_summary": "„Sniżano, wyjdź za mnie”. Muzyk odzyskał wolność i od razu się oświadczył",
+      "language": "pl",
+      "title": "Музикан отримав свободу і відразу заявив:",
+      "summary": "Музикан отримав свободу і відразу заявив:",
+      "engine": "opus_mt",
+      "translated_at": 1798710762
+    },
     "53c65b35f3cbab49f31f": {
       "source_title": "Putin wyśle tysiące żołnierzy do Królewca? Generał NATO mówi, jaki jest cel",
       "source_summary": "Putin wyśle tysiące żołnierzy do Królewca? Generał NATO mówi, jaki jest cel",
@@ -16066,147 +16201,12 @@
       "summary": "Військові США кажуть, що передмова оцінка \"неправильної цілі\" американського літака.",
       "engine": "opus_mt",
       "translated_at": 1796645295
-    },
-    "f9c8c9fcfd16c2ca1497": {
-      "source_title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-      "source_summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forcesUS military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft.US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an em",
-      "language": "en",
-      "title": "Винищувач F-16 зійшов після правильної цілі на літак США, каже військова війна",
-      "summary": "Американський службовець підтверджує, що літак розбився біля протоки Гормуз після того, як американський військовий флот США сказав, що реактивний винищувач Ф-16 спустився біля протоки Гормуз минулого тижня через няню, що інша американська команда Центрального літака (Centcom) сказала у соціальній медіа в неділю, що наступною п'ятницею було багато повітряних дронів і ракет, які почались до комерційного відправлення і американських сил у протоці Гормуза, а також біля Іранської воєнізованої революційної гвардії. Військові додали, що пілоти були в доброму стані після того, як зробив е- е- е- е- м",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "67906d350f7715daaa05": {
-      "source_title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-      "source_summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
-      "language": "en",
-      "title": "Україна - це загальний Drapatie Visions }Немає підстав для розмов з Росією",
-      "summary": "У його першій новині після того, як він почав командувати, то М'юхаіло Драпаті сказав, що фронт стабілізувався і що немає жодної причини на промови.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "dd7698eb15b3566471d2": {
-      "source_title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
-      "source_summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime ministerThe American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement: “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be sworn into office later this week.”“As we await the Knesset vote, any new government will require time and space to set its own direction for the future of Israel. American decision-makers should respect Is",
-      "language": "en",
-      "title": "Ізраель оголошує створення нового уряду, щоб скинути Неанягу, як це сталося.",
-      "summary": "За драматичним проходом йде декілька тижнів переговорів і просувається шлях до кінця Нетанягу, як прем'єр-міністр Американський Комітет державних справ (Апіак), найвідоміша про-Ізраїль лобіум в США, сказав у ствердженні: } Ще раз сьогодні, Гаді Ейзент зробив наступний крок до створення нової ізраїльської керівної коаліції, оголошуючи, що він має голоси, потрібні для присяги на посаді пізніше цього тижня. } Як ми чекаємо голосу \"Кнесет,\" будь-який новий уряд вимагає часу і простору, щоб встановити свій власний напрямок для майбутнього Ізраїлю. Американські творці рішень повинні поважати",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "0d7d73e96e0c36ef8054": {
-      "source_title": "How to Watch the 2027 Golden Globes Nominations Announcement",
-      "source_summary": "Because you know you won't be able to sleep while awards news is breaking.",
-      "language": "en",
-      "title": "Як дивитися на оголошення про оголошення про оголошення \" Золотих суден \" 2027 року",
-      "summary": "Потому что ты знаешь, что не сможешь заснуть, пока награды не получат новостей.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "8fed64650133e8fbca9a": {
-      "source_title": "Jason Momoa's Forgotten 2022 Fantasy Adventure Movie Is A Hidden Gem On Netflix",
-      "source_summary": "Hunger Games franchise filmmaker Francis Lawrence directed Jason Momoa in this underrated 2022 Netflix fantasy adventure movie.",
-      "language": "en",
-      "title": "Забутий фільм Джейсона Момоа 2022 року.",
-      "summary": "Голодні ігри \"Франгіс кінорежисер Френсіс Лоренс\" скерували Джейсона Мумоа у цьому недооціненому фільмі про пригодні пригоди \"Netflix\" 2022 року.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "456d0199a2a8b670e3d1": {
-      "source_title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "source_summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-      "language": "en",
-      "title": "Які перешкоди залишаються для Ейсінкота стати наступними ізраїльськими прем'єр-міністрами?",
-      "summary": "Ґаді Ейсенкот сказав ізраїльському президенту Ісааку Герцогу, що він готовий сформувати уряд.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "224ba4ab5e315b116077": {
-      "source_title": "Tiger Woods plays 72 holes for first time since the 2024 Masters. He's never finished further behind - AP News",
-      "source_summary": "Tiger Woods plays 72 holes for first time since the 2024 Masters. He's never finished further behind AP News",
-      "language": "en",
-      "title": "Тигрові ліси вперше грають 72 ями з 2024 року.",
-      "summary": "Тигрові ліси вперше грають 72 дірки з 2024-го року.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "f858f658e8a11cbdb2f7": {
-      "source_title": "‘I See Buildings Fall Like Lightning’ Wins Top Prize at British Independent Film Awards",
-      "source_summary": "Clio Barnard's film won five BIFA prizes, including Best Director and three from the crafts categories.",
-      "language": "en",
-      "title": "♫I бачу, як падають будинки, як блискавиця ♪ Заступає найвищу нагороду на Британській незалежній плівці \" Нагорода \"",
-      "summary": "Фільм Clio Barnard отримав п'ять призів BIFA, зокрема найкращий директор і три з категорій редакції.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "b32a951703281a43fa03": {
-      "source_title": "4 ways to make your old iPad feel faster",
-      "source_summary": "Your older iPad might be a bit slower, but it doesn't have to be painfully slow when you put a few tips into practice.",
-      "language": "en",
-      "title": "4 способи пришвидшити життя старого Айпаду",
-      "summary": "Ваш старший Айпад може бути трохи повільнішим, але він не обов'язково має бути болісно повільним, коли ви додаєте кілька порад на практиці.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "cf1fa5df0cefe4199c4f": {
-      "source_title": "Qatar PM says Middle East security must come from within the region",
-      "source_summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
-      "language": "en",
-      "title": "Катар ПМ каже безпека на Близькому Сході повинна походити з цього регіону.",
-      "summary": "Шейх Магомета каже відновлення палестинських прав є ключем до регіональної стабільності та нормалізації з Ізраїлем.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "d2db2f60536079101f31": {
-      "source_title": "5 cool apps you should try out on your iPhone Duo",
-      "source_summary": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
-      "language": "en",
-      "title": "5 круті програми, які вам слід спробувати використати на вашому iPhone Duo",
-      "summary": "Перший варіант згортання Apple такий же хороший, як і його програмне забезпечення. Ці п' ять програм iPhone Duo виходять за межі більших розкладок, щоб зробити більшість шарів і внутрішнього екрана.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "3759a404f0113c592f60": {
-      "source_title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket; USC, Tide left out - AP News",
-      "source_summary": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket; USC, Tide left out AP News",
-      "language": "en",
-      "title": "Грузія, Юта, Нотр Дам і Вейк Ліс, верхня футбольна гра в футболі; USC, Тід залишив поза AP News",
-      "summary": "Грузія, Юта, Нотр Дам і Вейк Ліс, верхня футбольна гра в футболі; USC, Тід залишив AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "9de50b7eba3d7ab482a2": {
-      "source_title": "Qatar’s PM says ending violence against Palestinians is a priority",
-      "source_summary": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
-      "language": "en",
-      "title": "\"Катрес\" говорить, що припинення насильства проти палестинців є пріоритетом",
-      "summary": "\"Катрес\" сказав, що каптар збирається підтримувати, хто б палестинці не вибирали, щоб керувати ними.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "1cee8c7ade3add6bece9": {
-      "source_title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
-      "source_summary": "Exclusive: While 2026 was a bumper year for influencer profits, impact of AI and online harassment has taken a tollOnline creators risk losing their audiences’ trust by flouting advertising rules despite 2026 being a bumper year for them, according to a report.The Downing Street reception row aside, this has been a very good year for influencers; British creators made millions of pounds by promoting brands on social media, but a quarter of their paid-for Instagram posts are being mislabelled, meaning consumers are not aware they are adverts. Continue reading...",
-      "language": "en",
-      "title": "UK}Інтерактивні виробники ризикують втратити довіру глядачів, зневажаючи правила рекламної реклами, перестерігає повідомлення",
-      "summary": "Екватор: хоча 2026 був бамперним роком задля прибутків, вплив AI та онлайн цькування відійшло від того, що британські творці ризикували втратити свою аудиторію, незважаючи на те, що вони зневажали правила реклами, незважаючи на те, що 2026 рік був для них різким роком, згідно зі звітом. Рядом прийомів на вулиці Даунг, цей рік був дуже хорошим для впливових осіб; британські творці зробили мільйони фунтів, рекламуючи бренди на соціальні медіа, але чверть їхніх платних постів для Instagram є неправильно відмітеними, тобто споживачі не усвідомлюють, що вони навігні. Продовжити читання...",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "e809073b8bab3ac08ebf": {
-      "source_title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
-      "source_summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU dealKemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labour and the Conservatives draw battle lines over the issue.The Tory leader’s proposal risks “throwing a hand grenade” into the UK’s relationship with the EU, Hamish Falconer will tell MPs, as the Conservatives attempt to block the government’s recent deal with Brussels. Continue reading...",
-      "language": "en",
-      "title": "За словами Лабораторія, торгівельні компанії з метою покинути ЄСПЛ ризикують кидати гранату в UK-EU з планом залишити БЧР.",
-      "summary": "Вирішений: Європейський міністр стверджує, що план \"Будак\" може підірвати \"Добру П'ятницю,\" як голосує MP на Євро-Кемі Баденох\" ризикує підривом доброї п'ятниці, згідно з її планом відступати від європейської конвенції з прав людини (ECL), міністр відносин ЄС скаже в понеділок, як Хамер і Консерватист висувають лінії бою над питанням.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 22,
-    "remaining_candidates": 178
+    "new_translations": 15,
+    "remaining_candidates": 185
   }
 }
