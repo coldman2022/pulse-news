@@ -1,7 +1,79 @@
 {
   "schema": 1,
-  "updated": 1798710762,
+  "updated": 1798798456,
   "articles": {
+    "c90a698bc7c8e778b2fa": {
+      "source_title": "Robbie Williams, Maryla Rodowicz, Doda i wielu innych. Sylwestrowe szaleństwo w Katowicach",
+      "source_summary": "Robbie Williams, Maryla Rodowicz, Doda i wielu innych. Sylwestrowe szaleństwo w Katowicach",
+      "language": "pl",
+      "title": "Роббі Вільямс, Меріла Родувч, Дода та багато інших.",
+      "summary": "Роббі Вільямс, Меріла Родувч, Дода та багато інших.",
+      "engine": "opus_mt",
+      "translated_at": 1798798456
+    },
+    "96ab6399dae3b4625968": {
+      "source_title": "Tysiące Amerykanów utknęło na Kubie. Trump szuka sposobu, by ich wydostać",
+      "source_summary": "Tysiące Amerykanów utknęło na Kubie. Trump szuka sposobu, by ich wydostać",
+      "language": "pl",
+      "title": "Трум шукає спосіб їх звільнити.",
+      "summary": "Трум шукає спосіб їх звільнити.",
+      "engine": "opus_mt",
+      "translated_at": 1798798456
+    },
+    "2bc58c5f0389855f6200": {
+      "source_title": "Eric zbliża się do Francji. Premier ostrzega przed „bombą meteorologiczną”",
+      "source_summary": "Eric zbliża się do Francji. Premier ostrzega przed „bombą meteorologiczną”",
+      "language": "pl",
+      "title": "Ерік наближається до Франції. Прем'єр-міністр попереджає проти метеорологічної бомби!",
+      "summary": "Ерік наближається до Франції. Прем'єр-міністр попереджає проти метеорологічної бомби!",
+      "engine": "opus_mt",
+      "translated_at": 1798798456
+    },
+    "3fb0b2cc277b1fe41680": {
+      "source_title": "Dwie osoby nie żyją. Tragiczny wypadek drogowy w Sylwestra",
+      "source_summary": "Dwie osoby nie żyją. Tragiczny wypadek drogowy w Sylwestra",
+      "language": "pl",
+      "title": "Трагічна аварія на дорозі в Сильвестрі.",
+      "summary": "Трагічна аварія на дорозі в Сильвестрі.",
+      "engine": "opus_mt",
+      "translated_at": 1798798456
+    },
+    "004ae179fb08850ea1e2": {
+      "source_title": "Orędzie Karola Nawrockiego. „Nie mogę przemilczeć poważnego zagrożenia”",
+      "source_summary": "Orędzie Karola Nawrockiego. „Nie mogę przemilczeć poważnego zagrożenia”",
+      "language": "pl",
+      "title": "Звістка Карла Науроцького. « Я не можу ігнорувати серйозну небезпеку! »",
+      "summary": "Звістка Карла Науроцького. « Я не можу ігнорувати серйозну небезпеку! »",
+      "engine": "opus_mt",
+      "translated_at": 1798798456
+    },
+    "989d2d3e19a84c4d7a13": {
+      "source_title": "Młodzi mężczyźni zginęli w Boże Narodzenie. „Kierujący nie miał uprawnień”",
+      "source_summary": "Młodzi mężczyźni zginęli w Boże Narodzenie. „Kierujący nie miał uprawnień”",
+      "language": "pl",
+      "title": "Молоді чоловіки загинули під час Різдва.",
+      "summary": "Молоді чоловіки загинули під час Різдва.",
+      "engine": "opus_mt",
+      "translated_at": 1798798456
+    },
+    "49ed20f83080ec635f04": {
+      "source_title": "MSZ: Rosjanie dostali od nas notę i zdjęcie swojego drona",
+      "source_summary": "MSZ: Rosjanie dostali od nas notę i zdjęcie swojego drona",
+      "language": "pl",
+      "title": "Росіяни отримали записку від нас і фотографію свого дрона.",
+      "summary": "Росіяни отримали записку від нас і фотографію свого дрона.",
+      "engine": "opus_mt",
+      "translated_at": 1798798456
+    },
+    "a1d20fb91f838b5c87fb": {
+      "source_title": "Powerbank w samolocie? Wchodzą nowe zasady",
+      "source_summary": "Powerbank w samolocie? Wchodzą nowe zasady",
+      "language": "pl",
+      "title": "- Повербанка в літаку?",
+      "summary": "- Повербанка в літаку?",
+      "engine": "opus_mt",
+      "translated_at": 1798798456
+    },
     "7d9cf0b58870b4e32df7": {
       "source_title": "Turcja: Tragiczny wypadek autobusu turystycznego. Stoczył się z wysokiego klifu",
       "source_summary": "Turcja: Tragiczny wypadek autobusu turystycznego. Stoczył się z wysokiego klifu",
@@ -16129,84 +16201,12 @@
       "summary": "Мандрівник не мав симптомів, пов'язаних з польотом з ДР Конго, і не був би заразним з часом, влада сказала \"Здійміть наш випуск новин, безкоштовний додаток або щоденний трансляція Нового Південного Уельсу, людина з можливим зараженням Еболою, буде проходити перевірку на біосфері в Сіднеї після епіцентру смертельного вибуху. Людина недавно повернулася з робітничої подорожі до Демократичної Республіки Конго, коли він повідомив про неспецифічні симптоми для інфекції, що відповідає ряду захворювань, які можуть включати в себе Еболу, малярію або тиф, сказав НСВ Здоров'я.",
       "engine": "opus_mt",
       "translated_at": 1796645295
-    },
-    "b80ebb184279861287f9": {
-      "source_title": "Traveller returning from DRC tested for possible Ebola in Australia",
-      "source_summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
-      "language": "en",
-      "title": "Мандрівник повертається з ДРК, перевіряючи можливість Еболи в Австралії.",
-      "summary": "Медики Нового Південного Уельсу кажуть, що у людини є \"неспецифічні симптоми інфекції,\" схожі на симптоми Еболи.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "4d905c6c69c8304ff3a1": {
-      "source_title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
-      "source_summary": "Samsung Galaxy Watches get new capabilities with every generation, so you may not realize all of the features yours has.",
-      "language": "en",
-      "title": "4 за межами \"замсунг Галактика\" Name",
-      "summary": "Samsung Galaxy Watchs отримують нові можливості з кожним поколінням, так що ви можете не усвідомлювати всі характеристики, які маєте у вас.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "2461dbbb575140704b38": {
-      "source_title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-      "source_summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
-      "language": "en",
-      "title": "США каже, що F-16, ймовірно, знижений через 'inual мішень йде поряд з Іраном.",
-      "summary": "За попередніми оцінками США, Іран підтверджує твердження, що інший американський літак націлений на літак винищувача.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "8553bd5116a58c78c584": {
-      "source_title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-      "source_summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
-      "language": "en",
-      "title": "Гаді Ейсенкот каже, що він готовий сформувати новий уряд в Ізраїлі",
-      "summary": "Опозиційний лідер міг би замінити прем'єр-міністра Бенджаміна Нетаньягу протягом кількох днів, якщо він зможе тримати крихку коаліцію разом для парламентського голосування.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "fffe671f7387ed749415": {
-      "source_title": "Michigan fires Kyle Whittingham after only one season, owes about $25 million for buyout - AP News",
-      "source_summary": "Michigan fires Kyle Whittingham after only one season, owes about $25 million for buyout AP News",
-      "language": "en",
-      "title": "Мічіган підпалює Кайла Віттінгема після одного сезону, винен близько 25 мільйонів доларів за покупку - AP News",
-      "summary": "Мічіган підпалює Кайла Віттінгема після одного сезону, винен близько 25 мільйонів доларів за покупку AP News",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "8f2823edb4ad587eebe9": {
-      "source_title": "iOS vs. Android: How their security approaches differ",
-      "source_summary": "Android and iOS take their own approaches to security, which affects what you can expect from your phone (and for how long).",
-      "language": "en",
-      "title": "Android: як їх безпека наближається до іншого рівня",
-      "summary": "Андроїд та iOS використовують свої підходи до безпеки, що впливає на те, чого ви можете очікувати від телефону (і на скільки часу).",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "5f6e707682deb65f14d6": {
-      "source_title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-      "source_summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
-      "language": "en",
-      "title": "Трамп вимагає від 'gitant' staur перед зібранням Федерального резервного банку.",
-      "summary": "Президент США стверджує, що зниження витрат на позики принесе користь компаніям і споживачам, незважаючи на проблеми з інфляцією.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "7d4f5948763226dd19cd": {
-      "source_title": "US F-16 downed near Iran mistakenly targeted by own side, US says",
-      "source_summary": "The US military says a preliminary assessment points to \"incorrect targeting\" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as \"friendly fire.\"",
-      "language": "en",
-      "title": "Американське F-16 вниз біля Ірану помилково націлений на себе, каже США.",
-      "summary": "Військові США кажуть, що передмова оцінка \"неправильної цілі\" американського літака.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 15,
-    "remaining_candidates": 185
+    "new_translations": 8,
+    "remaining_candidates": 192
   }
 }
