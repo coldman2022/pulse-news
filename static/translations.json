@@ -1,7 +1,43 @@
 {
   "schema": 1,
-  "updated": 1798798456,
+  "updated": 1798882602,
   "articles": {
+    "bb876c7cff77d3b3f2bf": {
+      "source_title": "Biały Dom odtajnił dokumenty. Tak tłumaczy wznowienie ataków na Iran",
+      "source_summary": "Biały Dom odtajnił dokumenty. Tak tłumaczy wznowienie ataków na Iran",
+      "language": "pl",
+      "title": "Білий Дом відкрив документи.",
+      "summary": "Білий Дом відкрив документи.",
+      "engine": "opus_mt",
+      "translated_at": 1798882602
+    },
+    "801f4e37d0632b2b69b0": {
+      "source_title": "6 stycznia w Hiszpanii rozdadzą ponad 700 mln euro. W tej loterii może zagrać każdy",
+      "source_summary": "6 stycznia w Hiszpanii rozdadzą ponad 700 mln euro. W tej loterii może zagrać każdy",
+      "language": "pl",
+      "title": "6 січня в Іспанії буде понад 700 мільйонів євро.",
+      "summary": "6 січня в Іспанії буде понад 700 мільйонів євро.",
+      "engine": "opus_mt",
+      "translated_at": 1798882602
+    },
+    "e6dde8b99eeea5de72d9": {
+      "source_title": "USA uderzyły w irański obiekt jądrowy. Kolejny zakład wzbogacania uranu na liście celów",
+      "source_summary": "USA uderzyły w irański obiekt jądrowy. Kolejny zakład wzbogacania uranu na liście celów",
+      "language": "pl",
+      "title": "Сполучені Штати вдарили ядерний об'єкт Ірану, ще один центр, який надає урану в списку цілей.",
+      "summary": "Сполучені Штати вдарили ядерний об'єкт Ірану, ще один центр, який надає урану в списку цілей.",
+      "engine": "opus_mt",
+      "translated_at": 1798882602
+    },
+    "ed0f45b91661086defdf": {
+      "source_title": "Zmasowany atak USA i Izraela na Iran. Użyto „matki wszystkich bomb”",
+      "source_summary": "Zmasowany atak USA i Izraela na Iran. Użyto „matki wszystkich bomb”",
+      "language": "pl",
+      "title": "Атака США та Ізраїлю на Ірані. Було використано « матері всіх бомб»»",
+      "summary": "Атака США та Ізраїлю на Ірані. Було використано « матері всіх бомб»»",
+      "engine": "opus_mt",
+      "translated_at": 1798882602
+    },
     "c90a698bc7c8e778b2fa": {
       "source_title": "Robbie Williams, Maryla Rodowicz, Doda i wielu innych. Sylwestrowe szaleństwo w Katowicach",
       "source_summary": "Robbie Williams, Maryla Rodowicz, Doda i wielu innych. Sylwestrowe szaleństwo w Katowicach",
@@ -16165,48 +16201,12 @@
       "summary": "Американські військові кажуть, що літак винищувачів збили через \"неправильну ціль\" іншого американського літака.",
       "engine": "opus_mt",
       "translated_at": 1796645295
-    },
-    "064cb7edaef557c4eeb5": {
-      "source_title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-      "source_summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
-      "language": "en",
-      "title": "Ця альтернатива з відкритим кодом може надати ДИС НВІДІЇ запуск за свої гроші.",
-      "summary": "ДИС NVIDIA - це, як правило, золотий стандарт для створення та створення кадрів, але цей новий суперник з відкритим кодом стріляє за свою корону.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "8d1478b8b681f5dfb771": {
-      "source_title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South - AP News",
-      "source_summary": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South AP News",
-      "language": "en",
-      "title": "Торнадо завдає в Арканзасі принаймні 25 ран, коли небезпечна штормова система просуває новини про Південний AP",
-      "summary": "Торнадо завдає в Арканзасі принаймні 25 ран, коли небезпечна штормова система просуває новини Південного АС",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "0c7a9b80234866f51f08": {
-      "source_title": "‘Possible Love’ Wins Best Film from Los Angeles Film Critics Association",
-      "source_summary": "Lee Chang-dong's Korean drama also won Best Screenplay and Best Lead Performance for Jeon Do-yeon.",
-      "language": "en",
-      "title": "\"Любов\" означає \"Найкращий фільм\" від \"Асоціації критики Лос-Анджелеса\"",
-      "summary": "Корейская драма Ли Чан Чан Дина также выиграла лучший сценарий и лучшую деятельность для Джиона Доиона.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
-    },
-    "a0c6843090948d23a1d6": {
-      "source_title": "NSW man with possible Ebola transported to biocontainment facility for testing",
-      "source_summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities sayGet our breaking news email, free app or daily news podcastA New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak.The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said. Cont",
-      "language": "en",
-      "title": "Людина NSW з можливою Еболою, привезена до біологічного комплексу для тестування.",
-      "summary": "Мандрівник не мав симптомів, пов'язаних з польотом з ДР Конго, і не був би заразним з часом, влада сказала \"Здійміть наш випуск новин, безкоштовний додаток або щоденний трансляція Нового Південного Уельсу, людина з можливим зараженням Еболою, буде проходити перевірку на біосфері в Сіднеї після епіцентру смертельного вибуху. Людина недавно повернулася з робітничої подорожі до Демократичної Республіки Конго, коли він повідомив про неспецифічні симптоми для інфекції, що відповідає ряду захворювань, які можуть включати в себе Еболу, малярію або тиф, сказав НСВ Здоров'я.",
-      "engine": "opus_mt",
-      "translated_at": 1796645295
     }
   },
   "meta": {
     "engine": "local_opus_mt_with_optional_mymemory_fallback",
     "daily_target": 200,
-    "new_translations": 8,
-    "remaining_candidates": 192
+    "new_translations": 4,
+    "remaining_candidates": 196
   }
 }
